@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatGPT로 주식 시장을 분석하는 6가지 프롬프트</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 인스타그램 · 2026-11-30</div>
+<h1>ChatGPT로 주식 시장을 분석하는 6가지 프롬프트</h1>
+<p class="summary">매매 기회 발굴부터 차트 분석, 뉴스 해석, 백테스트, 포트폴리오 위험 관리, 매매 일지 점검까지 ChatGPT를 주식 리서치 보조 도구로 활용하는 프롬프트 6가지를 소개한다.</p>
+<p class="tags">#ChatGPT #프롬프트 #주식분석 #백테스트 #포트폴리오</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261130-chatgpt-stock-analysis-prompts.jpg" alt=""></div>
+<ol>
+<li>매매 기회 찾기 프롬프트는 종목·지수·업종별로 진입가, 청산 목표가, 손절가, 손익비를 담은 매매 시나리오 5가지와 기술적 지표·펀더멘털 근거를 요청한다.</li>
+<li>차트 분석 프롬프트는 일봉과 주봉 기준으로 지지선·저항선, 추세선, 이동평균선, 모멘텀 지표를 짚고 매수·보유·매도 신호를 단계별로 설명하게 한다.</li>
+<li>뉴스 프롬프트는 기업·업종의 최신 뉴스를 요약하고 단기·장기 영향, 예상 가격 범위, 추천 포지션을 묻는다.</li>
+<li>백테스트 프롬프트는 과거 데이터로 전략의 승률, 수익 팩터(총이익÷총손실), 최대 낙폭을 확인하고 개선안을 요청한다.</li>
+<li>포트폴리오 위험 관리 프롬프트는 취약점, 쏠린 비중, 숨은 상관관계를 찾고 시장 20% 하락에 대비한 헤지 전략을 제안받는다.</li>
+<li>매매 일지 점검 프롬프트는 최근 거래 20건에서 반복 실수, 놓친 기회, 행동 편향을 찾아 나만의 규칙 3가지를 제안받는다.</li>
+<li>AI는 주가 예측이나 수익을 보장하지 못하므로 최신 데이터 검증이 필수이며, 투자 결정을 대신하지 않는 리서치 보조 도구로 써야 한다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/p/DgWxJ6khpl8/" rel="noopener noreferrer" target="_blank">원문 보기 (promppy_com)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
