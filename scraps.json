@@ -1,5 +1,34 @@
 [
   {
+    "id": "scrap-20261130-chatgpt-stock-analysis-prompts",
+    "title": "ChatGPT로 주식 시장을 분석하는 6가지 프롬프트",
+    "file": "cards/scrap-20261130-chatgpt-stock-analysis-prompts.html",
+    "date": "2026-11-30",
+    "source": "promppy_com",
+    "sourceUrl": "https://www.instagram.com/p/DgWxJ6khpl8/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "ChatGPT",
+      "프롬프트",
+      "주식분석",
+      "백테스트",
+      "포트폴리오"
+    ],
+    "summary": "매매 기회 발굴부터 차트 분석, 뉴스 해석, 백테스트, 포트폴리오 위험 관리, 매매 일지 점검까지 ChatGPT를 주식 리서치 보조 도구로 활용하는 프롬프트 6가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261130-chatgpt-stock-analysis-prompts.jpg",
+    "coverWord": "주식 프롬프트",
+    "images": [
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/01.jpg",
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/02.jpg",
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/03.jpg",
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/04.jpg",
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/05.jpg",
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/06.jpg",
+      "covers/scrap-20261130-chatgpt-stock-analysis-prompts/07.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261130-confusing-ui-component-pairs",
     "title": "헷갈리는 UI 요소 5쌍: 팝업·모달부터 배지·닷까지",
     "file": "cards/scrap-20261130-confusing-ui-component-pairs.html",
