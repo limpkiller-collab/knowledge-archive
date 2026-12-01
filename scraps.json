@@ -1,5 +1,39 @@
 [
   {
+    "id": "scrap-20261201-south-america-travel-destinations",
+    "title": "죽기 전에 가볼 만한 남미 여행지 추천",
+    "file": "cards/scrap-20261201-south-america-travel-destinations.html",
+    "date": "2026-12-01",
+    "source": "_tripgoing",
+    "sourceUrl": "https://www.instagram.com/p/DgY6v6kk-Co/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "남미여행",
+      "마추픽추",
+      "우유니사막",
+      "파타고니아",
+      "갈라파고스"
+    ],
+    "summary": "남반구가 여름을 맞는 시기에 가볼 만한 남미의 빙하·폭포·사막·섬 등 대표 여행지를 소개한 카드뉴스다.",
+    "category": "문화∙여가",
+    "cover": "covers/scrap-20261201-south-america-travel-destinations.jpg",
+    "coverWord": "남미 여행",
+    "images": [
+      "covers/scrap-20261201-south-america-travel-destinations/01.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/02.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/03.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/04.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/05.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/06.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/07.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/08.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/09.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/10.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/11.jpg",
+      "covers/scrap-20261201-south-america-travel-destinations/12.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261201-netlify-dashboard-password-lock",
     "title": "피클·GitHub·Netlify 데일리 대시보드 보안 설정 팁",
     "file": "cards/scrap-20261201-netlify-dashboard-password-lock.html",
