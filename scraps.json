@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261201-netlify-dashboard-password-lock",
+    "title": "피클·GitHub·Netlify 데일리 대시보드 보안 설정 팁",
+    "file": "cards/scrap-20261201-netlify-dashboard-password-lock.html",
+    "date": "2026-12-01",
+    "source": "jul_hhr",
+    "sourceUrl": "https://www.threads.com/@jul_hhr/post/DgYe-BzklAy",
+    "sourceType": "threads",
+    "tags": [
+      "피클",
+      "Netlify",
+      "GitHub",
+      "대시보드",
+      "보안"
+    ],
+    "summary": "GitHub 저장소를 비공개로 해도 Netlify 웹 주소는 누구나 열 수 있으므로, 개인정보를 빼고 HTML 암호화 잠금 화면을 추가해 대시보드를 안전하게 쓰는 방법을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261201-netlify-dashboard-password-lock.jpg",
+    "coverWord": "대시보드 잠금"
+  },
+  {
     "id": "scrap-20261130-chatgpt-stock-analysis-prompts",
     "title": "ChatGPT로 주식 시장을 분석하는 6가지 프롬프트",
     "file": "cards/scrap-20261130-chatgpt-stock-analysis-prompts.html",
