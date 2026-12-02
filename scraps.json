@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261202-claude-chrome-personal-data-removal",
+    "title": "클로드와 크롬 연동으로 노출된 개인정보 찾아 삭제 요청하기",
+    "file": "cards/scrap-20261202-claude-chrome-personal-data-removal.html",
+    "date": "2026-12-02",
+    "source": "hongik.man",
+    "sourceUrl": "https://www.instagram.com/reel/DgZdB74oVIY/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "개인정보",
+      "크롬연동",
+      "AI활용",
+      "프롬프트"
+    ],
+    "summary": "클로드 AI에 구글 크롬을 연결해 인터넷에 노출된 내 개인정보를 찾고, 사이트별 삭제 요청 제출과 주간 모니터링까지 맡기는 4단계 방법을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261202-claude-chrome-personal-data-removal.jpg",
+    "coverWord": "개인정보 삭제"
+  },
+  {
     "id": "scrap-20261202-similar-ui-icons-names",
     "title": "닮았지만 뜻이 다른 UI 아이콘 9쌍",
     "file": "cards/scrap-20261202-similar-ui-icons-names.html",
