@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QA가 알아야 할 Git 용어 12가지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-07</div>
+<h1>QA가 알아야 할 Git 용어 12가지</h1>
+<p class="summary">저장소·커밋·브랜치부터 리버트·.gitignore까지, QA가 테스트 대상 브랜치와 커밋을 정확히 파악하는 데 필요한 Git 기본 용어 12가지를 정리했다.</p>
+<p class="tags">#Git #QA #버전관리 #개발용어 #소프트웨어테스트</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261207-git-terms-for-qa.jpg" alt=""></div>
+<ol>
+<li>어느 브랜치, 어느 커밋을 테스트하는지 알아야 결함 위치를 정확히 말할 수 있다.</li>
+<li>저장소는 코드와 변경 이력을 보관하는 곳이고, 커밋은 변경 내용을 이력으로 남기는 저장 단위다.</li>
+<li>브랜치는 메인을 건드리지 않고 따로 작업하는 줄기이며, 머지는 나눠서 작업한 브랜치를 하나로 합치는 것이다.</li>
+<li>충돌은 같은 줄을 서로 다르게 고쳐서 생기는 문제이고, 풀 리퀘스트는 내 변경을 합쳐달라고 리뷰를 요청하는 것이다.</li>
+<li>리베이스는 브랜치의 시작 지점을 옮겨 이력을 한 줄로 정리하고, 스태시는 커밋하지 않은 변경을 잠깐 치워두는 기능이다.</li>
+<li>체리픽은 다른 브랜치의 특정 커밋만 골라 가져오는 것이고, 태그는 배포한 지점에 버전 이름을 붙여두는 표시다.</li>
+<li>리버트는 지난 커밋을 되돌리는 새 커밋을 만들어 이력을 남기며, .gitignore는 추적하지 않을 파일을 적어두는 설정이다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/DglBAE2BnQK/" rel="noopener noreferrer" target="_blank">원문 보기 (qaonetop)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
