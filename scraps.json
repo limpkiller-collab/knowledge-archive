@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261207-thailand-phetchabun-cloud-view-stay",
+    "title": "태국 펫차분 푸탑벅 운해 전망 감성 숙소",
+    "file": "cards/scrap-20261207-thailand-phetchabun-cloud-view-stay.html",
+    "date": "2026-12-07",
+    "source": "jiaa_stay",
+    "sourceUrl": "https://www.instagram.com/reel/DfHY4ckM0Bh/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "태국여행",
+      "펫차분",
+      "푸탑벅",
+      "운해",
+      "감성숙소"
+    ],
+    "summary": "태국 펫차분주 푸탑벅 산 위에 있는 숙소로, 객실 침대에 누워 운해와 산 전망을 감상할 수 있다.",
+    "category": "문화∙여가",
+    "cover": "covers/scrap-20261207-thailand-phetchabun-cloud-view-stay.jpg",
+    "coverWord": "구름뷰 숙소"
+  },
+  {
     "id": "scrap-20261207-git-terms-for-qa",
     "title": "QA가 알아야 할 Git 용어 12가지",
     "file": "cards/scrap-20261207-git-terms-for-qa.html",
