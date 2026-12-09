@@ -268,3 +268,10 @@ Claude API는 오디오를 직접 받아쓰지 못하므로 릴스에는 별도 
 - 카드의 `sourceType`은 `photo` 또는 `pdf`(PDF가 하나라도 있으면 `pdf`), `sourceUrl`은 비공개 저장소의 묶음 폴더 주소다. 같은 묶음을 다시 보내면 중복으로 처리한다.
 - 사진은 긴 변 1600px JPEG로 줄여 커버·갤러리에 저장한다. PDF 원본은 공개 리포에 올리지 않는다.
 - 한 묶음에 파일 12개, 사진 10장, PDF 합계 20MB까지.
+
+## 요약기를 Gemini로 교체 (2026-12-09)
+
+- 카드 요약을 Claude API에서 Gemini API로 바꿨다. 받아쓰기에 이미 쓰던 `GEMINI_API_KEY` 하나로 요약까지 처리하므로 `ANTHROPIC_API_KEY`와 `CLAUDE_MODEL`은 더 쓰지 않는다. 위 본문에서 Claude를 요약기로 적은 부분은 이 절이 대신한다.
+- `scrap/gemini.py`의 `generate`가 지시문(`system_instruction`)과 응답 형식(`responseMimeType: application/json`, `responseSchema`)을 받는다. 답이 비었거나 막히면 `Blocked`를 던진다.
+- 게시물 이미지, 보낸 사진, PDF는 요청에 직접 실어(`inline_data`) 보낸다. 요청 한도(20MB) 때문에 첨부는 합쳐서 14MB, PDF는 합쳐서 12MB까지로 줄였다(이전 20MB).
+- 형식 검사와 한 번 재요청, 분류 보정, 본문에 실제로 있는 링크만 남기는 처리는 그대로다.

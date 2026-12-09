@@ -61,3 +61,35 @@ def test_links_keep_only_urls_found_in_text():
         {"label": "example.com", "url": "https://example.com/x?y=1"},
     ]
     assert summarize.pick_links("링크 없음", suggested) == []
+
+
+def test_call_gemini_sends_files_inline_and_parses_json(monkeypatch):
+    import json
+
+    seen = {}
+
+    def generate(parts, timeout, system, schema):
+        seen.update(parts=parts, system=system, schema=schema)
+        return json.dumps(GOOD)
+
+    monkeypatch.setattr(summarize.gemini, "generate", generate)
+    payload = {"text": "본문", "images": [], "blocks": [{"mime_type": "application/pdf", "data": "QUJD"}]}
+    assert summarize.call_gemini(payload) == GOOD
+    assert seen["parts"] == [{"inline_data": {"mime_type": "application/pdf", "data": "QUJD"}}, {"text": "본문"}]
+    assert seen["system"] == summarize.SYSTEM and seen["schema"] == summarize.SCHEMA
+
+
+def test_call_gemini_reports_blocked_broken_and_oversized(monkeypatch):
+    payload = {"text": "본문", "images": [], "blocks": []}
+
+    def blocked(*a, **kw):
+        raise summarize.gemini.Blocked("SAFETY")
+
+    monkeypatch.setattr(summarize.gemini, "generate", blocked)
+    with pytest.raises(summarize.SummarizeError):
+        summarize.call_gemini(payload)
+    monkeypatch.setattr(summarize.gemini, "generate", lambda *a, **kw: "{깨진 답")
+    assert summarize.call_gemini(payload) == {}
+    monkeypatch.setattr(summarize, "MAX_INLINE_BYTES", 2)
+    with pytest.raises(summarize.SummarizeError):
+        summarize.call_gemini({**payload, "blocks": [{"mime_type": "application/pdf", "data": "QUJDREVG"}]})

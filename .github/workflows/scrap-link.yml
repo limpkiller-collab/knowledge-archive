@@ -26,14 +26,12 @@ jobs:
           git config user.email "link-scrap-bot@users.noreply.github.com"
       - name: Process link
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           SCRAP_STORE_COVERS: ${{ vars.SCRAP_STORE_COVERS }}
         run: python -m scrap.main
       - name: Notify on crash

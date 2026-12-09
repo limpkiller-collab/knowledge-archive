@@ -27,7 +27,7 @@
         ▼
 GitHub Actions (scrap-link)
   1. 내용 가져오기   기사: 본문 추출 / 인스타그램: Apify / 스레드: 임베드 페이지 / 유튜브·영상: Gemini
-  2. 카드로 정리     Claude API
+  2. 카드로 정리     Gemini API
   3. 저장            cards/*.html, scraps.json, covers/  →  GitHub Pages
   4. 노션에 기록     Notion API
   5. 알림            ntfy
@@ -65,9 +65,8 @@ GitHub Actions (scrap-link)
 
 | 이름 | 용도 |
 | --- | --- |
-| `ANTHROPIC_API_KEY` | 카드 정리 (Claude) |
 | `APIFY_TOKEN` | 인스타그램 읽기 |
-| `GEMINI_API_KEY` | 유튜브·영상 읽기 |
+| `GEMINI_API_KEY` | 카드 정리, 사진·PDF 읽기, 유튜브·영상 읽기 |
 | `NOTION_TOKEN`, `NOTION_DATABASE_ID` | 노션 기록 |
 | `NTFY_TOPIC` | 완료 알림 |
 | `INBOX_TOKEN` | 사진·PDF 원본을 올려 두는 비공개 저장소 읽기 |

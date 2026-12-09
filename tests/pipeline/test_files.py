@@ -63,8 +63,7 @@ def entries(root):
 
 def test_prepare_turns_photos_and_pdfs_into_blocks():
     ex, photos = files.prepare([photo(), PDF, b"not a file"])
-    assert ex.source_type == "pdf" and [b["type"] for b in ex.attachments] == ["image", "document"]
-    assert ex.attachments[0]["source"]["media_type"] == "image/jpeg"
+    assert ex.source_type == "pdf" and [b["mime_type"] for b in ex.attachments] == ["image/jpeg", "application/pdf"]
     assert len(photos) == 1 and max(Image.open(io.BytesIO(photos[0])).size) == 1600
     assert ex.warnings == ["파일 1개는 읽지 못해 빼고 정리했습니다"]
 
