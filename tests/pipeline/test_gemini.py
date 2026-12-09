@@ -17,13 +17,51 @@ def test_falls_back_to_next_model_on_overload(monkeypatch):
 
     def post(url, **kw):
         calls.append(url)
+        if len(calls) <= 2:
+            return Resp(503, "busy")
+        return Resp(200, data={"candidates": [{"content": {"parts": [{"text": "답"}]}}]})
+
+    monkeypatch.setattr(gemini.requests, "post", post)
+    assert gemini.generate([{"text": "q"}]) == "답"
+    # 첫 모델을 한 번 더 시도한 뒤에 다음 모델로 넘어간다.
+    assert "gemini-3.8-flash" in calls[0] and "gemini-3.8-flash" in calls[1] and "gemini-3.6-flash" in calls[2]
+    assert len(calls) == 3
+
+
+def test_retries_first_model_once_and_recovers(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    waits, calls = [], []
+    monkeypatch.setattr(gemini.time, "sleep", waits.append)
+
+    def post(url, **kw):
+        calls.append(url)
         if len(calls) == 1:
             return Resp(503, "busy")
         return Resp(200, data={"candidates": [{"content": {"parts": [{"text": "답"}]}}]})
 
     monkeypatch.setattr(gemini.requests, "post", post)
     assert gemini.generate([{"text": "q"}]) == "답"
-    assert "gemini-3.8-flash" in calls[0] and "gemini-3.6-flash" in calls[1]
+    assert len(calls) == 2 and all("gemini-3.8-flash" in c for c in calls) and waits == [gemini.RETRY_WAIT]
+
+
+def test_missing_model_and_timeout_skip_the_retry(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    monkeypatch.setattr(gemini.time, "sleep", lambda s: None)
+    calls = []
+
+    def post(url, **kw):
+        calls.append(url)
+        if len(calls) == 1:
+            return Resp(404, "no model")
+        if len(calls) == 2:
+            raise gemini.requests.Timeout()
+        return Resp(200, data={"candidates": [{"content": {"parts": [{"text": "답"}]}}]})
+
+    monkeypatch.setattr(gemini.requests, "post", post)
+    assert gemini.generate([{"text": "q"}]) == "답"
+    assert ["3.8-flash" in calls[0], "3.6-flash" in calls[1], "3.5-flash-lite" in calls[2]] == [True, True, True]
 
 
 def test_configured_model_goes_first(monkeypatch):
