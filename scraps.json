@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261209-qa-it-schedule-terms",
+    "title": "QA가 알아야 할 IT 일정 용어 12가지",
+    "file": "cards/scrap-20261209-qa-it-schedule-terms.html",
+    "date": "2026-12-09",
+    "source": "qaonetop",
+    "sourceUrl": "https://www.instagram.com/reel/DguDhzwhvN5/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "QA",
+      "일정관리",
+      "프로젝트관리",
+      "IT용어"
+    ],
+    "summary": "킥오프부터 고라이브까지 IT 프로젝트 일정 관리에 쓰이는 핵심 용어 12가지를 QA 관점에서 짧게 정리한 콘텐츠다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261209-qa-it-schedule-terms.jpg",
+    "coverWord": "일정 용어"
+  },
+  {
     "id": "scrap-20261209-hankyung-newspaper-mini-app-prompt",
     "title": "한국경제 지면·텍스트 동시 읽기 미니앱 제작 프롬프트",
     "file": "cards/scrap-20261209-hankyung-newspaper-mini-app-prompt.html",
