@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261209-hankyung-newspaper-mini-app-prompt",
+    "title": "한국경제 지면·텍스트 동시 읽기 미니앱 제작 프롬프트",
+    "file": "cards/scrap-20261209-hankyung-newspaper-mini-app-prompt.html",
+    "date": "2026-12-09",
+    "source": "_dearro_",
+    "sourceUrl": "https://www.threads.com/@_dearro_/post/DgsCtPJiYd3",
+    "sourceType": "threads",
+    "tags": [
+      "미니앱",
+      "프롬프트",
+      "한국경제",
+      "신문읽기",
+      "바이브코딩"
+    ],
+    "summary": "Threads 사용자 _dearro_가 한국경제 오늘자 신문을 지면 이미지와 텍스트 기사로 함께 읽는 미니앱을 AI로 만들기 위해 탭 구성과 데이터·디자인 요구사항을 정리한 프롬프트다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261209-hankyung-newspaper-mini-app-prompt.jpg",
+    "coverWord": "신문 미니앱"
+  },
+  {
     "id": "scrap-20261208-world-trekking-courses-top-10",
     "title": "죽기 전에 걸어봐야 할 해외 트레킹 코스 10선",
     "file": "cards/scrap-20261208-world-trekking-courses-top-10.html",
