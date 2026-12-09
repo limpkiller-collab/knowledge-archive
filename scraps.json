@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261209-claude-ppt-design-reference-tips",
+    "title": "클로드로 PPT 만들 때 AI 느낌을 줄이는 레퍼런스 활용법",
+    "file": "cards/scrap-20261209-claude-ppt-design-reference-tips.html",
+    "date": "2026-12-09",
+    "source": "dancingbear_ai",
+    "sourceUrl": "https://www.instagram.com/reel/Df9vVNLTISb/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "PPT",
+      "디자인 레퍼런스",
+      "프롬프트",
+      "AI 활용"
+    ],
+    "summary": "클로드로 만든 PPT가 비슷해 보이는 이유는 프롬프트가 아니라 기준이 될 레퍼런스가 없기 때문이며, 레퍼런스 화면 캡처 두 장을 첨부해 배치와 여백 느낌을 지시하면 결과가 달라진다는 팁이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261209-claude-ppt-design-reference-tips.jpg",
+    "coverWord": "클로드 PPT"
+  },
+  {
     "id": "scrap-20261209-qa-it-schedule-terms",
     "title": "QA가 알아야 할 IT 일정 용어 12가지",
     "file": "cards/scrap-20261209-qa-it-schedule-terms.html",
