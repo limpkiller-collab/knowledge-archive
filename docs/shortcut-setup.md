@@ -6,9 +6,8 @@
 
 | 서비스 | 용도 | 발급 위치 |
 |---|---|---|
-| Anthropic | 카드 요약 | Claude Console의 API Keys |
 | Apify | 인스타그램 게시물·릴스 읽기 | Apify Console의 Settings › API & Integrations |
-| Google AI Studio | 유튜브 영상 읽기, 릴스 음성 받아쓰기 (Gemini) | Google AI Studio의 Get API key |
+| Google AI Studio | 카드 요약, 사진·PDF 읽기, 유튜브 영상 읽기, 릴스 음성 받아쓰기 (Gemini) | Google AI Studio의 Get API key |
 
 ## 2. 노션 연결
 
@@ -38,7 +37,6 @@ DB 속성 이름은 코드와 정확히 같아야 하므로 바꾸지 않는다:
 
 Secrets:
 
-- `ANTHROPIC_API_KEY`
 - `NOTION_TOKEN`
 - `NOTION_DATABASE_ID`
 - `APIFY_TOKEN`
@@ -49,8 +47,7 @@ Variables (모두 선택 사항, 비우면 기본값):
 
 | 이름 | 기본값 | 설명 |
 |---|---|---|
-| `CLAUDE_MODEL` | `claude-opus-5-5` | 요약에 쓰는 Claude 모델 |
-| `GEMINI_MODEL` | `gemini-3.8-flash` | 유튜브를 읽고 릴스 음성을 받아쓰는 Gemini 모델 |
+| `GEMINI_MODEL` | `gemini-3.8-flash` | 카드를 요약하고, 유튜브를 읽고, 릴스 음성을 받아쓰는 Gemini 모델 |
 | `SCRAP_STORE_COVERS` | 저장함 | `0`이면 썸네일을 저장하지 않고 글자형 커버만 쓴다 |
 
 ## 5. 단축어용 GitHub 토큰
@@ -129,7 +126,7 @@ Variables (모두 선택 사항, 비우면 기본값):
 
 ### 8-4. 동작
 
-- 한 번에 보낸 파일은 카드 한 장이 된다. 사진은 10장, 파일은 12개까지, PDF는 합쳐서 20MB까지.
+- 한 번에 보낸 파일은 카드 한 장이 된다. 사진은 10장, 파일은 12개까지, PDF는 합쳐서 12MB까지.
 - 사진은 크기를 줄여 카드의 커버와 갤러리에 싣는다. 사이트가 공개이므로 사진도 공개된다.
 - PDF 원본은 사이트에 올리지 않는다. 요약만 카드가 된다.
 - 아이폰 사진(HEIC)도 그대로 보내면 된다.

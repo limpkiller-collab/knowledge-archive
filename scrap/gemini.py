@@ -15,9 +15,31 @@ def models() -> list[str]:
     return [first] + [m for m in FALLBACK_MODELS if m != first]
 
 
-def generate(parts: list[dict], timeout: int = 150) -> str:
-    """Gemini에 요청해 글 답변을 받는다. 모델이 과부하면 다음 모델로 차례로 넘어간다."""
+class Blocked(Exception):
+    """모델이 답을 내놓지 않았다 (안전 필터에 걸렸거나 답이 비었다)."""
+
+
+def _text(data: dict) -> str:
+    candidates = data.get("candidates") or []
+    parts = ((candidates[0].get("content") or {}).get("parts") or []) if candidates else []
+    text = "".join(p.get("text", "") for p in parts).strip()
+    if not text:
+        reason = ((data.get("promptFeedback") or {}).get("blockReason")
+                  or (candidates[0].get("finishReason") if candidates else "") or "EMPTY")
+        raise Blocked(str(reason))
+    return text
+
+
+def generate(parts: list[dict], timeout: int = 150, system: str = "", schema: dict | None = None) -> str:
+    """Gemini에 요청해 글 답변을 받는다. 모델이 과부하면 다음 모델로 차례로 넘어간다.
+
+    system을 주면 지시문으로 넣고, schema를 주면 그 형식의 JSON으로만 답하게 한다.
+    """
     body = {"contents": [{"parts": parts}]}
+    if system:
+        body["system_instruction"] = {"parts": [{"text": system}]}
+    if schema:
+        body["generationConfig"] = {"responseMimeType": "application/json", "responseSchema": schema}
     last = None
     for i, model in enumerate(models()):
         if i:
@@ -31,8 +53,7 @@ def generate(parts: list[dict], timeout: int = 150) -> str:
             continue
         if resp.status_code < 400:
             print(f"gemini {model}: ok")
-            out = resp.json()["candidates"][0]["content"]["parts"]
-            return "".join(p.get("text", "") for p in out).strip()
+            return _text(resp.json())
         print(f"gemini {model}: http {resp.status_code} {' '.join(resp.text.split())[:200]}")
         last = requests.HTTPError(f"gemini http {resp.status_code}")
         if resp.status_code not in RETRYABLE:

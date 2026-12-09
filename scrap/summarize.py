@@ -1,9 +1,9 @@
 from __future__ import annotations
 
 import json
-import os
 import re
 
+from . import gemini
 from .models import Extracted
 
 MAX_CHARS = 120000
@@ -11,20 +11,20 @@ MAX_IMAGES = 10
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 URL = re.compile(r"https?://[^\s<>\"'()\[\]{}]+")
 MAX_LINKS = 10
+MAX_INLINE_BYTES = 14 * 1024 * 1024  # 사진·PDF를 요청에 직접 실을 때의 한도 (base64로 늘어나도 20MB 안)
 SCHEMA = {
-    "type": "object",
+    "type": "OBJECT",
     "properties": {
-        "title": {"type": "string"}, "summary": {"type": "string"},
-        "key_points": {"type": "array", "items": {"type": "string"}},
-        "category": {"type": "string"},
-        "tags": {"type": "array", "items": {"type": "string"}},
-        "cover_word": {"type": "string"}, "slug": {"type": "string"},
-        "links": {"type": "array", "items": {
-            "type": "object", "properties": {"label": {"type": "string"}, "url": {"type": "string"}},
-            "required": ["label", "url"], "additionalProperties": False}},
+        "title": {"type": "STRING"}, "summary": {"type": "STRING"},
+        "key_points": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "category": {"type": "STRING"},
+        "tags": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "cover_word": {"type": "STRING"}, "slug": {"type": "STRING"},
+        "links": {"type": "ARRAY", "items": {
+            "type": "OBJECT", "properties": {"label": {"type": "STRING"}, "url": {"type": "STRING"}},
+            "required": ["label", "url"]}},
     },
     "required": ["title", "summary", "key_points", "category", "tags", "cover_word", "slug", "links"],
-    "additionalProperties": False,
 }
 SYSTEM = """당신은 링크나 첨부 파일(사진·PDF)의 내용을 한국어 지식 카드로 정리한다.
 - title: 내용을 대표하는 제목. 낚시성 표현 금지.
@@ -54,14 +54,8 @@ def build_payload(ex: Extracted, note: str, categories: list[str]) -> dict:
     return {"text": text, "images": ex.images[:MAX_IMAGES], "blocks": ex.attachments}
 
 
-FALLBACK_MODELS = {"claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"}
-
-
 def load_images(urls: list[str]) -> list[dict]:
-    """이미지를 직접 내려받아 Claude에 넘길 블록으로 만든다.
-
-    주소만 넘기면 Claude API가 사이트의 robots.txt 때문에 거절하는 경우가 있어(인스타그램 등) 파일 내용을 보낸다.
-    """
+    """게시물 이미지를 내려받아 모델에 넘길 첨부({mime_type, data})로 만든다. 크기를 줄여 JPEG로 통일한다."""
     import base64
     import io
 
@@ -77,42 +71,32 @@ def load_images(urls: list[str]) -> list[dict]:
             img.thumbnail((1568, 1568))
             buf = io.BytesIO()
             img.save(buf, "JPEG", quality=85)
-            blocks.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
-                                                       "data": base64.b64encode(buf.getvalue()).decode("ascii")}})
+            blocks.append({"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode("ascii")})
         except Exception as e:
             print(f"image skipped: {type(e).__name__}")
     return blocks
 
 
-def call_claude(payload: dict) -> dict:
-    """Claude API로 카드 데이터를 받는다. 구조화 출력으로 JSON 형식을 보장한다."""
-    import anthropic
+def call_gemini(payload: dict) -> dict:
+    """Gemini로 카드 데이터를 받는다. 응답 형식을 지정해 JSON으로만 답하게 한다."""
+    import requests
 
-    model = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-5"
-    content = load_images(payload["images"]) + list(payload.get("blocks") or [])
-    print(f"summarize input: {len(content)} images or files, {len(payload['text'])} chars")
-    content.append({"type": "text", "text": payload["text"]})
-    extra = {}
-    if model in FALLBACK_MODELS:
-        # 안전 분류기가 요청을 거절하면 API가 같은 요청을 대체 모델로 한 번 더 실행한다.
-        extra = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
+    files = load_images(payload["images"]) + list(payload.get("blocks") or [])
+    if sum(len(f["data"]) for f in files) * 3 // 4 > MAX_INLINE_BYTES:
+        raise SummarizeError("사진·PDF가 너무 큽니다 (합쳐서 14MB까지)")
+    print(f"summarize input: {len(files)} images or files, {len(payload['text'])} chars")
+    parts = [{"inline_data": f} for f in files] + [{"text": payload["text"]}]
     try:
-        msg = anthropic.Anthropic().beta.messages.create(
-            model=model, max_tokens=16000, system=SYSTEM,
-            output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
-            messages=[{"role": "user", "content": content}],
-            **extra,
-        )
-    except anthropic.APIStatusError as e:
-        print(f"claude api error {e.status_code}: {str(e.message)[:300]}")
-        raise SummarizeError(f"요약 요청이 거절되었습니다 (오류 {e.status_code})") from e
-    except anthropic.APIConnectionError as e:
-        raise SummarizeError("요약 서버에 연결하지 못했습니다") from e
-    if msg.stop_reason == "refusal":
-        raise SummarizeError("모델이 이 내용의 요약을 거절했습니다")
-    if msg.stop_reason == "max_tokens":
-        raise SummarizeError("요약이 길이 한도에서 잘렸습니다")
-    return json.loads(next(b.text for b in msg.content if b.type == "text"))
+        text = gemini.generate(parts, timeout=300, system=SYSTEM, schema=SCHEMA)
+    except gemini.Blocked as e:
+        raise SummarizeError(f"모델이 이 내용을 정리하지 않았습니다 ({e})") from e
+    except requests.RequestException as e:
+        raise SummarizeError("요약 요청에 실패했습니다") from e
+    try:
+        out = json.loads(text)
+    except ValueError:
+        return {}  # 형식이 깨진 답은 run()이 한 번 더 요청한다
+    return out if isinstance(out, dict) else {}
 
 
 def _valid(out: dict) -> bool:
@@ -121,7 +105,7 @@ def _valid(out: dict) -> bool:
             and isinstance(out.get("tags"), list))
 
 
-def run(ex: Extracted, note: str, chosen_category: str, categories: list[str], call_model=call_claude) -> dict:
+def run(ex: Extracted, note: str, chosen_category: str, categories: list[str], call_model=call_gemini) -> dict:
     payload = build_payload(ex, note, categories)
     for _ in range(2):
         out = call_model(payload)

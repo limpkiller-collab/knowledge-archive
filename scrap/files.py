@@ -1,7 +1,7 @@
 """단축어로 보낸 사진·PDF 파일을 카드로 정리한다.
 
 파일은 링크와 달리 요청에 담기에 너무 커서, 단축어가 비공개 저장소(받은 파일함)의 inbox/<묶음>/ 에 먼저 올리고
-묶음 이름만 알려 준다. 여기서 그 파일을 읽어 Claude에 그대로 넘긴다. 원본은 비공개 저장소에만 남고,
+묶음 이름만 알려 준다. 여기서 그 파일을 읽어 요약 모델에 그대로 넘긴다. 원본은 비공개 저장소에만 남고,
 공개 사이트에는 사진(크기를 줄인 것)과 요약만 올라간다. PDF 원본은 올리지 않는다.
 """
 from __future__ import annotations
@@ -23,7 +23,7 @@ INBOX_REPO = "limpkiller-collab/knowledge-archive-inbox"
 BATCH = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
 MAX_FILES = 12
 MAX_IMAGES = 10
-MAX_PDF_BYTES = 20 * 1024 * 1024  # PDF를 모두 합친 크기
+MAX_PDF_BYTES = 12 * 1024 * 1024  # PDF를 모두 합친 크기 (사진과 함께 요청 한도 안에 들도록)
 MAX_FILE_BYTES = 25 * 1024 * 1024
 SOURCE_NAMES = {"photo": "보낸 사진", "pdf": "보낸 PDF"}
 
@@ -95,15 +95,14 @@ def _jpeg(img, limit: int, quality: int) -> bytes:
 
 
 def prepare(files: list[bytes]) -> tuple[Extracted, list[bytes]]:
-    """파일을 Claude에 넘길 입력으로 바꾼다. (추출 결과, 카드에 실을 사진 JPEG 목록)을 돌려준다."""
+    """파일을 요약 모델에 넘길 입력으로 바꾼다. (추출 결과, 카드에 실을 사진 JPEG 목록)을 돌려준다."""
     blocks, photos, warnings, pdf_bytes, skipped = [], [], [], 0, 0
     for data in files:
         if data[:5] == b"%PDF-":
             pdf_bytes += len(data)
             if pdf_bytes > MAX_PDF_BYTES:
-                raise ExtractError("PDF가 너무 큽니다 (합쳐서 20MB까지)")
-            blocks.append({"type": "document", "source": {"type": "base64", "media_type": "application/pdf",
-                                                           "data": base64.b64encode(data).decode("ascii")}})
+                raise ExtractError("PDF가 너무 큽니다 (합쳐서 12MB까지)")
+            blocks.append({"mime_type": "application/pdf", "data": base64.b64encode(data).decode("ascii")})
             continue
         try:
             img = _open_image(data)
@@ -115,8 +114,7 @@ def prepare(files: list[bytes]) -> tuple[Extracted, list[bytes]]:
             skipped += 1
             continue
         photos.append(_jpeg(img, 1600, 85))
-        blocks.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
-                                                    "data": base64.b64encode(_jpeg(img, 1568, 85)).decode("ascii")}})
+        blocks.append({"mime_type": "image/jpeg", "data": base64.b64encode(_jpeg(img, 1568, 85)).decode("ascii")})
     if not blocks:
         raise ExtractError("읽을 수 있는 사진이나 PDF가 없습니다")
     if skipped:

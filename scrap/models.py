@@ -16,7 +16,7 @@ class Extracted:
     thumbnail_url: str = ""
     media_url: str = ""
     warnings: list[str] = field(default_factory=list)
-    attachments: list[dict] = field(default_factory=list)  # 직접 보낸 사진·PDF. Claude에 그대로 넘길 블록
+    attachments: list[dict] = field(default_factory=list)  # 직접 보낸 사진·PDF. 요약 모델에 그대로 넘길 첨부 ({mime_type, data})
 
 
 @dataclass
