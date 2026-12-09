@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QA가 알아야 할 IT 일정 용어 12가지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-09</div>
+<h1>QA가 알아야 할 IT 일정 용어 12가지</h1>
+<p class="summary">킥오프부터 고라이브까지 IT 프로젝트 일정 관리에 쓰이는 핵심 용어 12가지를 QA 관점에서 짧게 정리한 콘텐츠다.</p>
+<p class="tags">#QA #일정관리 #프로젝트관리 #IT용어</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261209-qa-it-schedule-terms.jpg" alt=""></div>
+<ol>
+<li>킥오프는 프로젝트를 시작하며 목표와 일정, 역할을 맞추는 회의다.</li>
+<li>WBS는 해야 할 일을 번호 붙여 잘게 나눈 작업표이고, 간트 차트는 작업 기간을 가로 막대로 보여준다.</li>
+<li>마일스톤은 일정 중간의 중요한 목표 시점이며, 의존성은 앞 작업이 끝나야 뒤 작업을 시작하는 선후 관계다.</li>
+<li>버퍼는 지연에 대비해 일부러 남겨 둔 여유 기간이다.</li>
+<li>맨먼스(M/M)는 한 사람이 한 달 일하는 작업량 단위이고, 스토리 포인트는 시간이 아닌 작업의 상대적 크기를 재는 숫자다.</li>
+<li>ETA는 작업 완료 예상 시점, UAT는 출시 전 사용자가 직접 확인하는 인수 테스트 기간이다.</li>
+<li>릴리스 컷오프는 이번 릴리스 반영 마감 시점이고, 고라이브는 실제 서비스를 시작하는 시점이다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/DguDhzwhvN5/" rel="noopener noreferrer" target="_blank">원문 보기 (qaonetop)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
