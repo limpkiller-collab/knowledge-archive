@@ -1,5 +1,34 @@
 [
   {
+    "id": "scrap-20261210-muse-initial-setup-guide",
+    "title": "AI 비서 뮤즈(Muse) 설치 직후 필수 초기 세팅 5가지",
+    "file": "cards/scrap-20261210-muse-initial-setup-guide.html",
+    "date": "2026-12-10",
+    "source": "스레드",
+    "sourceUrl": "https://www.threads.com/@muse_kr_ai/post/DgwI-iqAUYe",
+    "sourceType": "threads",
+    "tags": [
+      "뮤즈",
+      "Muse",
+      "생성형AI",
+      "AI비서",
+      "생산성"
+    ],
+    "summary": "AI 비서 뮤즈 설치 후 보안 설정, 소울 파일 규칙 지정, 첫 브리핑 프롬프트, 아침 브리핑 예약 등 활용도를 극대화하는 초기 세팅법을 소개합니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261210-muse-initial-setup-guide.jpg",
+    "coverWord": "뮤즈 세팅",
+    "images": [
+      "covers/scrap-20261210-muse-initial-setup-guide/01.jpg",
+      "covers/scrap-20261210-muse-initial-setup-guide/02.jpg",
+      "covers/scrap-20261210-muse-initial-setup-guide/03.jpg",
+      "covers/scrap-20261210-muse-initial-setup-guide/04.jpg",
+      "covers/scrap-20261210-muse-initial-setup-guide/05.jpg",
+      "covers/scrap-20261210-muse-initial-setup-guide/06.jpg",
+      "covers/scrap-20261210-muse-initial-setup-guide/07.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261209-claude-ppt-design-reference-tips",
     "title": "클로드로 PPT 만들 때 AI 느낌을 줄이는 레퍼런스 활용법",
     "file": "cards/scrap-20261209-claude-ppt-design-reference-tips.html",
