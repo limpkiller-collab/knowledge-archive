@@ -1,5 +1,36 @@
 [
   {
+    "id": "scrap-20261211-claude-gemini-orchestration",
+    "title": "클로드와 제미나이를 한 팀으로 쓰는 AI 오케스트레이션 활용법",
+    "file": "cards/scrap-20261211-claude-gemini-orchestration.html",
+    "date": "2026-12-11",
+    "source": "clauder.kr",
+    "sourceUrl": "https://www.instagram.com/p/Dgzuaq-E1MQ/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "제미나이",
+      "오케스트레이션",
+      "안티그래비티",
+      "생성형AI"
+    ],
+    "summary": "구글 안티그래비티 도구를 통해 클로드와 제미나이를 연동하여 상호 검토와 피드백을 주고받는 협업 환경을 구축할 수 있습니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261211-claude-gemini-orchestration.jpg",
+    "coverWord": "AI 협업",
+    "images": [
+      "covers/scrap-20261211-claude-gemini-orchestration/01.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/02.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/03.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/04.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/05.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/06.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/07.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/08.jpg",
+      "covers/scrap-20261211-claude-gemini-orchestration/09.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261211-google-one-ai-pro-student-discount",
     "title": "SheerID 인증을 통한 Google One AI Pro 학생 할인 혜택",
     "file": "cards/scrap-20261211-google-one-ai-pro-student-discount.html",
