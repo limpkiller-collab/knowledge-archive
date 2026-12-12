@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261213-claude-code-plugins",
+    "title": "클로드 코드 활용도를 높여주는 무료 깃허브 플러그인 5선",
+    "file": "cards/scrap-20261213-claude-code-plugins.html",
+    "date": "2026-12-13",
+    "source": "_nextpage.kr",
+    "sourceUrl": "https://www.instagram.com/reel/DgrmfLuvpmf/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드코드",
+      "ClaudeCode",
+      "AI코딩",
+      "깃허브",
+      "개발도구"
+    ],
+    "summary": "토큰 절감, UI 개선, 사전 설계 검사, 무료 데이터 스크래핑, 프로젝트 맞춤 설정 등 클로드 코드에 유용한 깃허브 무료 플러그인 5가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-code-plugins.jpg",
+    "coverWord": "클로드코드 플러그인"
+  },
+  {
     "id": "scrap-20261213-claude-code-advisor-setting",
     "title": "클로드 코드에서 토큰 한도를 아끼는 어드바이저(/advisor) 설정법",
     "file": "cards/scrap-20261213-claude-code-advisor-setting.html",
