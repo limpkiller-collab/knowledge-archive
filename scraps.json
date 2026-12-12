@@ -1,5 +1,35 @@
 [
   {
+    "id": "scrap-20261213-claude-code-advisor-setting",
+    "title": "클로드 코드에서 토큰 한도를 아끼는 어드바이저(/advisor) 설정법",
+    "file": "cards/scrap-20261213-claude-code-advisor-setting.html",
+    "date": "2026-12-13",
+    "source": "ai.trend.kr",
+    "sourceUrl": "https://www.instagram.com/p/DgoNK8jCKdl/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드코드",
+      "클로드Opus",
+      "앤트로픽",
+      "AI코딩",
+      "개발팁"
+    ],
+    "summary": "클로드 코드 사용 시 모든 작업에 비싼 Opus를 쓰는 대신, Sonnet을 기본 모델로 두고 Opus를 조언자로 설정해 사용 한도와 효율을 최적화할 수 있다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-code-advisor-setting.jpg",
+    "coverWord": "클로드 코드",
+    "images": [
+      "covers/scrap-20261213-claude-code-advisor-setting/01.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/02.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/03.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/04.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/05.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/06.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/07.jpg",
+      "covers/scrap-20261213-claude-code-advisor-setting/08.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261213-claude-web-design-tools",
     "title": "클로드로 만든 웹사이트의 AI 티를 없애는 무료 디자인 도구 5선",
     "file": "cards/scrap-20261213-claude-web-design-tools.html",
