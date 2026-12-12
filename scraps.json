@@ -1,5 +1,39 @@
 [
   {
+    "id": "scrap-20261213-claude-tuning-github-repos",
+    "title": "클로드의 성능과 활용도를 높여주는 오픈소스 깃허브 레포 10선",
+    "file": "cards/scrap-20261213-claude-tuning-github-repos.html",
+    "date": "2026-12-13",
+    "source": "jisik.chanel",
+    "sourceUrl": "https://www.instagram.com/p/Dgo7e1PkYhB/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "깃허브",
+      "오픈소스",
+      "AI툴",
+      "생산성"
+    ],
+    "summary": "클로드(Claude)의 디자인, 문체, 데이터 수집 및 토큰 효율을 보완해 작업 능률을 극대화하는 무료 오픈소스 깃허브 도구 10가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-tuning-github-repos.jpg",
+    "coverWord": "클로드 튜닝",
+    "images": [
+      "covers/scrap-20261213-claude-tuning-github-repos/01.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/02.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/03.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/04.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/05.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/06.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/07.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/08.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/09.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/10.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/11.jpg",
+      "covers/scrap-20261213-claude-tuning-github-repos/12.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261213-claude-code-plugins",
     "title": "클로드 코드 활용도를 높여주는 무료 깃허브 플러그인 5선",
     "file": "cards/scrap-20261213-claude-code-plugins.html",
