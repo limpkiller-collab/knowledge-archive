@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261212-claude-gemini-integration",
+    "title": "클로드 코드 안에서 제미나이를 연동해 함께 사용하는 방법",
+    "file": "cards/scrap-20261212-claude-gemini-integration.html",
+    "date": "2026-12-12",
+    "source": "deki_lab",
+    "sourceUrl": "https://www.instagram.com/reel/Dgyzoq5AjUE/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "제미나이",
+      "클로드코드",
+      "안티그래비티",
+      "AI도구"
+    ],
+    "summary": "클로드 데스크톱 앱에 구글 안티그래비티 플러그인을 추가하여 글 작성은 클로드, 이미지 생성과 검수는 제미나이에게 분담시키는 연동 방법입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261212-claude-gemini-integration.jpg",
+    "coverWord": "클로드 제미나이"
+  },
+  {
     "id": "scrap-20261211-claude-gemini-orchestration",
     "title": "클로드와 제미나이를 한 팀으로 쓰는 AI 오케스트레이션 활용법",
     "file": "cards/scrap-20261211-claude-gemini-orchestration.html",
