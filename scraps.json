@@ -1,5 +1,36 @@
 [
   {
+    "id": "scrap-20261212-claude-code-superpowers-plugin",
+    "title": "클로드 코드의 작업 순서를 체계화하는 플러그인 Superpowers",
+    "file": "cards/scrap-20261212-claude-code-superpowers-plugin.html",
+    "date": "2026-12-12",
+    "source": "engineer.max.ai",
+    "sourceUrl": "https://www.instagram.com/p/DgwJL4YASfi/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "클로드코드",
+      "Superpowers",
+      "인공지능",
+      "AI개발도구"
+    ],
+    "summary": "개발자 제시 빈센트가 제작한 &#x27;Superpowers&#x27;는 클로드 코드가 작업을 즉시 시작하지 않고 질문, 계획, 검사, 검토 단계를 거치며 자율적으로 일하도록 돕는 무료 플러그인이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261212-claude-code-superpowers-plugin.jpg",
+    "coverWord": "Superpowers",
+    "images": [
+      "covers/scrap-20261212-claude-code-superpowers-plugin/01.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/02.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/03.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/04.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/05.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/06.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/07.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/08.jpg",
+      "covers/scrap-20261212-claude-code-superpowers-plugin/09.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261212-claude-gemini-integration",
     "title": "클로드 코드 안에서 제미나이를 연동해 함께 사용하는 방법",
     "file": "cards/scrap-20261212-claude-gemini-integration.html",

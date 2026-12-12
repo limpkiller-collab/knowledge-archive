@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>클로드 코드의 작업 순서를 체계화하는 플러그인 Superpowers</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 인스타그램 · 2026-12-12</div>
+<h1>클로드 코드의 작업 순서를 체계화하는 플러그인 Superpowers</h1>
+<p class="summary">개발자 제시 빈센트가 제작한 &#x27;Superpowers&#x27;는 클로드 코드가 작업을 즉시 시작하지 않고 질문, 계획, 검사, 검토 단계를 거치며 자율적으로 일하도록 돕는 무료 플러그인이다.</p>
+<p class="tags">#클로드 #클로드코드 #Superpowers #인공지능 #AI개발도구</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261212-claude-code-superpowers-plugin.jpg" alt=""></div>
+<ol>
+<li>Superpowers는 클로드 코드에 일하는 순서를 구성해 주는 무료 플러그인으로 앤트로픽 공식 플러그인 장터에 등록되어 있다.</li>
+<li>개발자 제시 빈센트가 제작하였으며 작업을 요청받으면 곧바로 만들지 않고 먼저 사용자의 의도를 질문하여 확인한다.</li>
+<li>요구사항 확인이 끝나면 작업을 2~5분 단위로 잘게 쪼개어 단계별 실행 및 확인 계획표를 세운다.</li>
+<li>본격적인 개발 전에 완료 여부를 판별할 검사를 먼저 만들고, 검사를 통과할 만큼만 개발한 뒤 스스로 검토하는 TDD 방식을 취한다.</li>
+<li>작업마다 새로운 일꾼을 배정해 두어 시간씩 혼자 일할 수 있으며, 문제가 생기면 원인부터 찾는 4단계를 통해 수정한다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/p/DgwJL4YASfi/" rel="noopener noreferrer" target="_blank">원문 보기 (engineer.max.ai)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
