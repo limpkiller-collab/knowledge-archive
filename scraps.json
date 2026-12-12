@@ -1,5 +1,36 @@
 [
   {
+    "id": "scrap-20261213-claude-top-5-skills",
+    "title": "클로드 무료 스킬 및 도구 추천 TOP 5",
+    "file": "cards/scrap-20261213-claude-top-5-skills.html",
+    "date": "2026-12-13",
+    "source": "clauder.kr",
+    "sourceUrl": "https://www.instagram.com/p/Dgujbr4k8Qf/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "Claude",
+      "AI도구",
+      "클로드스킬",
+      "생산성"
+    ],
+    "summary": "클로드에서 효율적으로 활용할 수 있는 대표적인 무료 스킬 및 보조 도구 5종의 핵심 기능과 설치 방법을 정리했다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-top-5-skills.jpg",
+    "coverWord": "클로드 스킬",
+    "images": [
+      "covers/scrap-20261213-claude-top-5-skills/01.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/02.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/03.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/04.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/05.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/06.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/07.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/08.jpg",
+      "covers/scrap-20261213-claude-top-5-skills/09.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261212-ai-group-chat-collaboration",
     "title": "여러 AI 모델을 한곳에 초대해 협업시키는 AI 단톡방 서비스",
     "file": "cards/scrap-20261212-ai-group-chat-collaboration.html",
