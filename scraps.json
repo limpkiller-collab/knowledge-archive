@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261213-claude-law-mcp-guide",
+    "title": "클로드에 법제처 공식 MCP 연결해 정확한 법령 근거 확인하기",
+    "file": "cards/scrap-20261213-claude-law-mcp-guide.html",
+    "date": "2026-12-13",
+    "source": "네이버 블로그 | 학교행정실, AI로 칼퇴하기",
+    "sourceUrl": "https://m.blog.naver.com/kaltoe_lab/224508665296",
+    "sourceType": "article",
+    "tags": [
+      "클로드",
+      "MCP",
+      "법제처",
+      "법령검색",
+      "업무자동화"
+    ],
+    "summary": "법제처의 공식 MCP 커넥터를 클로드에 연결하여 별도의 가입이나 인증키 없이 국가법령정보센터의 정확한 현행 조문과 링크, 신구조문대비표를 바로 조회하는 방법입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-law-mcp-guide.jpg",
+    "coverWord": "법제처 MCP"
+  },
+  {
     "id": "scrap-20261213-claude-advisor-setting",
     "title": "클로드 토큰 절약을 위한 앤트로픽의 공식 /advisor 설정법",
     "file": "cards/scrap-20261213-claude-advisor-setting.html",
