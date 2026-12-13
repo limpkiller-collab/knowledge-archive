@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261213-claude-advisor-setting",
+    "title": "클로드 토큰 절약을 위한 앤트로픽의 공식 /advisor 설정법",
+    "file": "cards/scrap-20261213-claude-advisor-setting.html",
+    "date": "2026-12-13",
+    "source": "gukbi.ai",
+    "sourceUrl": "https://www.instagram.com/reel/Dgua-sFBOOz/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "앤트로픽",
+      "AI도구",
+      "토큰절약"
+    ],
+    "summary": "소넷이 기본 실무를 수행하고 오퍼스가 자문 역할을 하도록 /advisor 설정을 적용해 작업 성격에 따라 토큰 비용을 절감할 수 있다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-advisor-setting.jpg",
+    "coverWord": "클로드 설정"
+  },
+  {
     "id": "scrap-20261213-claude-language-tutor-prompts",
     "title": "클로드를 원어민 튜터로 바꾸는 프롬프트 7가지",
     "file": "cards/scrap-20261213-claude-language-tutor-prompts.html",
