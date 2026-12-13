@@ -88,39 +88,6 @@
     "coverWord": "클로드 영상분석"
   },
   {
-    "id": "scrap-20261213-claude-github-tools",
-    "title": "클로드의 한계를 보완하는 추천 깃허브 오픈소스 10선",
-    "file": "cards/scrap-20261213-claude-github-tools.html",
-    "date": "2026-12-13",
-    "source": "31brand",
-    "sourceUrl": "https://www.instagram.com/p/DgWXA7wE7dM/",
-    "sourceType": "instagram_post",
-    "tags": [
-      "클로드",
-      "AI도구",
-      "깃허브",
-      "생산성"
-    ],
-    "summary": "클로드의 디자인, 글 다듬기, 토큰 절약 및 정보 수집 능력을 확장해 주는 오픈소스 도구들을 소개한다.",
-    "category": "테크",
-    "cover": "covers/scrap-20261213-claude-github-tools.jpg",
-    "coverWord": "클로드 꿀팁",
-    "images": [
-      "covers/scrap-20261213-claude-github-tools/01.jpg",
-      "covers/scrap-20261213-claude-github-tools/02.jpg",
-      "covers/scrap-20261213-claude-github-tools/03.jpg",
-      "covers/scrap-20261213-claude-github-tools/04.jpg",
-      "covers/scrap-20261213-claude-github-tools/05.jpg",
-      "covers/scrap-20261213-claude-github-tools/06.jpg",
-      "covers/scrap-20261213-claude-github-tools/07.jpg",
-      "covers/scrap-20261213-claude-github-tools/08.jpg",
-      "covers/scrap-20261213-claude-github-tools/09.jpg",
-      "covers/scrap-20261213-claude-github-tools/10.jpg",
-      "covers/scrap-20261213-claude-github-tools/11.jpg",
-      "covers/scrap-20261213-claude-github-tools/12.jpg"
-    ]
-  },
-  {
     "id": "scrap-20261213-claude-tuning-github-repos",
     "title": "클로드의 성능과 활용도를 높여주는 오픈소스 깃허브 레포 10선",
     "file": "cards/scrap-20261213-claude-tuning-github-repos.html",
