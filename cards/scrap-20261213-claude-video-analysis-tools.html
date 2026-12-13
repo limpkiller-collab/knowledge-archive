@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>클로드 영상 분석 기능을 확장하는 오픈소스 도구 5선</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-13</div>
+<h1>클로드 영상 분석 기능을 확장하는 오픈소스 도구 5선</h1>
+<p class="summary">클로드에 부족한 영상 탐색, 다운로드, 화면 및 음성 인식, 영상 재생성 기능을 보완해 주는 주요 오픈소스 도구 5가지를 소개한다.</p>
+<p class="tags">#클로드 #영상분석 #오픈소스 #AI도구 #릴스분석</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261213-claude-video-analysis-tools.jpg" alt=""></div>
+<ol>
+<li>클로드는 기본적으로 영상이나 음성을 직접 확인하지 못하고 텍스트 정보에 의존해 답변한다.</li>
+<li>에이전트 리치(AgentReach)는 유튜브, 인스타그램, X, 레딧 등 주요 플랫폼에서 트렌드 영상을 탐색해 준다.</li>
+<li>yt-dlp는 다양한 플랫폼에서 최고 화질의 영상, 오디오, 재생목록을 직접 내려받을 수 있는 도구다.</li>
+<li>워치(watche)는 초 단위의 화면 장면과 대사를 매칭하여 클로드가 영상을 시각적으로 분석하도록 지원한다.</li>
+<li>이어샷(earshot)은 영상의 오디오를 분석해 설명하고 필요한 효과음을 직접 생성하는 역할을 한다.</li>
+<li>오픈몽타주(OpenMontage)는 원본 영상의 훅과 구성을 유지하면서 새로운 주제의 영상을 제작하고 기획안과 비용을 미리 제시한다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/Dg4aYPkSFvV/" rel="noopener noreferrer" target="_blank">원문 보기 (beanie.owl)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

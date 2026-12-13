@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261213-claude-video-analysis-tools",
+    "title": "클로드 영상 분석 기능을 확장하는 오픈소스 도구 5선",
+    "file": "cards/scrap-20261213-claude-video-analysis-tools.html",
+    "date": "2026-12-13",
+    "source": "beanie.owl",
+    "sourceUrl": "https://www.instagram.com/reel/Dg4aYPkSFvV/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "영상분석",
+      "오픈소스",
+      "AI도구",
+      "릴스분석"
+    ],
+    "summary": "클로드에 부족한 영상 탐색, 다운로드, 화면 및 음성 인식, 영상 재생성 기능을 보완해 주는 주요 오픈소스 도구 5가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261213-claude-video-analysis-tools.jpg",
+    "coverWord": "클로드 영상분석"
+  },
+  {
     "id": "scrap-20261213-claude-github-tools",
     "title": "클로드의 한계를 보완하는 추천 깃허브 오픈소스 10선",
     "file": "cards/scrap-20261213-claude-github-tools.html",
