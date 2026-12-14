@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261215-chatgpt-new-year-bingo",
+    "title": "챗GPT 질문 3개로 만드는 새해 목표 빙고판 프롬프트",
+    "file": "cards/scrap-20261215-chatgpt-new-year-bingo.html",
+    "date": "2026-12-15",
+    "source": "grappt_",
+    "sourceUrl": "https://www.instagram.com/reel/Dg7lyc2oJC8/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "챗GPT",
+      "ChatGPT",
+      "새해목표",
+      "목표관리",
+      "프롬프트"
+    ],
+    "summary": "챗GPT와의 이전 대화 분석을 통해 약점을 파악하고 이를 보완할 새해 목표를 5x5 빙고판 형태로 설계하는 방법입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-chatgpt-new-year-bingo.jpg",
+    "coverWord": "목표 빙고판"
+  },
+  {
     "id": "scrap-20261214-free-llm-api-claude-limit",
     "title": "무료 LLM API를 모아 클로드 한도를 잇는 오픈소스 FreeLLMAPI",
     "file": "cards/scrap-20261214-free-llm-api-claude-limit.html",
