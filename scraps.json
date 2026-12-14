@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261214-free-llm-api-claude-limit",
+    "title": "무료 LLM API를 모아 클로드 한도를 잇는 오픈소스 FreeLLMAPI",
+    "file": "cards/scrap-20261214-free-llm-api-claude-limit.html",
+    "date": "2026-12-14",
+    "source": "turnit.kr",
+    "sourceUrl": "https://www.instagram.com/reel/DgM8Ed0hXLI/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "FreeLLMAPI",
+      "오픈소스",
+      "LLM",
+      "AI도구"
+    ],
+    "summary": "87개 제공자의 무료 LLM API를 하나로 묶어 클로드 코드의 사용 한도에 걸렸을 때 작업을 이어갈 수 있게 돕는 오픈소스 FreeLLMAPI를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261214-free-llm-api-claude-limit.jpg",
+    "coverWord": "클로드 한도"
+  },
+  {
     "id": "scrap-20261214-claude-essential-plugins",
     "title": "클로드 활용도를 극대화하는 필수 플러그인 3종",
     "file": "cards/scrap-20261214-claude-essential-plugins.html",
