@@ -1,5 +1,38 @@
 [
   {
+    "id": "scrap-20261214-trip-going-recommended-destinations",
+    "title": "트립고잉 연말결산: 에디터들이 선정한 추천 여행지",
+    "file": "cards/scrap-20261214-trip-going-recommended-destinations.html",
+    "date": "2026-12-14",
+    "source": "_tripgoing",
+    "sourceUrl": "https://www.instagram.com/p/Dg7Iz4Sk87g/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "여행지추천",
+      "트립고잉",
+      "해외여행",
+      "여행에디터"
+    ],
+    "summary": "트립고잉 에디터들이 직접 다녀온 후 오래 기억에 남는 추천 여행지와 각 장소의 매력을 소개합니다.",
+    "category": "문화∙여가",
+    "cover": "covers/scrap-20261214-trip-going-recommended-destinations.jpg",
+    "coverWord": "추천 여행지",
+    "images": [
+      "covers/scrap-20261214-trip-going-recommended-destinations/01.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/02.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/03.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/04.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/05.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/06.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/07.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/08.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/09.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/10.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/11.jpg",
+      "covers/scrap-20261214-trip-going-recommended-destinations/12.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261214-ai-event-auto-apply",
     "title": "피클을 활용한 이벤트 자동 응모 및 기프티콘 현금화 방법",
     "file": "cards/scrap-20261214-ai-event-auto-apply.html",

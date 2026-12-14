@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>트립고잉 연말결산: 에디터들이 선정한 추천 여행지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">문화∙여가 · 인스타그램 · 2026-12-14</div>
+<h1>트립고잉 연말결산: 에디터들이 선정한 추천 여행지</h1>
+<p class="summary">트립고잉 에디터들이 직접 다녀온 후 오래 기억에 남는 추천 여행지와 각 장소의 매력을 소개합니다.</p>
+<p class="tags">#여행지추천 #트립고잉 #해외여행 #여행에디터</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261214-trip-going-recommended-destinations.jpg" alt=""></div>
+<ol>
+<li>스페인의 마요르카는 아름다운 바다색과 여유로운 지중해 분위기를 느낄 수 있는 곳입니다.</li>
+<li>호주 시드니의 옵저버토리 힐 공원은 바쁜 일상 속에서 여유를 만끽할 수 있는 힐링 명소입니다.</li>
+<li>이탈리아 카프리섬은 짙푸른 지중해와 절벽 풍경 속에서 수영과 태닝을 즐기기 좋습니다.</li>
+<li>아이슬란드는 오로라, 빙하 호수, 거대한 폭포 등 비현실적인 광활한 자연경관을 선사합니다.</li>
+<li>인도 자이살메르는 낙타를 타고 모래언덕을 건너 광활한 사막과 쏟아지는 밤하늘의 별을 경험할 수 있습니다.</li>
+<li>미국 뉴욕은 타임스퀘어와 박물관 등 볼거리가 풍부하며 세계인들과 교류하며 시야를 넓힐 수 있습니다.</li>
+<li>오스트리아 잘츠부르크와 이탈리아 타오르미나, 스페인 세비야 등 도시와 자연의 독보적인 정취를 자랑하는 명소들이 추천되었습니다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/p/Dg7Iz4Sk87g/" rel="noopener noreferrer" target="_blank">원문 보기 (_tripgoing)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
