@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261214-ai-event-auto-apply",
+    "title": "피클을 활용한 이벤트 자동 응모 및 기프티콘 현금화 방법",
+    "file": "cards/scrap-20261214-ai-event-auto-apply.html",
+    "date": "2026-12-14",
+    "source": "hobbzip",
+    "sourceUrl": "https://www.instagram.com/reel/Dg1bLy4Iyn-/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "피클",
+      "앱테크",
+      "이벤트응모",
+      "기프티콘",
+      "AI활용"
+    ],
+    "summary": "AI 도구인 피클을 활용해 다양한 이벤트 사이트에 자동으로 대량 응모하고 당첨된 기프티콘을 현금화하는 팁을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261214-ai-event-auto-apply.jpg",
+    "coverWord": "이벤트 자동응모"
+  },
+  {
     "id": "scrap-20261213-claude-law-mcp-guide",
     "title": "클로드에 법제처 공식 MCP 연결해 정확한 법령 근거 확인하기",
     "file": "cards/scrap-20261213-claude-law-mcp-guide.html",
