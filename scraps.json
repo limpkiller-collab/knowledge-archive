@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261215-github-trending-top10-december",
+    "title": "12월 둘째 주 깃허브 트렌딩 오픈소스 TOP 10",
+    "file": "cards/scrap-20261215-github-trending-top10-december.html",
+    "date": "2026-12-15",
+    "source": "aiscene.kr",
+    "sourceUrl": "https://www.instagram.com/reel/Dg7S-vyAiyH/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "깃허브",
+      "오픈소스",
+      "로컬AI",
+      "Orca",
+      "AI에이전트"
+    ],
+    "summary": "12월 13일 기준 깃허브 인기 순위에서는 로컬 AI 구동 엔진과 슬랙 연동 자동화 도구들이 주목받으며 오르카(Orca)가 2주 연속 1위를 차지했습니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-github-trending-top10-december.jpg",
+    "coverWord": "깃허브 1위"
+  },
+  {
     "id": "scrap-20261215-claude-youtube-to-skill",
     "title": "유튜브 강의를 학습해 스킬 파일로 만드는 클로드 활용법",
     "file": "cards/scrap-20261215-claude-youtube-to-skill.html",
