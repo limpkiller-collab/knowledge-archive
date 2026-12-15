@@ -1,5 +1,35 @@
 [
   {
+    "id": "scrap-20261215-claude-app-installation-guide",
+    "title": "클로드로 만든 앱을 데스크톱에 설치하고 권한 설정하는 방법",
+    "file": "cards/scrap-20261215-claude-app-installation-guide.html",
+    "date": "2026-12-15",
+    "source": "sebia.ai",
+    "sourceUrl": "https://www.instagram.com/p/DgPDLAQn226/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "Claude",
+      "아티팩트",
+      "AI활용",
+      "데스크톱앱"
+    ],
+    "summary": "클로드에서 자연어로 제작한 앱을 맥과 윈도우 환경에 데스크톱 앱으로 직접 설치하고 3단계 권한을 제어하는 기능이 제공된다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-claude-app-installation-guide.jpg",
+    "coverWord": "클로드 앱",
+    "images": [
+      "covers/scrap-20261215-claude-app-installation-guide/01.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/02.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/03.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/04.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/05.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/06.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/07.jpg",
+      "covers/scrap-20261215-claude-app-installation-guide/08.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261215-claude-custom-mobile-widgets",
     "title": "클로드 모바일 앱 위젯 생성 기능 출시",
     "file": "cards/scrap-20261215-claude-custom-mobile-widgets.html",
