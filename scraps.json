@@ -1,5 +1,38 @@
 [
   {
+    "id": "scrap-20261215-hakodate-winter-travel-guide",
+    "title": "겨울 홋카이도 여행: 하코다테 겨울 명소 추천",
+    "file": "cards/scrap-20261215-hakodate-winter-travel-guide.html",
+    "date": "2026-12-15",
+    "source": "_tripgoing",
+    "sourceUrl": "https://www.instagram.com/p/Dgw1YBNE3Aj/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "하코다테",
+      "홋카이도",
+      "일본여행",
+      "겨울여행",
+      "하코다테여행"
+    ],
+    "summary": "붉은 벽돌 창고, 온천, 설경과 야경이 어우러진 일본 홋카이도 하코다테의 대표적인 겨울 여행 명소들을 소개합니다.",
+    "category": "문화∙여가",
+    "cover": "covers/scrap-20261215-hakodate-winter-travel-guide.jpg",
+    "coverWord": "하코다테",
+    "images": [
+      "covers/scrap-20261215-hakodate-winter-travel-guide/01.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/02.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/03.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/04.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/05.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/06.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/07.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/08.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/09.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/10.jpg",
+      "covers/scrap-20261215-hakodate-winter-travel-guide/11.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261215-free-open-generative-ai",
     "title": "오픈소스 Open Generative AI로 무료 AI 스튜디오 구축하기",
     "file": "cards/scrap-20261215-free-open-generative-ai.html",
