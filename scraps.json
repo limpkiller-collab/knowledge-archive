@@ -1,5 +1,29 @@
 [
   {
+    "id": "scrap-20261215-github-weekly-trending-top10",
+    "title": "12월 13일 깃허브 주간 트렌딩 TOP 10 및 신인 저장소",
+    "file": "cards/scrap-20261215-github-weekly-trending-top10.html",
+    "date": "2026-12-15",
+    "source": "aiscene.kr",
+    "sourceUrl": "https://www.threads.com/@aiscene.kr/post/Dg7S9rIgP_3",
+    "sourceType": "threads",
+    "tags": [
+      "깃허브",
+      "오픈소스",
+      "AI도구",
+      "개발트렌드",
+      "오르카"
+    ],
+    "summary": "stablyai/orca가 2주 연속 1위를 차지한 가운데, 로컬 AI 구동 도구와 신규 인기 프로젝트를 포함한 깃허브 주간 트렌딩 순위가 발표되었다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-github-weekly-trending-top10.jpg",
+    "coverWord": "깃허브 트렌딩",
+    "images": [
+      "covers/scrap-20261215-github-weekly-trending-top10/01.jpg",
+      "covers/scrap-20261215-github-weekly-trending-top10/02.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261215-chatgpt-new-year-bingo",
     "title": "챗GPT 질문 3개로 만드는 새해 목표 빙고판 프롬프트",
     "file": "cards/scrap-20261215-chatgpt-new-year-bingo.html",
