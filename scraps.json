@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261215-free-open-generative-ai",
+    "title": "오픈소스 Open Generative AI로 무료 AI 스튜디오 구축하기",
+    "file": "cards/scrap-20261215-free-open-generative-ai.html",
+    "date": "2026-12-15",
+    "source": "engineer.max.ai",
+    "sourceUrl": "https://www.instagram.com/reel/DgcLv5_JxFo/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "OpenGenerativeAI",
+      "힉스필드",
+      "오픈소스",
+      "AI영상"
+    ],
+    "summary": "유료 구독 서비스 대신 오픈소스 Open Generative AI를 활용해 로컬 환경에서 무료로 이미지와 영상을 생성하는 방법입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-free-open-generative-ai.jpg",
+    "coverWord": "무료 AI 스튜디오"
+  },
+  {
     "id": "scrap-20261215-github-trending-top10-december",
     "title": "12월 둘째 주 깃허브 트렌딩 오픈소스 TOP 10",
     "file": "cards/scrap-20261215-github-trending-top10-december.html",
