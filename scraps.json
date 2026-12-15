@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261215-claude-youtube-to-skill",
+    "title": "유튜브 강의를 학습해 스킬 파일로 만드는 클로드 활용법",
+    "file": "cards/scrap-20261215-claude-youtube-to-skill.html",
+    "date": "2026-12-15",
+    "source": "gukbi.ai",
+    "sourceUrl": "https://www.instagram.com/reel/Dg60htoBRVQ/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "유튜브",
+      "AI활용",
+      "클로드코드"
+    ],
+    "summary": "유튜브 영상의 자막과 화면을 함께 분석하여 클로드에서 지속적으로 재활용할 수 있는 스킬 파일로 자동 변환하는 방법이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-claude-youtube-to-skill.jpg",
+    "coverWord": "클로드 유튜브"
+  },
+  {
     "id": "scrap-20261215-github-weekly-trending-top10",
     "title": "12월 13일 깃허브 주간 트렌딩 TOP 10 및 신인 저장소",
     "file": "cards/scrap-20261215-github-weekly-trending-top10.html",
