@@ -1,5 +1,36 @@
 [
   {
+    "id": "scrap-20261215-claude-custom-mobile-widgets",
+    "title": "클로드 모바일 앱 위젯 생성 기능 출시",
+    "file": "cards/scrap-20261215-claude-custom-mobile-widgets.html",
+    "date": "2026-12-15",
+    "source": "prompt_what",
+    "sourceUrl": "https://www.instagram.com/p/Dg9N0Ujkaty/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "앤트로픽",
+      "위젯",
+      "생성형AI",
+      "모바일앱"
+    ],
+    "summary": "앤트로픽이 채팅으로 원하는 내용과 디자인을 설명하면 스마트폰 홈 화면 위젯을 자동으로 제작해 주는 기능을 클로드 모바일 앱에 공개했습니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261215-claude-custom-mobile-widgets.jpg",
+    "coverWord": "클로드 위젯",
+    "images": [
+      "covers/scrap-20261215-claude-custom-mobile-widgets/01.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/02.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/03.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/04.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/05.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/06.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/07.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/08.jpg",
+      "covers/scrap-20261215-claude-custom-mobile-widgets/09.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261215-free-web-hosting-claude",
     "title": "클로드로 만든 사이트 무료로 인터넷에 올리는 4가지 방법",
     "file": "cards/scrap-20261215-free-web-hosting-claude.html",
