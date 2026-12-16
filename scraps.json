@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261216-claude-web-design-plugins",
+    "title": "클로드로 전문가 수준의 웹사이트를 디자인하는 필수 플러그인 5가지",
+    "file": "cards/scrap-20261216-claude-web-design-plugins.html",
+    "date": "2026-12-16",
+    "source": "hongik.man",
+    "sourceUrl": "https://www.instagram.com/reel/DhAI98ooevc/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "웹디자인",
+      "UIUX",
+      "바이브코딩",
+      "생성형AI"
+    ],
+    "summary": "클로드 기반 웹 디자인 시 AI 특유의 느낌을 지우고 완성도를 높여주는 디자인 시스템, 템플릿, 애니메이션 도구 5가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261216-claude-web-design-plugins.jpg",
+    "coverWord": "클로드 웹디자인"
+  },
+  {
     "id": "scrap-20261216-lumeo-multi-ai-platform",
     "title": "여러 AI 모델을 통합 제어하는 데스크톱 프로그램 LUMEO",
     "file": "cards/scrap-20261216-lumeo-multi-ai-platform.html",
