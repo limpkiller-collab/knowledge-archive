@@ -18,6 +18,20 @@ WATCH_PROMPT = """이 영상의 내용을 한국어로 빠짐없이 글로 풀�
 첫 줄에 영상 제목과 채널 이름을 적는다. 이어서 영상이 말하는 주장, 근거, 수치, 순서, 예시를 시간 순서대로 적는다.
 화면에만 나오는 글자나 도표의 내용도 포함한다. 의견이나 평가는 덧붙이지 않는다."""
 APIFY = "https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items"
+# 열람 제한 응답의 description은 링크 미리보기 문구다: '25 likes, 30 comments - 계정 on December 15, 2026: "캡션". '
+OG_CAPTION = re.compile(r'^.*? on [A-Z][a-z]+ \d{1,2}, \d{4}: "(.*)"\.?\s*$', re.S)
+
+
+def _fill_restricted(item: dict) -> None:
+    """열람 제한(restricted_page) 응답은 caption·displayUrl·ownerUsername 대신 description·image·user를 준다.
+    있는 값을 같은 이름으로 옮겨 담아 뒤 단계가 그대로 쓰게 한다."""
+    if not item.get("caption") and item.get("description"):
+        m = OG_CAPTION.match(item["description"])
+        item["caption"] = (m.group(1) if m else item["description"]).strip()
+    if not item.get("displayUrl") and item.get("image"):
+        item["displayUrl"] = item["image"]
+    if not item.get("ownerUsername") and (item.get("user") or {}).get("username"):
+        item["ownerUsername"] = item["user"]["username"]
 
 
 def _apify(actor: str, payload: dict) -> dict:
@@ -32,6 +46,7 @@ def _apify(actor: str, payload: dict) -> dict:
         raise ExtractError("게시물을 가져오지 못했습니다 (비공개이거나 차단됨)")
     if items[0].get("error"):
         print(f"apify item error: {items[0].get('error')} / {str(items[0].get('errorDescription'))[:200]}")
+        _fill_restricted(items[0])
         # 인스타그램이 로그인하지 않은 방문자에게 일부 정보만 주는 게시물이 있다. 캡션이라도 있으면 그것으로 진행한다.
         if not (items[0].get("caption") or items[0].get("displayUrl")):
             raise ExtractError("게시물을 가져오지 못했습니다 (비공개이거나 열람이 제한됨)")

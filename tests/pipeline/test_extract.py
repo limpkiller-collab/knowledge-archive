@@ -114,3 +114,38 @@ def test_threads_video_transcription_failure_becomes_warning():
         raise ValueError("too large")
     ex = extract._from_threads("https://www.threads.com/share/x", THREADS_HTML, EMBED_HTML, transcribe=boom)
     assert ex.transcript == "" and len(ex.warnings) == 1
+
+
+def test_restricted_page_uses_preview_description(monkeypatch):
+    # 연령 제한 게시물에 Apify가 실제로 주는 모양: caption·displayUrl 없이 description·image·user만 온다.
+    item = {"url": "https://www.instagram.com/p/A/", "error": "restricted_page",
+            "errorDescription": "Restricted access, only partial data available.",
+            "user": {"username": "someone"}, "image": "https://cdn/t.jpg",
+            "description": '25 likes, 30 comments - someone on December 15, 2026: "첫 줄\n\n#태그". '}
+
+    class Resp:
+        status_code = 200
+
+        def json(self):
+            return [dict(item)]
+
+    monkeypatch.setenv("APIFY_TOKEN", "x")
+    monkeypatch.setattr(extract.requests, "post", lambda *a, **k: Resp())
+    got = extract._apify(extract.IG_ACTOR, {})
+    assert got["_partial"] and got["caption"] == "첫 줄\n\n#태그"
+    ex = extract._from_instagram("https://www.instagram.com/p/A/", "instagram_post", got, transcribe=None)
+    assert ex.text == "첫 줄\n\n#태그" and ex.author == "someone" and ex.thumbnail_url == "https://cdn/t.jpg"
+    assert any("일부 정보" in w for w in ex.warnings)
+
+
+def test_restricted_page_without_content_still_fails(monkeypatch):
+    class Resp:
+        status_code = 200
+
+        def json(self):
+            return [{"url": "https://www.instagram.com/reel/A/", "error": "restricted_page"}]
+
+    monkeypatch.setenv("APIFY_TOKEN", "x")
+    monkeypatch.setattr(extract.requests, "post", lambda *a, **k: Resp())
+    with pytest.raises(extract.ExtractError):
+        extract._apify(extract.IG_ACTOR, {})
