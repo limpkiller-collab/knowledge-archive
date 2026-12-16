@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261216-browser-use-ai-agent",
+    "title": "브라우저를 직접 조작하는 AI 에이전트 Browser Use",
+    "file": "cards/scrap-20261216-browser-use-ai-agent.html",
+    "date": "2026-12-16",
+    "source": "ai.ainow",
+    "sourceUrl": "https://www.instagram.com/p/Dg9ysN4Hbwp/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "BrowserUse",
+      "AI에이전트",
+      "브라우저자동화",
+      "클로드코드"
+    ],
+    "summary": "AI가 웹 브라우저를 조작하여 검색, 클릭, 정보 입력 등의 작업을 대신 수행하는 오픈소스 도구 Browser Use의 주요 기능과 사용법을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261216-browser-use-ai-agent.jpg",
+    "coverWord": "Browser Use",
+    "partial": true
+  },
+  {
     "id": "scrap-20261216-grok-for-builders-free",
     "title": "xAI &#x27;Grok for Builders&#x27; 신청 안내 (월 $200 Grok Ultra 무료 제공)",
     "file": "cards/scrap-20261216-grok-for-builders-free.html",
