@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261216-claude-code-iphone-organize",
+    "title": "클로드 코드를 활용한 아이폰 앱 폴더 및 홈 화면 자동 정리법",
+    "file": "cards/scrap-20261216-claude-code-iphone-organize.html",
+    "date": "2026-12-16",
+    "source": "nookitokki",
+    "sourceUrl": "https://www.instagram.com/p/Dg6a3QinwK6/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드코드",
+      "아이폰",
+      "홈화면정리",
+      "생산성도구"
+    ],
+    "summary": "맥과 무료 앱 Apple Configurator, 클로드 코드를 활용해 아이폰 앱을 카테고리별 폴더로 자동 정리할 수 있습니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261216-claude-code-iphone-organize.jpg",
+    "coverWord": "아이폰 정리",
+    "partial": true
+  },
+  {
     "id": "scrap-20261215-claude-app-installation-guide",
     "title": "클로드로 만든 앱을 데스크톱에 설치하고 권한 설정하는 방법",
     "file": "cards/scrap-20261215-claude-app-installation-guide.html",
