@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261217-claude-explore-beta",
+    "title": "클로드 Explore 기능 출시 및 활용법",
+    "file": "cards/scrap-20261217-claude-explore-beta.html",
+    "date": "2026-12-17",
+    "source": "gukbi.ai",
+    "sourceUrl": "https://www.instagram.com/reel/DhAcjUeBq1v/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "클로드익스플로어",
+      "생성형AI",
+      "노코드"
+    ],
+    "summary": "클로드에 다른 사용자가 만든 앱을 로그인 없이 둘러보고 버튼 하나로 비공개 복사해 수정할 수 있는 Explore 기능이 베타로 출시되었습니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261217-claude-explore-beta.jpg",
+    "coverWord": "클로드 Explore"
+  },
+  {
     "id": "scrap-20261217-claude-web-design-setup",
     "title": "클로드로 완성도 높은 웹사이트를 제작하는 핵심 세팅법",
     "file": "cards/scrap-20261217-claude-web-design-setup.html",
