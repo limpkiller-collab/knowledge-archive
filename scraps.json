@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261217-claude-web-design-setup",
+    "title": "클로드로 완성도 높은 웹사이트를 제작하는 핵심 세팅법",
+    "file": "cards/scrap-20261217-claude-web-design-setup.html",
+    "date": "2026-12-17",
+    "source": "lazy_owen",
+    "sourceUrl": "https://www.instagram.com/reel/DgpOw2RMvRv/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "클로드",
+      "웹디자인",
+      "ClaudeCode",
+      "MCP"
+    ],
+    "summary": "클로드의 디자인 한계를 극복하고 실제 웹사이트 완성도를 높이기 위해 필요한 전용 디자인 스킬과 도구 연동 세팅을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261217-claude-web-design-setup.jpg",
+    "coverWord": "웹사이트 세팅"
+  },
+  {
     "id": "scrap-20261217-claude-code-design-skills",
     "title": "클로드 디자인에서 AI 티 지우는 스킬 5가지",
     "file": "cards/scrap-20261217-claude-code-design-skills.html",
