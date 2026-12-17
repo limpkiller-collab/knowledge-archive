@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261217-claude-code-design-skills",
+    "title": "클로드 디자인에서 AI 티 지우는 스킬 5가지",
+    "file": "cards/scrap-20261217-claude-code-design-skills.html",
+    "date": "2026-12-17",
+    "source": "aisee.kr",
+    "sourceUrl": "https://www.instagram.com/p/Dgof6_Dgt-C/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "디자인",
+      "ClaudeCode",
+      "AI디자인"
+    ],
+    "summary": "클로드 코드(Claude Code) 기반 디자인에서 AI 특유의 느낌을 덜어내고 화면 구성을 개선하는 5가지 팁을 다룹니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261217-claude-code-design-skills.jpg",
+    "coverWord": "클로드 디자인"
+  },
+  {
     "id": "scrap-20261217-claude-code-ultron-agents",
     "title": "클로드 코드로 구축하는 12개 AI 에이전트 시스템 &#x27;울트론&#x27;",
     "file": "cards/scrap-20261217-claude-code-ultron-agents.html",
