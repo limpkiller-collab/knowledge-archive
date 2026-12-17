@@ -1,5 +1,32 @@
 [
   {
+    "id": "scrap-20261217-freefall-open-source-skydive",
+    "title": "OpenAI &#x27;Skydive&#x27;의 오픈소스 대안 &#x27;Freefall&#x27;",
+    "file": "cards/scrap-20261217-freefall-open-source-skydive.html",
+    "date": "2026-12-17",
+    "source": "aibrary_ai",
+    "sourceUrl": "https://www.threads.com/@aibrary_ai/post/Dg-k1MSkyEx",
+    "sourceType": "threads",
+    "tags": [
+      "Freefall",
+      "Skydive",
+      "오픈소스",
+      "맥OS",
+      "AI에이전트"
+    ],
+    "summary": "OpenAI가 음성으로 맥을 제어하는 Skydive를 공개하자마자 여러 AI 모델을 지원하는 오픈소스 프로젝트 Freefall이 등장했다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261217-freefall-open-source-skydive.jpg",
+    "coverWord": "Freefall",
+    "images": [
+      "covers/scrap-20261217-freefall-open-source-skydive/01.jpg",
+      "covers/scrap-20261217-freefall-open-source-skydive/02.jpg",
+      "covers/scrap-20261217-freefall-open-source-skydive/03.jpg",
+      "covers/scrap-20261217-freefall-open-source-skydive/04.jpg",
+      "covers/scrap-20261217-freefall-open-source-skydive/05.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261217-claude-explore-beta",
     "title": "클로드 Explore 기능 출시 및 활용법",
     "file": "cards/scrap-20261217-claude-explore-beta.html",
