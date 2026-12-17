@@ -1,5 +1,35 @@
 [
   {
+    "id": "scrap-20261217-claude-code-ultron-agents",
+    "title": "클로드 코드로 구축하는 12개 AI 에이전트 시스템 &#x27;울트론&#x27;",
+    "file": "cards/scrap-20261217-claude-code-ultron-agents.html",
+    "date": "2026-12-17",
+    "source": "lazy_owen",
+    "sourceUrl": "https://www.instagram.com/p/DhBoziEjHRW/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "ClaudeCode",
+      "AI에이전트",
+      "울트론",
+      "업무자동화",
+      "멀티에이전트"
+    ],
+    "summary": "클로드 코드를 기반으로 마스터 에이전트가 12개의 전문 에이전트를 총괄해 개발, 마케팅, 사업 운영, 자기 개선 루프까지 수행하는 멀티 에이전트 자동화 시스템 &#x27;울트론&#x27;의 구조와 활용법을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261217-claude-code-ultron-agents.jpg",
+    "coverWord": "울트론",
+    "images": [
+      "covers/scrap-20261217-claude-code-ultron-agents/01.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/02.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/03.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/04.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/05.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/06.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/07.jpg",
+      "covers/scrap-20261217-claude-code-ultron-agents/08.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261217-claude-reel-editing-5-steps",
     "title": "Claude로 릴스 영상 편집하는 5단계 워크플로우",
     "file": "cards/scrap-20261217-claude-reel-editing-5-steps.html",
