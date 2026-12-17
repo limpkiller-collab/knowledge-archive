@@ -1,5 +1,38 @@
 [
   {
+    "id": "scrap-20261217-claude-reel-editing-5-steps",
+    "title": "Claude로 릴스 영상 편집하는 5단계 워크플로우",
+    "file": "cards/scrap-20261217-claude-reel-editing-5-steps.html",
+    "date": "2026-12-17",
+    "source": "hongik.man",
+    "sourceUrl": "https://www.instagram.com/p/Dg_0hGzoGem/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "Claude",
+      "AI영상편집",
+      "릴스제작",
+      "숏폼",
+      "프롬프트엔지니어링"
+    ],
+    "summary": "Claude에게 큰 프롬프트 하나를 주는 대신 받아쓰기, 인물 분리, 자막, 모션, 사운드의 5단계로 나누어 지시해 완성도 높은 릴스를 제작하는 방법이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261217-claude-reel-editing-5-steps.jpg",
+    "coverWord": "클로드 영상편집",
+    "images": [
+      "covers/scrap-20261217-claude-reel-editing-5-steps/01.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/02.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/03.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/04.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/05.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/06.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/07.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/08.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/09.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/10.jpg",
+      "covers/scrap-20261217-claude-reel-editing-5-steps/11.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261217-claude-skills-and-mcp-guide",
     "title": "클로드의 잠재력을 극대화하는 분야별 플러그인·스킬·MCP 도구 가이드",
     "file": "cards/scrap-20261217-claude-skills-and-mcp-guide.html",
