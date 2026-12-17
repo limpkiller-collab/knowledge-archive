@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261217-forge-ai-automation-cheatsheet",
+    "title": "FORGE 2026 실전 AI 자동화 치트시트 v2",
+    "file": "cards/scrap-20261217-forge-ai-automation-cheatsheet.html",
+    "date": "2026-12-17",
+    "source": "보낸 PDF",
+    "sourceUrl": "https://github.com/limpkiller-collab/knowledge-archive-inbox/tree/main/inbox/20261217-212741",
+    "sourceType": "pdf",
+    "tags": [
+      "AI 자동화",
+      "로컬 LLM",
+      "MCP",
+      "n8n",
+      "프롬프트 엔지니어링"
+    ],
+    "summary": "무료 오픈소스 AI 툴과 안드로이드 공기계, 로컬 LLM, MCP 서버를 결합해 24시간 자동화 파이프라인을 구축하고 1인 수익화로 연결하는 실전 가이드다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "AI 자동화"
+  },
+  {
     "id": "scrap-20261217-freefall-open-source-skydive",
     "title": "OpenAI &#x27;Skydive&#x27;의 오픈소스 대안 &#x27;Freefall&#x27;",
     "file": "cards/scrap-20261217-freefall-open-source-skydive.html",
