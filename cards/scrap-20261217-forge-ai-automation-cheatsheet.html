@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORGE 2026 실전 AI 자동화 치트시트 v2</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · PDF · 2026-12-17</div>
+<h1>FORGE 2026 실전 AI 자동화 치트시트 v2</h1>
+<p class="summary">무료 오픈소스 AI 툴과 안드로이드 공기계, 로컬 LLM, MCP 서버를 결합해 24시간 자동화 파이프라인을 구축하고 1인 수익화로 연결하는 실전 가이드다.</p>
+<p class="tags">#AI 자동화 #로컬 LLM #MCP #n8n #프롬프트 엔지니어링</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>무료 및 MIT 오픈소스 도구인 Ollama, n8n, Playwright MCP 등을 활용해 월 고정비 0원으로 실전 AI 워크스테이션을 구축할 수 있다.</li>
+<li>안 쓰는 안드로이드 공기계에 DroidPod, n8n, Playwright MCP를 설치하여 금융앱 차단 등 보안 3중 잠금을 적용한 채 24시간 자동화 노드를 운영할 수 있다.</li>
+<li>Ollama, LM Studio, Open WebUI를 통해 외부 유출 없는 오프라인 로컬 환경에서 사양별 추천 오픈 모델(Qwen, DeepSeek 등)을 구동한다.</li>
+<li>XML 구획 분리, 1페이지 PRD, B2B 제안서, 코드 리뷰, 자가 검증 3단계 루프 등 실패를 줄이는 실무 복붙 프롬프트 10대 공식을 제공한다.</li>
+<li>브라우저, 노션, 슬랙, 드라이브 등과 연동되는 MCP 서버 연결 레시피와 장애 방지 5원칙을 통해 안정적인 에이전트 환경을 구축한다.</li>
+<li>B2B 자동화 외주, 디지털 팩 판매, 숏폼과 자동 DM을 연결한 퍼널 설계를 통해 7일 안에 첫 수익화를 달성하는 로드맵을 제시한다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://github.com/limpkiller-collab/knowledge-archive-inbox/tree/main/inbox/20261217-212741" rel="noopener noreferrer" target="_blank">원문 보기 (보낸 PDF)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
