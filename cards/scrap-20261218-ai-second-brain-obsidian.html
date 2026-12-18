@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>옵시디언을 활용한 AI 세컨드브레인 구축과 협업 규칙 가이드</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-18</div>
+<h1>옵시디언을 활용한 AI 세컨드브레인 구축과 협업 규칙 가이드</h1>
+<p class="summary">옵시디언 폴더에 내 정보와 작업 진행 상황을 마크다운 파일로 기록하고 AI 에이전트에 연결하여 중복 설명 없이 연속적인 협업을 수행하는 방법입니다.</p>
+<p class="tags">#옵시디언 #세컨드브레인 #생산성 #AI프롬프트 #인공지능</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>무료 노트 앱 옵시디언에 &#x27;나.md&#x27;, &#x27;하는 일.md&#x27;, &#x27;자료&#x27; 폴더를 구성해 AI의 외부 기억소 역할을 하는 세컨드브레인을 구축할 수 있습니다.</li>
+<li>여러 AI 도구가 같은 폴더를 바라보게 설정하면 이전 대화의 맥락과 말투를 유지하면서 중단된 작업을 이어받아 처리할 수 있습니다.</li>
+<li>나.md에는 역할과 선호 말투를, 하는 일.md에는 정한 것과 한 일 및 다음 할 일을 명시해 작업 지점을 관리합니다.</li>
+<li>AI 에이전트의 오작동과 불필요한 파일 수정을 방지하기 위해 4줄의 협업 규칙(AGENTS.md)을 설정합니다.</li>
+<li>파일 권한이 없더라도 &#x27;나&#x27;와 &#x27;하는 일&#x27;의 내용을 대화창에 복사해 붙여넣는 방식으로 동일한 연속 작업 효과를 낼 수 있습니다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://aitrend-library.pages.dev/g/obsidian-second-brain/?mcp_token=eyJwaWQiOjMyMjA1NzAsInNpZCI6NjkxMDcwMjMsImF4IjoiNjdiZTU2YmNjN2M1NWExZDliNmVhNmM3MWY1YTVjNGUiLCJ0cyI6MTc5NzU3NzExMSwiZXhwIjoxNzk5OTk2MzExfQ.ap5ml3rIGTWEfpDWjPe22H3m-EFGEXV5KXCEUtS2SyQ" rel="noopener noreferrer" target="_blank">원문 보기 (aitrend-library.pages.dev)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
