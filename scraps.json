@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261218-ai-second-brain-obsidian",
+    "title": "옵시디언을 활용한 AI 세컨드브레인 구축과 협업 규칙 가이드",
+    "file": "cards/scrap-20261218-ai-second-brain-obsidian.html",
+    "date": "2026-12-18",
+    "source": "aitrend-library.pages.dev",
+    "sourceUrl": "https://aitrend-library.pages.dev/g/obsidian-second-brain/?mcp_token=eyJwaWQiOjMyMjA1NzAsInNpZCI6NjkxMDcwMjMsImF4IjoiNjdiZTU2YmNjN2M1NWExZDliNmVhNmM3MWY1YTVjNGUiLCJ0cyI6MTc5NzU3NzExMSwiZXhwIjoxNzk5OTk2MzExfQ.ap5ml3rIGTWEfpDWjPe22H3m-EFGEXV5KXCEUtS2SyQ",
+    "sourceType": "article",
+    "tags": [
+      "옵시디언",
+      "세컨드브레인",
+      "생산성",
+      "AI프롬프트",
+      "인공지능"
+    ],
+    "summary": "옵시디언 폴더에 내 정보와 작업 진행 상황을 마크다운 파일로 기록하고 AI 에이전트에 연결하여 중복 설명 없이 연속적인 협업을 수행하는 방법입니다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "세컨드브레인"
+  },
+  {
     "id": "scrap-20261217-forge-ai-automation-cheatsheet",
     "title": "FORGE 2026 실전 AI 자동화 치트시트 v2",
     "file": "cards/scrap-20261217-forge-ai-automation-cheatsheet.html",
