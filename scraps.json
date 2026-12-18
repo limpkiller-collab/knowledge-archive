@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261218-claude-photo-organizer-prompts",
+    "title": "클로드 코드로 사진첩을 주제별로 자동 정리하는 프롬프트 2종",
+    "file": "cards/scrap-20261218-claude-photo-organizer-prompts.html",
+    "date": "2026-12-18",
+    "source": "aitrend-library.pages.dev",
+    "sourceUrl": "https://aitrend-library.pages.dev/g/claude-photo-album/?mcp_token=eyJwaWQiOjMyMjA1NzAsInNpZCI6NjkxMDcwMjMsImF4IjoiOGEzYTI0MmQ3MjA5YzY1ZmY5M2U5ODQxMThlY2UzN2QiLCJ0cyI6MTc5NzU3NzM0NiwiZXhwIjoxNzk5OTk2NTQ2fQ.hr8N69p7rDleSyNq5FQfRz_dZis3417PB7-C-5uRCu4",
+    "sourceType": "article",
+    "tags": [
+      "클로드",
+      "사진정리",
+      "프롬프트",
+      "클로드코드",
+      "AI활용법"
+    ],
+    "summary": "클로드 앱의 Code 탭이나 챗GPT 코덱스를 활용해 사진을 주제별 폴더로 분류하고 정리 과정을 인터랙티브한 HTML 화면으로 시각화하는 프롬프트 사용법이다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "사진 정리"
+  },
+  {
     "id": "scrap-20261218-ai-second-brain-obsidian",
     "title": "옵시디언을 활용한 AI 세컨드브레인 구축과 협업 규칙 가이드",
     "file": "cards/scrap-20261218-ai-second-brain-obsidian.html",
