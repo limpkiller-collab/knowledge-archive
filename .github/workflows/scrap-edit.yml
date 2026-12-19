@@ -5,6 +5,8 @@ on:
 concurrency:
   group: scrap-link
   cancel-in-progress: false
+  # 기본값(single)은 대기 칸이 1개라, 링크를 연달아 보내면 앞의 대기 건이 말없이 취소된다.
+  queue: max
 permissions:
   contents: write
 jobs:

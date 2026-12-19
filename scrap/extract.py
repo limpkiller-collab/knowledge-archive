@@ -35,7 +35,16 @@ def _fill_restricted(item: dict) -> None:
 
 
 def _apify(actor: str, payload: dict) -> dict:
-    resp = requests.post(APIFY.format(actor=actor), params={"token": os.environ["APIFY_TOKEN"]}, json=payload, timeout=320)
+    for attempt in (1, 2):
+        resp = requests.post(APIFY.format(actor=actor), params={"token": os.environ["APIFY_TOKEN"]}, json=payload, timeout=320)
+        # 동기 호출은 Apify가 5분에서 끊는다(408 run-timeout-exceeded). 일시적인 지연이 대부분이라 한 번만 다시 시도한다.
+        if resp.status_code == 408 and attempt == 1:
+            print("apify http 408: 5분 시간 초과, 한 번 다시 시도")
+            continue
+        break
+    if resp.status_code == 408:
+        print(f"apify http 408: {resp.text[:300]}")
+        raise ExtractError("인스타그램 읽기가 시간 초과로 두 번 실패했습니다. 잠시 뒤 다시 보내 주세요")
     if resp.status_code >= 400:
         # 실패 원인을 실행 기록에서 볼 수 있게 남긴다. Apify의 오류 본문에는 비밀 값이 없다.
         print(f"apify http {resp.status_code}: {resp.text[:300]}")
