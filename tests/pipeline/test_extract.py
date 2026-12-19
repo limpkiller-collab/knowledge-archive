@@ -149,3 +149,31 @@ def test_restricted_page_without_content_still_fails(monkeypatch):
     monkeypatch.setattr(extract.requests, "post", lambda *a, **k: Resp())
     with pytest.raises(extract.ExtractError):
         extract._apify(extract.IG_ACTOR, {})
+
+
+class _Resp:
+    def __init__(self, status, body):
+        self.status_code, self._body, self.text = status, body, str(body)
+
+    def json(self):
+        return self._body
+
+
+def test_apify_timeout_is_retried_once(monkeypatch):
+    from scrap import extract
+    calls = []
+    answers = [_Resp(408, {"error": {"type": "run-timeout-exceeded"}}), _Resp(200, [{"caption": "ok"}])]
+    monkeypatch.setenv("APIFY_TOKEN", "t")
+    monkeypatch.setattr(extract.requests, "post", lambda *a, **k: calls.append(1) or answers.pop(0))
+    assert extract._apify("actor", {})["caption"] == "ok"
+    assert len(calls) == 2
+
+
+def test_apify_timeout_twice_raises(monkeypatch):
+    import pytest
+    from scrap import extract
+    from scrap.models import ExtractError
+    monkeypatch.setenv("APIFY_TOKEN", "t")
+    monkeypatch.setattr(extract.requests, "post", lambda *a, **k: _Resp(408, {"error": {}}))
+    with pytest.raises(ExtractError, match="시간 초과"):
+        extract._apify("actor", {})
