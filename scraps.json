@@ -1,5 +1,30 @@
 [
   {
+    "id": "scrap-20261221-claude-code-iphone-home-screen",
+    "title": "클로드 코드와 애플 컨피규레이터로 아이폰 홈화면 정리하기",
+    "file": "cards/scrap-20261221-claude-code-iphone-home-screen.html",
+    "date": "2026-12-21",
+    "source": "보낸 사진",
+    "sourceUrl": "https://github.com/limpkiller-collab/knowledge-archive-inbox/tree/main/inbox/20261221-003925",
+    "sourceType": "photo",
+    "tags": [
+      "클로드코드",
+      "아이폰",
+      "애플컨피규레이터",
+      "홈화면정리",
+      "생산성"
+    ],
+    "summary": "맥에 아이폰을 연결하고 클로드 코드와 애플 컨피규레이터를 이용해 자연어 명령으로 홈화면 앱을 자동 정리할 수 있다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261221-claude-code-iphone-home-screen.jpg",
+    "coverWord": "홈화면 정리",
+    "images": [
+      "covers/scrap-20261221-claude-code-iphone-home-screen/01.jpg",
+      "covers/scrap-20261221-claude-code-iphone-home-screen/02.jpg",
+      "covers/scrap-20261221-claude-code-iphone-home-screen/03.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261220-claude-code-mods-guide",
     "title": "클로드 코드의 기능을 확장하는 클로드 모드 활용법",
     "file": "cards/scrap-20261220-claude-code-mods-guide.html",
