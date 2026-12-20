@@ -1,5 +1,30 @@
 [
   {
+    "id": "scrap-20261221-claude-code-doctor-prompt-audit",
+    "title": "클로드 코드(Claude Code) 필수 명령어 /doctor prompt-audit 활용 가이드",
+    "file": "cards/scrap-20261221-claude-code-doctor-prompt-audit.html",
+    "date": "2026-12-21",
+    "source": "qjc.ai",
+    "sourceUrl": "https://www.instagram.com/p/DhGilzhE--l/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드코드",
+      "ClaudeCode",
+      "프롬프트최적화",
+      "AI도구",
+      "개발생산성"
+    ],
+    "summary": "클로드 코드에서 오래된 프로젝트 지침과 스킬을 점검해 불필요한 토큰 낭비와 충돌 규칙을 최적화해 주는 프롬프트 감사 명령어 안내.",
+    "category": "테크",
+    "cover": "covers/scrap-20261221-claude-code-doctor-prompt-audit.jpg",
+    "coverWord": "클로드 코드",
+    "images": [
+      "covers/scrap-20261221-claude-code-doctor-prompt-audit/01.jpg",
+      "covers/scrap-20261221-claude-code-doctor-prompt-audit/02.jpg",
+      "covers/scrap-20261221-claude-code-doctor-prompt-audit/03.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261221-claude-code-iphone-home-screen",
     "title": "클로드 코드와 애플 컨피규레이터로 아이폰 홈화면 정리하기",
     "file": "cards/scrap-20261221-claude-code-iphone-home-screen.html",
