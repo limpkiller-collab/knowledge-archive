@@ -1,5 +1,35 @@
 [
   {
+    "id": "scrap-20261221-grok-developer-prompt-tips",
+    "title": "그록 개발자 로렌 탄이 추천하는 핵심 AI 프롬프트 팁",
+    "file": "cards/scrap-20261221-grok-developer-prompt-tips.html",
+    "date": "2026-12-21",
+    "source": "ai.trend.kr",
+    "sourceUrl": "https://www.instagram.com/p/DgzklvvkQKb/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "프롬프트",
+      "그록",
+      "AI활용법",
+      "생성형AI",
+      "개발자팁"
+    ],
+    "summary": "스페이스X에서 AI 비서 그록봇을 개발하는 로렌 탄이 효율적인 AI 결과 도출을 위해 사용하는 실전 프롬프트 노하우와 스킬 세트를 소개합니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261221-grok-developer-prompt-tips.jpg",
+    "coverWord": "프롬프트 팁",
+    "images": [
+      "covers/scrap-20261221-grok-developer-prompt-tips/01.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/02.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/03.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/04.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/05.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/06.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/07.jpg",
+      "covers/scrap-20261221-grok-developer-prompt-tips/08.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261221-claude-code-doctor-prompt-audit",
     "title": "클로드 코드(Claude Code) 필수 명령어 /doctor prompt-audit 활용 가이드",
     "file": "cards/scrap-20261221-claude-code-doctor-prompt-audit.html",
