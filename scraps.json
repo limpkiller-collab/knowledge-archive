@@ -1,5 +1,36 @@
 [
   {
+    "id": "scrap-20261220-claude-code-mods-guide",
+    "title": "클로드 코드의 기능을 확장하는 클로드 모드 활용법",
+    "file": "cards/scrap-20261220-claude-code-mods-guide.html",
+    "date": "2026-12-20",
+    "source": "ai.trend.kr",
+    "sourceUrl": "https://www.instagram.com/p/DhJq3Cvksd7/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "클로드코드",
+      "생산성",
+      "AI툴",
+      "클로드모드"
+    ],
+    "summary": "클로드 코드에 모드를 추가해 삭제 파일 복구, 이메일 발송 전 확인, 한도 및 할 일 현황판 등 다양한 편의 기능을 구현할 수 있다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261220-claude-code-mods-guide.jpg",
+    "coverWord": "클로드 모드",
+    "images": [
+      "covers/scrap-20261220-claude-code-mods-guide/01.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/02.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/03.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/04.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/05.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/06.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/07.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/08.jpg",
+      "covers/scrap-20261220-claude-code-mods-guide/09.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261219-croatia-road-trip-expenses",
     "title": "8박 9일 크로아티아 렌트카 여행 경비 내역",
     "file": "cards/scrap-20261219-croatia-road-trip-expenses.html",
