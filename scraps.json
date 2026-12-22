@@ -1,5 +1,35 @@
 [
   {
+    "id": "scrap-20261222-dashboard-graph-terms",
+    "title": "대시보드 디자인 시 유용한 그래프 실무 용어 7가지",
+    "file": "cards/scrap-20261222-dashboard-graph-terms.html",
+    "date": "2026-12-22",
+    "source": "ux_superplanning",
+    "sourceUrl": "https://www.instagram.com/p/DhFXTM3H7VQ/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "대시보드",
+      "UX디자인",
+      "UI디자인",
+      "데이터시각화"
+    ],
+    "summary": "대시보드 디자인에서 AI 특유의 어색함을 줄이고 완성도를 높이는 그래프 실무 용어 7가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261222-dashboard-graph-terms.jpg",
+    "coverWord": "대시보드 실무",
+    "images": [
+      "covers/scrap-20261222-dashboard-graph-terms/01.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/02.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/03.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/04.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/05.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/06.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/07.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/08.jpg",
+      "covers/scrap-20261222-dashboard-graph-terms/09.jpg"
+    ]
+  },
+  {
     "id": "scrap-20261222-swiss-grid-ui-design-rules",
     "title": "스위스 그리드로 AI UI 디자인 개선하는 4가지 규칙",
     "file": "cards/scrap-20261222-swiss-grid-ui-design-rules.html",
