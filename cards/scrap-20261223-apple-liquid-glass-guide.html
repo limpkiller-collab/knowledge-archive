@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>애플 스타일 리퀴드 글래스 UI 구현 가이드</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-23</div>
+<h1>애플 스타일 리퀴드 글래스 UI 구현 가이드</h1>
+<p class="summary">단순한 CSS 블러 효과를 넘어 WebGL 기반의 리퀴드 글래스 라이브러리를 통해 실제 유리처럼 배경이 굴절되는 효과를 웹페이지에 쉽게 적용하는 방법을 소개한다.</p>
+<p class="tags">#리퀴드글래스 #웹디자인 #WebGL #프론트엔드 #오픈소스</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>CSS backdrop-filter blur는 단순히 뒤를 흐리게 할 뿐이지만, 리퀴드 글래스는 WebGL 기반으로 배경을 실시간 굴절시켜 실제 유리 같은 왜곡 효과를 연출한다.</li>
+<li>HTML head에 스크립트 한 줄을 추가하고 &lt;liquid-glass&gt; 태그로 배경을 감싼 뒤, 유리로 만들 요소에 glass 속성만 추가하면 즉시 적용된다.</li>
+<li>React, Vue, Svelte, Astro 등 주요 프레임워크와 일반 HTML을 모두 지원하며, 런타임 의존성이 0이고 MIT 라이선스로 상업적 이용이 가능하다.</li>
+<li>페이지 전체가 아닌 지정된 섹션 내부의 배경만 굴절되며, WebGL을 지원하지 않는 브라우저에서는 자동으로 CSS 프로스트 효과로 폴백된다.</li>
+<li>외부 이미지를 배경으로 쓸 경우 CORS 허용이 필요하므로 같은 도메인 내 상대 경로로 리소스를 배치하는 것이 권장된다.</li>
+</ol>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://cdn.jsdelivr.net/gh/MuhammadaliMS/liquid-glass@1.1.1/dist/liquid-glass.js" rel="noopener noreferrer" target="_blank">liquid-glass jsDelivr CDN</a><span>https://cdn.jsdelivr.net/gh/MuhammadaliMS/liquid-glass@1.1.1/dist/liquid-glass.js</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://keptarkiv.github.io/guides/p011/" rel="noopener noreferrer" target="_blank">원문 보기 (keptarkiv.github.io)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
