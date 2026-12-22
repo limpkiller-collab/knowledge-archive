@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>클로드 코드로 애플 스타일 UI/UX를 구현하는 디자인 스킬 3가지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-23</div>
+<h1>클로드 코드로 애플 스타일 UI/UX를 구현하는 디자인 스킬 3가지</h1>
+<p class="summary">애플 휴먼 인터페이스 가이드라인(HIG)과 유체 인터페이스 모션 규칙을 클로드 코드에 주입해 AI 생성 앱과 웹 디자인의 완성도를 높이는 방법을 소개한다.</p>
+<p class="tags">#클로드코드 #애플HIG #UI디자인 #웹디자인 #인터랙션</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>애플 휴먼 인터페이스 가이드라인(HIG) 문서를 기반으로 Flutter, React Native, SwiftUI 등 프레임워크별 UI 수정을 돕는 dickwu의 &#x27;apple-design-skill&#x27;을 설치할 수 있다.</li>
+<li>WWDC &#x27;Designing Fluid Interfaces&#x27; 강연 내용을 바탕으로 터치 즉각 반응 및 유체 모션을 점검하는 Emil Kowalski의 &#x27;apple-design&#x27; 스킬을 활용할 수 있다.</li>
+<li>비전프로 스타일의 유리 패널 효과를 구현하기 위해 &#x27;liquid-glass-js&#x27; 깃허브 저장소를 클로드 코드에 읽혀 HTML 요소에 적용할 수 있다.</li>
+<li>스킬 설치 후 &#x27;What(문제 부위)·Why(가이드라인 근거)·Fix(수정 코드)&#x27; 형식으로 화면 리뷰를 요청하여 접근성과 레이아웃을 단계적으로 개선한다.</li>
+<li>모션 점검 프롬프트를 통해 클릭이 아닌 pointer-down 즉각 반응, 1:1 제스처 추적, 인터럽트 대응 여부 등을 세부적으로 검토한다.</li>
+</ol>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://github.com/dashersw/liquid-glass-js" rel="noopener noreferrer" target="_blank">Liquid Glass JS GitHub</a><span>https://github.com/dashersw/liquid-glass-js</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://keptarkiv.github.io/guides/p006/" rel="noopener noreferrer" target="_blank">원문 보기 (keptarkiv.github.io)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
