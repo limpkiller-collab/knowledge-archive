@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261222-swiss-grid-ui-design-rules",
+    "title": "스위스 그리드로 AI UI 디자인 개선하는 4가지 규칙",
+    "file": "cards/scrap-20261222-swiss-grid-ui-design-rules.html",
+    "date": "2026-12-22",
+    "source": "unprompted.note",
+    "sourceUrl": "https://www.instagram.com/reel/DhFAPyWTgHF/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "UI디자인",
+      "스위스그리드",
+      "타이포그래피",
+      "프롬프트"
+    ],
+    "summary": "AI가 생성한 디자인의 가운데 정렬 한계를 개선하기 위해 스위스 그리드 기반의 4가지 정렬 규칙과 AI 요청 프롬프트를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261222-swiss-grid-ui-design-rules.jpg",
+    "coverWord": "스위스 그리드"
+  },
+  {
     "id": "scrap-20261222-ai-group-chat-setup",
     "title": "Muse와 Antigravity CLI를 활용해 여러 AI가 회의하는 단톡방 만드는 법",
     "file": "cards/scrap-20261222-ai-group-chat-setup.html",

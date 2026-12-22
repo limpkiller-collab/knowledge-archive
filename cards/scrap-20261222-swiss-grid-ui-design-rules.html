@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>스위스 그리드로 AI UI 디자인 개선하는 4가지 규칙</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-22</div>
+<h1>스위스 그리드로 AI UI 디자인 개선하는 4가지 규칙</h1>
+<p class="summary">AI가 생성한 디자인의 가운데 정렬 한계를 개선하기 위해 스위스 그리드 기반의 4가지 정렬 규칙과 AI 요청 프롬프트를 소개한다.</p>
+<p class="tags">#UI디자인 #스위스그리드 #타이포그래피 #프롬프트</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261222-swiss-grid-ui-design-rules.jpg" alt=""></div>
+<ol>
+<li>AI 생성 화면이 전반적으로 비슷해 보이는 주된 원인은 요소들이 가운데 정렬되어 있기 때문이다.</li>
+<li>첫 글자의 시작점을 하나의 수직선에 맞추어 세로로 정렬한다.</li>
+<li>제목과 본문의 폰트 크기 비율을 극단적으로 차이 나게 설정해 타이포그래피 위계를 확보한다.</li>
+<li>12열 그리드 중 10열만 사용하고 오른쪽 두 칸은 여백으로 비워 둔다.</li>
+<li>사진 폭을 1열부터 10열까지 펼쳐 전체 너비의 83.3% 수준으로 텍스트 폭과 일치시킨다.</li>
+<li>AI에 12열 그리드 기반, 왼쪽 정렬, 타이포그래피 위계 극대화, 여백 확보를 명시하여 스위스 인터내셔널 스타일 리디자인을 요청할 수 있다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/DhFAPyWTgHF/" rel="noopener noreferrer" target="_blank">원문 보기 (unprompted.note)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
