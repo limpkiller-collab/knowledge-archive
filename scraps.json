@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261223-app-button-interaction-patterns",
+    "title": "AI 티를 벗겨내는 완성도 높은 앱 버튼 인터랙션과 프롬프트",
+    "file": "cards/scrap-20261223-app-button-interaction-patterns.html",
+    "date": "2026-12-23",
+    "source": "keptarkiv.github.io",
+    "sourceUrl": "https://keptarkiv.github.io/guides/p007/",
+    "sourceType": "article",
+    "tags": [
+      "인터랙션디자인",
+      "UIUX",
+      "프론트엔드",
+      "AI코딩"
+    ],
+    "summary": "정적인 버튼 반응으로 인한 어색함을 없애고 완성도를 높이기 위해 즉각적인 피드백을 주는 10가지 인터랙션 패턴과 AI 코딩 툴용 프롬프트를 소개한다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "버튼 인터랙션"
+  },
+  {
     "id": "scrap-20261223-apple-liquid-glass-guide",
     "title": "애플 스타일 리퀴드 글래스 UI 구현 가이드",
     "file": "cards/scrap-20261223-apple-liquid-glass-guide.html",
