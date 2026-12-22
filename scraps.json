@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261223-apple-liquid-glass-guide",
+    "title": "애플 스타일 리퀴드 글래스 UI 구현 가이드",
+    "file": "cards/scrap-20261223-apple-liquid-glass-guide.html",
+    "date": "2026-12-23",
+    "source": "keptarkiv.github.io",
+    "sourceUrl": "https://keptarkiv.github.io/guides/p011/",
+    "sourceType": "article",
+    "tags": [
+      "리퀴드글래스",
+      "웹디자인",
+      "WebGL",
+      "프론트엔드",
+      "오픈소스"
+    ],
+    "summary": "단순한 CSS 블러 효과를 넘어 WebGL 기반의 리퀴드 글래스 라이브러리를 통해 실제 유리처럼 배경이 굴절되는 효과를 웹페이지에 쉽게 적용하는 방법을 소개한다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "리퀴드 글래스"
+  },
+  {
     "id": "scrap-20261223-apple-design-skills-claude-code",
     "title": "클로드 코드로 애플 스타일 UI/UX를 구현하는 디자인 스킬 3가지",
     "file": "cards/scrap-20261223-apple-design-skills-claude-code.html",
