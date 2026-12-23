@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261223-muse-ai-coding-tools-setup",
+    "title": "뮤즈(Muse)에 AI 코딩 도구 연결 및 활용하는 방법",
+    "file": "cards/scrap-20261223-muse-ai-coding-tools-setup.html",
+    "date": "2026-12-23",
+    "source": "스레드",
+    "sourceUrl": "https://www.threads.com/@muse_kr_ai/post/DhNYRIJHwqi",
+    "sourceType": "threads",
+    "tags": [
+      "뮤즈",
+      "AI도구",
+      "코딩AI",
+      "클로드코드",
+      "생산성"
+    ],
+    "summary": "뮤즈에 Claude Code, Codex, Antigravity 등을 설치하고 계정을 승인하여 여러 AI 도구를 협업 직원처럼 연동하는 방법입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261223-muse-ai-coding-tools-setup.jpg",
+    "coverWord": "뮤즈 연동"
+  },
+  {
     "id": "scrap-20261223-app-button-interaction-patterns",
     "title": "AI 티를 벗겨내는 완성도 높은 앱 버튼 인터랙션과 프롬프트",
     "file": "cards/scrap-20261223-app-button-interaction-patterns.html",
