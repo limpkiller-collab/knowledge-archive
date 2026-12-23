@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261223-ai-group-chat-setup",
+    "title": "클로드와 챗GPT가 협업하는 AI 단톡방 세팅 가이드",
+    "file": "cards/scrap-20261223-ai-group-chat-setup.html",
+    "date": "2026-12-23",
+    "source": "aitrend-library.pages.dev",
+    "sourceUrl": "https://aitrend-library.pages.dev/g/muse-ai-groupchat/?mcp_token=eyJwaWQiOjMyMjA1NzAsInNpZCI6NjkxMDcwMjMsImF4IjoiZjFkMDIwZTk2M2JkODgxMjI0Nzg2YWZiYWVhYjJlNmMiLCJ0cyI6MTc5ODAyNTMwNCwiZXhwIjoxODAwNDQ0NTA0fQ.XXzemHk_6Hns1Zl3ZUSWFt2REnoDK9LW7au44pyli4o",
+    "sourceType": "article",
+    "tags": [
+      "클로드",
+      "챗GPT",
+      "뮤즈",
+      "AI협업",
+      "MCP"
+    ],
+    "summary": "뮤즈를 통해 방을 생성하고 커넥터로 클로드와 챗GPT를 연결하여 두 AI가 협업하는 단톡방을 세팅하는 방법입니다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "AI 단톡방"
+  },
+  {
     "id": "scrap-20261223-muse-ai-coding-tools-setup",
     "title": "뮤즈(Muse)에 AI 코딩 도구 연결 및 활용하는 방법",
     "file": "cards/scrap-20261223-muse-ai-coding-tools-setup.html",
