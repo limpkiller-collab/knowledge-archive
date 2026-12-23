@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>클로드 코드에 스타다이브(/stardive) 스킬 설치하는 방법</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-23</div>
+<h1>클로드 코드에 스타다이브(/stardive) 스킬 설치하는 방법</h1>
+<p class="summary">로컬 컴퓨터의 클로드 코드나 터미널에서 npx 명령어를 사용해 스타다이브 스킬을 설치하는 방법 안내이다.</p>
+<p class="tags">#스타다이브 #클로드코드 #스킬설치 #인공지능</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>설치기를 실행하면 ~/.claude/skills/ 경로에 /stardive 스킬이 설치된다.</li>
+<li>클로드 코드 안에서 터미널을 따로 열지 않고도 !npx --yes reborn-stardive 명령으로 확실하게 설치할 수 있다.</li>
+<li>컴퓨터에 Node.js가 설치되어 있어야 실행되며, 클로드 코드를 사용 중이라면 이미 준비되어 있다.</li>
+<li>클로드가 낯선 설치기로 인식해 실행을 거부할 경우 느낌표(!)를 붙여 실행하면 된다.</li>
+<li>스마트폰이나 웹 브라우저의 클로드 화면은 임시 서버이므로 로컬 컴퓨터의 클로드 코드나 터미널에서 설치해야 한다.</li>
+<li>설치 후 클로드 코드를 다시 실행하고 &#x27;스타다이브 깔아 줘&#x27;라고 요청하면 설치를 진행한다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://rebornlabs.kr/stardive" rel="noopener noreferrer" target="_blank">원문 보기 (rebornlabs.kr)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

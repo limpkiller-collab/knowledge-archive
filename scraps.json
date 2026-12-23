@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261223-install-stardive-claude-skill",
+    "title": "클로드 코드에 스타다이브(/stardive) 스킬 설치하는 방법",
+    "file": "cards/scrap-20261223-install-stardive-claude-skill.html",
+    "date": "2026-12-23",
+    "source": "rebornlabs.kr",
+    "sourceUrl": "https://rebornlabs.kr/stardive",
+    "sourceType": "article",
+    "tags": [
+      "스타다이브",
+      "클로드코드",
+      "스킬설치",
+      "인공지능"
+    ],
+    "summary": "로컬 컴퓨터의 클로드 코드나 터미널에서 npx 명령어를 사용해 스타다이브 스킬을 설치하는 방법 안내이다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "스타다이브"
+  },
+  {
     "id": "scrap-20261223-voice-control-phone-stardive-joyride",
     "title": "말로 스마트폰을 제어하는 AI 에이전트 및 음성 도구 설정 가이드",
     "file": "cards/scrap-20261223-voice-control-phone-stardive-joyride.html",
