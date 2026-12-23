@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>클로드와 챗GPT가 협업하는 AI 단톡방 세팅 가이드</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-23</div>
+<h1>클로드와 챗GPT가 협업하는 AI 단톡방 세팅 가이드</h1>
+<p class="summary">뮤즈를 통해 방을 생성하고 커넥터로 클로드와 챗GPT를 연결하여 두 AI가 협업하는 단톡방을 세팅하는 방법입니다.</p>
+<p class="tags">#클로드 #챗GPT #뮤즈 #AI협업 #MCP</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>세팅에는 뮤즈, 클로드(무료 가능), 챗GPT Business 이상 요금제가 필요하며 PC 웹 환경에서 진행해야 합니다.</li>
+<li>뮤즈 채팅창에 프롬프트를 입력해 클로드와 GPT의 역할 및 초대장이 포함된 단톡방 생성을 요청하고 연결 주소를 받습니다.</li>
+<li>클로드는 customize/connectors 메뉴에서, 챗GPT는 plugins 메뉴에서 뮤즈가 제공한 커넥터 주소를 추가해 방에 연결합니다.</li>
+<li>각 AI에게 클로드는 감독으로 피드백과 최종 승인을 맡기고, GPT는 제작 담당으로 초안 작성 및 수정을 지시합니다.</li>
+<li>초대장에 포함된 토큰은 비밀번호와 같으므로 공유를 피하고, 고객 정보나 회사 기밀은 방에 입력하지 않아야 합니다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://aitrend-library.pages.dev/g/muse-ai-groupchat/?mcp_token=eyJwaWQiOjMyMjA1NzAsInNpZCI6NjkxMDcwMjMsImF4IjoiZjFkMDIwZTk2M2JkODgxMjI0Nzg2YWZiYWVhYjJlNmMiLCJ0cyI6MTc5ODAyNTMwNCwiZXhwIjoxODAwNDQ0NTA0fQ.XXzemHk_6Hns1Zl3ZUSWFt2REnoDK9LW7au44pyli4o" rel="noopener noreferrer" target="_blank">원문 보기 (aitrend-library.pages.dev)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
