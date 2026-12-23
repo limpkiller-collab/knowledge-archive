@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>말로 스마트폰을 제어하는 AI 에이전트 및 음성 도구 설정 가이드</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-23</div>
+<h1>말로 스마트폰을 제어하는 AI 에이전트 및 음성 도구 설정 가이드</h1>
+<p class="summary">자연어 음성 명령을 통해 화면을 인식하고 앱을 자동으로 조작해 주는 스타다이브(iOS)와 Joyride(안드로이드) 등 AI 자동화 도구의 설치 및 활용법을 소개한다.</p>
+<p class="tags">#스마트폰자동화 #스타다이브 #AI에이전트 #음성제어 #Joyride</p>
+<div id="ka-gallery"></div>
+<ol>
+<li>추가 설치나 비용 없이 아이폰 기본 &#x27;음성 명령&#x27; 기능의 &#x27;숫자 보기&#x27; 등을 활용해 화면 제어를 바로 시작해 볼 수 있다.</li>
+<li>스타다이브(Stardive)는 화면을 캡처해 AI 모델에게 전달하고 버튼 조작과 입력을 대신 수행하는 아이폰용 오픈소스 도구다.</li>
+<li>스타다이브는 맥(Xcode)과 개발자 모드가 필요하며, 클로드 코드(Claude Code)를 사용해 터미널 설치 과정을 자동화할 수 있다.</li>
+<li>한국어 환경에서는 결제·삭제 전 카운트다운 방어 로직이 작동하지 않을 수 있으므로 금융, 결제, 민감 정보 화면에서는 사용을 피해야 한다.</li>
+<li>안드로이드 환경에서는 ChatGPT Pro 기반의 Joyride나 MCP 서버 연동이 가능한 Mobilerun 같은 도구를 대안으로 쓸 수 있다.</li>
+</ol>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://github.com/DanielOu1208/stardive" rel="noopener noreferrer" target="_blank">스타다이브 GitHub 저장소</a><span>https://github.com/DanielOu1208/stardive</span></li>
+<li><a href="https://github.com/DanielOu1208/stardive.git" rel="noopener noreferrer" target="_blank">github.com</a><span>https://github.com/DanielOu1208/stardive.git</span></li>
+<li><a href="https://github.com/droidrun/mobilerun" rel="noopener noreferrer" target="_blank">Mobilerun GitHub 저장소</a><span>https://github.com/droidrun/mobilerun</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://adu-stardive.vercel.app/" rel="noopener noreferrer" target="_blank">원문 보기 (adu-stardive.vercel.app)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

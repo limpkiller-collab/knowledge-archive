@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261223-voice-control-phone-stardive-joyride",
+    "title": "말로 스마트폰을 제어하는 AI 에이전트 및 음성 도구 설정 가이드",
+    "file": "cards/scrap-20261223-voice-control-phone-stardive-joyride.html",
+    "date": "2026-12-23",
+    "source": "adu-stardive.vercel.app",
+    "sourceUrl": "https://adu-stardive.vercel.app/",
+    "sourceType": "article",
+    "tags": [
+      "스마트폰자동화",
+      "스타다이브",
+      "AI에이전트",
+      "음성제어",
+      "Joyride"
+    ],
+    "summary": "자연어 음성 명령을 통해 화면을 인식하고 앱을 자동으로 조작해 주는 스타다이브(iOS)와 Joyride(안드로이드) 등 AI 자동화 도구의 설치 및 활용법을 소개한다.",
+    "category": "테크",
+    "cover": "",
+    "coverWord": "AI 스마트폰 제어"
+  },
+  {
     "id": "scrap-20261223-ai-group-chat-setup",
     "title": "클로드와 챗GPT가 협업하는 AI 단톡방 세팅 가이드",
     "file": "cards/scrap-20261223-ai-group-chat-setup.html",
