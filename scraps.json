@@ -1,34 +1,5 @@
 [
   {
-    "id": "scrap-20261224-ai-motion-ux-terms",
-    "title": "AI 모션 디자인 구현을 위한 필수 UX 용어",
-    "file": "cards/scrap-20261224-ai-motion-ux-terms.html",
-    "date": "2026-12-24",
-    "source": "ux_superplanning",
-    "sourceUrl": "https://www.instagram.com/p/Dg91JO4H0Rz/",
-    "sourceType": "instagram_post",
-    "tags": [
-      "AI",
-      "UX",
-      "모션디자인",
-      "바이브코딩"
-    ],
-    "summary": "AI로 모션 디자인을 효과적으로 구현하기 위해서는 원하는 움직임을 지시할 수 있는 정확한 모션 및 UX 용어 숙지가 필요합니다.",
-    "category": "테크",
-    "cover": "covers/scrap-20261224-ai-motion-ux-terms.jpg",
-    "coverWord": "모션 용어",
-    "images": [
-      "covers/scrap-20261224-ai-motion-ux-terms/01.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/02.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/03.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/04.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/05.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/06.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/07.jpg",
-      "covers/scrap-20261224-ai-motion-ux-terms/08.jpg"
-    ]
-  },
-  {
     "id": "scrap-20261224-muse-claude-code-setup",
     "title": "뮤즈(Muse)에 클로드 코드(Claude Code) 설치하고 연동하는 방법",
     "file": "cards/scrap-20261224-muse-claude-code-setup.html",
