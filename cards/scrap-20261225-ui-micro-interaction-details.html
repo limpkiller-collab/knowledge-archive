@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>서비스 완성도를 높이는 UI 마이크로 인터랙션 디테일 10선</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-25</div>
+<h1>서비스 완성도를 높이는 UI 마이크로 인터랙션 디테일 10선</h1>
+<p class="summary">작은 모션과 시각적 피드백 디테일을 활용해 서비스의 사용자 경험과 완성도를 한 단계 끌어올리는 10가지 UI 인터랙션 팁을 소개한다.</p>
+<p class="tags">#UI디자인 #UX디자인 #마이크로인터랙션 #인터랙션디자인</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261225-ui-micro-interaction-details.jpg" alt=""></div>
+<ol>
+<li>좋아요 클릭 시 사진 위에서 시각 효과가 크게 터지는 &#x27;Like Burst&#x27;와 누른 자리에서 퍼져나가는 &#x27;Ripple Effect&#x27;를 적용할 수 있다.</li>
+<li>모달 창이 뜰 때 배경을 어둡게 처리(Dim Background)하여 집중도를 높이고, 오류 발생 시에는 요소를 흔들어(Shake on Error) 피드백을 전달한다.</li>
+<li>숫자 변경 시 굴러가는 카운터 효과를 주고, 로딩 중에는 텍스트보다 뼈대 화면(Skeleton Screen)을 먼저 보여준다.</li>
+<li>화면 끝에 도달했을 때 늘어났다 복귀하는 오버스크롤 효과와 저장 버튼 내부에서만 돌아가는 인라인 로더를 활용한다.</li>
+<li>완료 화면에서 체크 아이콘이 직접 그려지는 애니메이션을 넣거나, 이미지를 흐림에서 선명하게 로딩(Progressive Image)해 완성도를 높인다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/DhIVRiRnOOi/" rel="noopener noreferrer" target="_blank">원문 보기 (uxwoodytips)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
