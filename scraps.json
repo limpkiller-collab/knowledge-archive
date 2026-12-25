@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261225-photo-to-video-ai",
+    "title": "AI 도구 뮤즈를 활용해 여행 사진을 영상으로 변환하기",
+    "file": "cards/scrap-20261225-photo-to-video-ai.html",
+    "date": "2026-12-25",
+    "source": "ys_dunkel",
+    "sourceUrl": "https://www.threads.com/@ys_dunkel/post/DhVSVSgEjoQ",
+    "sourceType": "threads",
+    "tags": [
+      "AI영상생성",
+      "뮤즈",
+      "사진영상변환",
+      "뉴욕선셋"
+    ],
+    "summary": "뉴욕 여행에서 촬영한 일몰 사진 4장을 AI 도구 뮤즈에 입력하여 이질감 없이 자연스러운 8초 분량의 영상을 제작한 활용 사례이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261225-photo-to-video-ai.jpg",
+    "coverWord": "사진 영상화"
+  },
+  {
     "id": "scrap-20261225-japanese-aesthetic-ux-prompts",
     "title": "화면을 비우는 UX 프롬프트를 위한 일본 디자인 원칙",
     "file": "cards/scrap-20261225-japanese-aesthetic-ux-prompts.html",
