@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261225-ui-micro-interaction-details",
+    "title": "서비스 완성도를 높이는 UI 마이크로 인터랙션 디테일 10선",
+    "file": "cards/scrap-20261225-ui-micro-interaction-details.html",
+    "date": "2026-12-25",
+    "source": "uxwoodytips",
+    "sourceUrl": "https://www.instagram.com/reel/DhIVRiRnOOi/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "UI디자인",
+      "UX디자인",
+      "마이크로인터랙션",
+      "인터랙션디자인"
+    ],
+    "summary": "작은 모션과 시각적 피드백 디테일을 활용해 서비스의 사용자 경험과 완성도를 한 단계 끌어올리는 10가지 UI 인터랙션 팁을 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261225-ui-micro-interaction-details.jpg",
+    "coverWord": "UI 디테일"
+  },
+  {
     "id": "scrap-20261225-photo-to-video-ai",
     "title": "AI 도구 뮤즈를 활용해 여행 사진을 영상으로 변환하기",
     "file": "cards/scrap-20261225-photo-to-video-ai.html",
