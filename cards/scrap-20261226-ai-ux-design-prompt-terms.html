@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 프롬프트에 활용하기 좋은 정확한 UX 디자인 용어 7가지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 인스타그램 · 2026-12-26</div>
+<h1>AI 프롬프트에 활용하기 좋은 정확한 UX 디자인 용어 7가지</h1>
+<p class="summary">AI에게 모호하게 요청하는 대신 비주얼 하이어라키, 그리드 정렬 등 정확한 UX 용어를 사용하면 원하는 디자인 결과를 효과적으로 얻을 수 있습니다.</p>
+<p class="tags">#AI프롬프트 #UX디자인 #디자인용어 #UIUX #슈퍼플래닝</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261226-ai-ux-design-prompt-terms.jpg" alt=""></div>
+<ol>
+<li>&quot;눈에 띄게 해 줘&quot; 대신 &quot;비주얼 하이어라키&quot;를 요청하여 제목 크기 등을 조절할 수 있습니다.</li>
+<li>&quot;정렬이 안 맞아&quot; 대신 &quot;그리드 정렬&quot;을 사용해 요소를 16px 그리드 기준선에 맞추도록 지시합니다.</li>
+<li>&quot;둥글게 해 줘&quot; 대신 &quot;보더 레디어스&quot;를 사용해 카드와 버튼의 모서리 곡률 값을 구체적으로 지정합니다.</li>
+<li>&quot;글자가 안 보여&quot; 대신 &quot;명도 대비 4.5:1 이상&quot;으로 요청해 텍스트의 가독성을 높입니다.</li>
+<li>&quot;글자 크기 정리해 줘&quot; 대신 다섯 단계 &quot;타입 스케일&quot;을 적용하도록 프롬프트를 작성합니다.</li>
+<li>&quot;여백 좀 줘&quot; 대신 8의 배수 등 규격화된 &quot;스페이싱 스케일&quot;을 적용해 여백을 정돈합니다.</li>
+<li>&quot;버튼처럼 안 보여&quot; 대신 클릭 가능한 요소에 명확한 &quot;어포던스&quot;를 부여하도록 요구합니다.</li>
+</ol>
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/p/DhXwX2Fn8KY/" rel="noopener noreferrer" target="_blank">원문 보기 (ux_superplanning)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
