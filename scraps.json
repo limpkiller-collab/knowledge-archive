@@ -1,7 +1,7 @@
 [
   {
     "id": "scrap-20261226-agent-image-test",
-    "title": "[시험] 그림 카드",
+    "title": "[시험] 고친 그림 카드",
     "file": "cards/scrap-20261226-agent-image-test.html",
     "date": "2026-12-26",
     "source": "보낸 사진",
@@ -10,7 +10,7 @@
     "tags": [
       "시험"
     ],
-    "summary": "주소 없는 그림 두 장을 등록하는 시험입니다.",
+    "summary": "내용만 바꾼 시험입니다.",
     "category": "etc",
     "cover": "covers/scrap-20261226-agent-image-test.jpg",
     "coverWord": "시험",
