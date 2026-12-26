@@ -1,5 +1,25 @@
 [
   {
+    "id": "scrap-20261226-toss-qna-2027-outlook",
+    "title": "토스증권 리서치센터 QnA 2027 연간 전망",
+    "file": "cards/scrap-20261226-toss-qna-2027-outlook.html",
+    "date": "2026-12-26",
+    "source": "토스증권 리서치센터 (이영곤·이지선·한상원, 2026.12.16)",
+    "sourceUrl": "https://home-files.tossinvest.com/files/investment-info/1b779969-72d1-4dcb-9ba8-183bb421e03a.pdf",
+    "sourceType": "article",
+    "tags": [
+      "2027전망",
+      "미국증시",
+      "국내증시",
+      "반도체",
+      "매크로"
+    ],
+    "summary": "약 2,000명의 투자자 질문을 바탕으로 2027년을 &#x27;불확실성이 잦아들며 방향성을 찾아가는 해&#x27;로 진단하고, 미국·국내 증시와 AI·반도체·매크로 리스크 대응 전략을 정리한 연간 전망 보고서입니다.",
+    "category": "경제·투자",
+    "cover": "",
+    "coverWord": "QnA 2027"
+  },
+  {
     "id": "scrap-20261226-ai-ux-design-prompt-terms",
     "title": "AI 프롬프트에 활용하기 좋은 정확한 UX 디자인 용어 7가지",
     "file": "cards/scrap-20261226-ai-ux-design-prompt-terms.html",
