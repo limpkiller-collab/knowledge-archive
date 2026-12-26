@@ -65,7 +65,7 @@
     return { kind: 'generated', word: word, color: (cat && cat.color) || DEFAULT_COLOR };
   }
 
-  function typeLabel(t) { return TYPE_LABELS[t] || '기사'; }
+  function typeLabel(t) { return TYPE_LABELS[t] || (t === 'memo' ? '정리' : '기사'); }
 
   // 카드 파일 이름(확장자 제외). 직접 추가한 이미지 목록(card-images.json)의 키로 쓴다.
   function cardKey(card) {

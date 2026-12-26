@@ -17,7 +17,8 @@
     "summary": "약 2,000명의 투자자 질문을 바탕으로 2027년을 &#x27;불확실성이 잦아들며 방향성을 찾아가는 해&#x27;로 진단하고, 미국·국내 증시와 AI·반도체·매크로 리스크 대응 전략을 정리한 연간 전망 보고서입니다.",
     "category": "경제·투자",
     "cover": "",
-    "coverWord": "QnA 2027"
+    "coverWord": "QnA 2027",
+    "ai": true
   },
   {
     "id": "scrap-20261226-ai-ux-design-prompt-terms",

@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 
 from notion_client import Client
+from notion_client.helpers import collect_paginated_api
 
 from .html_store import TYPE_LABELS
 from .models import Card
@@ -55,8 +56,11 @@ def _children(card: Card | None, raw_text: str, warnings: list[str]) -> list:
     return blocks
 
 
-def save(url: str, status: str, note: str, card: Card | None = None, raw_text: str = "", warnings=()) -> str:
-    """같은 URL의 행이 있으면 속성을 갱신하고, 없으면 새로 만든다. 페이지 주소를 돌려준다."""
+def save(url: str, status: str, note: str, card: Card | None = None, raw_text: str = "", warnings=(),
+         replace: bool = False) -> str:
+    """같은 URL의 행이 있으면 속성을 갱신하고, 없으면 새로 만든다. 페이지 주소를 돌려준다.
+
+    replace면 기존 본문을 지우고 새로 쓴다. 메모를 새로 보내지 않았으면 있던 메모를 남긴다."""
     client = Client(auth=os.environ["NOTION_TOKEN"])
     # Notion API 2025-09-03부터 행 조회와 생성은 DB가 아니라 그 안의 데이터 소스를 대상으로 한다.
     source_id = client.databases.retrieve(database_id=os.environ["NOTION_DATABASE_ID"])["data_sources"][0]["id"]
@@ -66,6 +70,11 @@ def save(url: str, status: str, note: str, card: Card | None = None, raw_text: s
     extra = {"cover": {"type": "external", "external": {"url": SITE + card.cover}}} if card and card.cover else {}
     blocks = _children(card, raw_text, list(warnings))
     if found["results"]:
+        if replace:
+            if not note:
+                props.pop("메모")
+            for block in collect_paginated_api(client.blocks.children.list, block_id=found["results"][0]["id"]):
+                client.blocks.delete(block_id=block["id"])
         page = client.pages.update(page_id=found["results"][0]["id"], properties=props, **extra)
         if blocks:
             client.blocks.children.append(block_id=page["id"], children=blocks)

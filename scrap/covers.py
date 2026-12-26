@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 
 import requests
-from PIL import Image
+from PIL import Image, ImageOps
 
 MAX_WIDTH = 1200
 MAX_BYTES = 10 * 1024 * 1024
@@ -25,7 +25,7 @@ def save(card_id: str, thumbnail_url: str, root: Path, fetch=_fetch) -> str:
     if not thumbnail_url or os.environ.get("SCRAP_STORE_COVERS") == "0":
         return ""
     try:
-        img = Image.open(io.BytesIO(fetch(thumbnail_url))).convert("RGB")
+        img = ImageOps.exif_transpose(Image.open(io.BytesIO(fetch(thumbnail_url)))).convert("RGB")
         if img.width > MAX_WIDTH:
             img = img.resize((MAX_WIDTH, round(img.height * MAX_WIDTH / img.width)))
         (root / "covers").mkdir(exist_ok=True)
@@ -47,7 +47,7 @@ def save_all(card_id: str, urls: list[str], root: Path, fetch=_fetch) -> list[st
     saved = []
     for url in urls[:MAX_GALLERY]:
         try:
-            img = Image.open(io.BytesIO(fetch(url))).convert("RGB")
+            img = ImageOps.exif_transpose(Image.open(io.BytesIO(fetch(url)))).convert("RGB")
             if img.width > MAX_WIDTH:
                 img = img.resize((MAX_WIDTH, round(img.height * MAX_WIDTH / img.width)))
             rel = f"covers/{card_id}/{len(saved) + 1:02d}.jpg"
