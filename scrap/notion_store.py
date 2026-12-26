@@ -40,6 +40,9 @@ def _children(card: Card | None, raw_text: str, warnings: list[str]) -> list:
               for rel in (card.images if card else [])]
     blocks += [{"type": "bulleted_list_item", "bulleted_list_item": {"rich_text": _text(p)}}
               for p in (card.key_points if card else [])]
+    for s in card.sections if card else []:
+        blocks.append({"type": "heading_3", "heading_3": {"rich_text": _text(s["title"])}})
+        blocks += [{"type": "paragraph", "paragraph": {"rich_text": _text(c)}} for c in _chunks(s["body"])]
     blocks += [{"type": "bulleted_list_item", "bulleted_list_item": {"rich_text": [
         {"type": "text", "text": {"content": l["label"][:200], "link": {"url": l["url"]}}}]}}
         for l in (card.links if card else [])]

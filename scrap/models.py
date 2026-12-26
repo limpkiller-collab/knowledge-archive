@@ -35,6 +35,7 @@ class Card:
     cover: str = ""
     images: list[str] = field(default_factory=list)  # 게시물에 들어 있던 이미지 전체(스와이프 갤러리)
     links: list[dict] = field(default_factory=list)  # 본문에 적혀 있던 링크 [{label, url}]
+    sections: list[dict] = field(default_factory=list)  # 긴 글의 본문 [{title, body}]. AI가 직접 등록한 카드에만 있다
 
 
 class ExtractError(Exception):

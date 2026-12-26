@@ -1,0 +1,41 @@
+name: scrap-card
+on:
+  repository_dispatch:
+    types: [scrap-card]
+concurrency:
+  group: scrap-link  # 링크 저장과 같은 줄에 세워 push 충돌을 막는다
+  cancel-in-progress: false
+  # 기본값(single)은 대기 칸이 1개라, 링크를 연달아 보내면 앞의 대기 건이 말없이 취소된다.
+  queue: max
+permissions:
+  contents: write
+jobs:
+  scrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Configure git
+        run: |
+          git config user.name "link-scrap-bot"
+          git config user.email "link-scrap-bot@users.noreply.github.com"
+      - name: Save card
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SCRAP_STORE_COVERS: ${{ vars.SCRAP_STORE_COVERS }}
+        run: python -m scrap.agent
+      - name: Notify on crash
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -s -H "Title: scrap failed" -d "Workflow crashed. Check the Actions log." "https://ntfy.sh/${NTFY_TOPIC}"
