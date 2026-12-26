@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261226-agent-image-test",
+    "title": "[시험] 그림 카드",
+    "file": "cards/scrap-20261226-agent-image-test.html",
+    "date": "2026-12-26",
+    "source": "보낸 사진",
+    "sourceUrl": "https://limpkiller-collab.github.io/knowledge-archive/?ai=HTWkpaj_cQJqDz5w",
+    "sourceType": "photo",
+    "tags": [
+      "시험"
+    ],
+    "summary": "주소 없는 그림 두 장을 등록하는 시험입니다.",
+    "category": "etc",
+    "cover": "covers/scrap-20261226-agent-image-test.jpg",
+    "coverWord": "시험",
+    "images": [
+      "covers/scrap-20261226-agent-image-test/01.jpg",
+      "covers/scrap-20261226-agent-image-test/02.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261226-toss-qna-2027-outlook",
     "title": "토스증권 리서치센터 QnA 2027 연간 전망",
     "file": "cards/scrap-20261226-toss-qna-2027-outlook.html",
