@@ -10,7 +10,8 @@ from string import Template
 from .models import Card
 
 TYPE_LABELS = {"article": "기사", "instagram_post": "인스타그램", "instagram_reel": "릴스", "youtube": "유튜브", "threads": "스레드",
-               "photo": "사진", "pdf": "PDF"}
+               "photo": "사진", "pdf": "PDF", "memo": "정리"}
+NO_SOURCE = "https://limpkiller-collab.github.io/knowledge-archive/?ai="  # 원문 주소가 없는 카드에 접수 서버가 붙이는 주소
 TEMPLATE = Template((Path(__file__).parent / "card_template.html").read_text(encoding="utf-8"))
 
 
@@ -57,6 +58,13 @@ def _links_html(links) -> str:
     return f'<h2 class="links-title">본문에 나온 링크</h2>\n<ul class="links">\n{items}\n</ul>'
 
 
+def _source_html(card: Card) -> str:
+    if card.source_url.startswith(NO_SOURCE):
+        return f'<p class="note">출처: {escape(card.source)}</p>'
+    return (f'<a class="source" href="{escape(card.source_url)}" rel="noopener noreferrer" target="_blank">'
+            f'원문 보기 ({escape(card.source)})</a>')
+
+
 def _sections_html(sections) -> str:
     return "\n".join(
         f'<section class="body"><h2>{escape(s["title"])}</h2>\n'
@@ -71,7 +79,7 @@ def render(card: Card, note: str = "") -> str:
         title=escape(card.title), summary=escape(card.summary), category=escape(card.category),
         type_label=TYPE_LABELS.get(card.source_type, "기사"), date=card.date,
         cover_html=cover, points_html="\n".join(f"<li>{escape(p)}</li>" for p in card.key_points),
-        note=escape(note), source_url=escape(card.source_url), source=escape(card.source),
+        note=escape(note), source_html=_source_html(card),
     )
 
 
@@ -88,9 +96,15 @@ def save(card: Card, root: Path, note: str = "") -> None:
         entry["images"] = card.images
     if note:
         entry["partial"] = True  # 일부만 정리된 카드. 같은 링크를 다시 보내면 재처리한다
+    if card.ai:
+        entry["ai"] = True
     path = root / "scraps.json"
-    entries = [e for e in _read(path) if e.get("sourceUrl") != card.source_url]
-    entries.insert(0, entry)
+    old = _read(path)
+    entries = [e for e in old if e.get("sourceUrl") != card.source_url]
+    at = next((i for i, e in enumerate(old) if e["id"] == card.id and e["date"] == card.date), 0)
+    if old and old[at]["id"] == card.id and old[at].get("series"):
+        entry["series"] = old[at]["series"]  # 화면에서 묶어 둔 시리즈는 내용을 바꿔도 지킨다
+    entries.insert(at, entry)  # 내용만 바꾼 카드는 목록에서 자리를 옮기지 않는다
     _write(path, entries)
 
 
