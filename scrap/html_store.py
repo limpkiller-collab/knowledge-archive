@@ -57,10 +57,17 @@ def _links_html(links) -> str:
     return f'<h2 class="links-title">본문에 나온 링크</h2>\n<ul class="links">\n{items}\n</ul>'
 
 
+def _sections_html(sections) -> str:
+    return "\n".join(
+        f'<section class="body"><h2>{escape(s["title"])}</h2>\n'
+        + "\n".join(f"<p>{escape(p.strip())}</p>" for p in re.split(r"\n\s*\n", s["body"]) if p.strip())
+        + "</section>" for s in sections)
+
+
 def render(card: Card, note: str = "") -> str:
     cover = f'<img class="cover" src="../{escape(card.cover)}" alt="">' if card.cover else ""
     return TEMPLATE.substitute(
-        tags_html=_tags_html(card.tags), links_html=_links_html(card.links),
+        tags_html=_tags_html(card.tags), links_html=_links_html(card.links), sections_html=_sections_html(card.sections),
         title=escape(card.title), summary=escape(card.summary), category=escape(card.category),
         type_label=TYPE_LABELS.get(card.source_type, "기사"), date=card.date,
         cover_html=cover, points_html="\n".join(f"<li>{escape(p)}</li>" for p in card.key_points),

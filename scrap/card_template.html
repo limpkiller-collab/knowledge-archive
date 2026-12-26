@@ -21,6 +21,9 @@ ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-
 ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
 .tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
 .tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
 .links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
 .links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
 .links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
@@ -42,6 +45,7 @@ ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; col
 <ol>
 $points_html
 </ol>
+$sections_html
 $links_html
 <p class="note">$note</p>
 <a class="source" href="$source_url" rel="noopener noreferrer" target="_blank">원문 보기 ($source)</a>
