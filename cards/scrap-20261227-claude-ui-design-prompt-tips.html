@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude로 세련된 앱 UI를 디자인하는 6가지 프롬프트 팁</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-27</div>
+<h1>Claude로 세련된 앱 UI를 디자인하는 6가지 프롬프트 팁</h1>
+<p class="summary">AI에게 단순히 &#x27;현대적으로 만들어달라&#x27;고 요구하는 대신 구체적인 6가지 UI 디자인 규칙을 프롬프트로 지정해 완성도를 높이는 방법입니다.</p>
+<p class="tags">#Claude #UIUX #프롬프트엔지니어링 #앱디자인</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261227-claude-ui-design-prompt-tips.jpg" alt=""></div>
+<ol>
+<li>모호하게 &#x27;현대적으로 만들어 줘&#x27;라고 요청하지 말고 구체적인 디자인 규칙 6가지를 제시해야 합니다.</li>
+<li>가장 필요한 정보와 숫자가 먼저 눈에 들어오도록 시각적 계층 구조를 지정합니다.</li>
+<li>요소 간의 여유 공간을 확보하기 위해 8포인트 그리드 시스템을 적용합니다.</li>
+<li>과도하게 다양한 폰트 크기를 소수의 규격으로 축소하는 타이포그래피 스케일을 요청합니다.</li>
+<li>배경에는 몰입감을 높여주는 풀 블리드 히어로 이미지를 배치합니다.</li>
+<li>디테일이 떠 있는 효과를 주는 레이어드 글래스와 분위기를 연출하는 앰비언트 라이트를 적용합니다.</li>
+</ol>
+
+
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/DhbUZHMgvhZ/" rel="noopener noreferrer" target="_blank">원문 보기 (zeeuiux)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

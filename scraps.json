@@ -1,5 +1,24 @@
 [
   {
+    "id": "scrap-20261227-claude-ui-design-prompt-tips",
+    "title": "Claude로 세련된 앱 UI를 디자인하는 6가지 프롬프트 팁",
+    "file": "cards/scrap-20261227-claude-ui-design-prompt-tips.html",
+    "date": "2026-12-27",
+    "source": "zeeuiux",
+    "sourceUrl": "https://www.instagram.com/reel/DhbUZHMgvhZ/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "Claude",
+      "UIUX",
+      "프롬프트엔지니어링",
+      "앱디자인"
+    ],
+    "summary": "AI에게 단순히 &#x27;현대적으로 만들어달라&#x27;고 요구하는 대신 구체적인 6가지 UI 디자인 규칙을 프롬프트로 지정해 완성도를 높이는 방법입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261227-claude-ui-design-prompt-tips.jpg",
+    "coverWord": "UI 프롬프트"
+  },
+  {
     "id": "scrap-20261227-2027-real-estate-4-changes",
     "title": "2027년 부동산에서 달라지는 4가지 (박종훈 레터)",
     "file": "cards/scrap-20261227-2027-real-estate-4-changes.html",
