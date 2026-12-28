@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261228-voicestudio-local-voice-ai",
+    "title": "내 목소리 AI 세팅법: VoiceStudio 설치부터 수익용 설정까지",
+    "file": "cards/scrap-20261228-voicestudio-local-voice-ai.html",
+    "date": "2026-12-28",
+    "source": "AI TREND",
+    "sourceUrl": "https://aitrend-library.pages.dev/g/voicestudio/",
+    "sourceType": "article",
+    "tags": [
+      "VoiceStudio",
+      "음성복제",
+      "로컬AI",
+      "VoxCPM2",
+      "오디오북"
+    ],
+    "summary": "10초 녹음만으로 내 컴퓨터에서 직접 음성 복제, 외국어 더빙, PDF 오디오북, 받아쓰기를 무료로 처리하는 VoiceStudio 0.6.3 설치와 상업용 VoxCPM2 전환 방법을 정리한 가이드입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261228-voicestudio-local-voice-ai.jpg",
+    "coverWord": "VOICESTUDIO",
+    "ai": true
+  },
+  {
     "id": "scrap-20261228-2027-world-travel-seasons",
     "title": "2027 해외여행 국가별·월별 여행 적기 총정리",
     "file": "cards/scrap-20261228-2027-world-travel-seasons.html",

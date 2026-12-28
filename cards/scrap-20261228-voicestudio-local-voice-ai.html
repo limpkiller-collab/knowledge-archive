@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>내 목소리 AI 세팅법: VoiceStudio 설치부터 수익용 설정까지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-28</div>
+<h1>내 목소리 AI 세팅법: VoiceStudio 설치부터 수익용 설정까지</h1>
+<p class="summary">10초 녹음만으로 내 컴퓨터에서 직접 음성 복제, 외국어 더빙, PDF 오디오북, 받아쓰기를 무료로 처리하는 VoiceStudio 0.6.3 설치와 상업용 VoxCPM2 전환 방법을 정리한 가이드입니다.</p>
+<p class="tags">#VoiceStudio #음성복제 #로컬AI #VoxCPM2 #오디오북</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261228-voicestudio-local-voice-ai.jpg" alt=""></div>
+<ol>
+<li>맥(Apple Silicon, macOS 13.3 이상)과 윈도우 10/11(64비트)에서 계정 없이 무료로 로컬 실행되며 약 15GB 여유 공간이 필요합니다.</li>
+<li>음성이 외부 서버로 올라가지 않고 내 컴퓨터 안에서 생성되므로 개인 음성 데이터 유출 부담이 적습니다.</li>
+<li>기본 설치 모델(OmniVoice)은 비상업용이라 수익용·광고 영상에는 반드시 Apache-2.0 라이선스의 VoxCPM2로 전환해야 합니다.</li>
+<li>조용한 환경에서 10초 내외 대본을 녹음하고 전사본을 함께 입력하면 말투까지 자연스럽게 복제할 수 있습니다.</li>
+<li>음성 복제 외에 외국어 더빙(NLLB 번역 AI는 비상업용 주의), 텍스트 선택 가능 PDF 오디오북, Whisper Tiny 받아쓰기도 지원합니다.</li>
+</ol>
+<section class="body"><h2>설치 전 사양 및 기본 준비</h2>
+<p>맥은 macOS 13.3 이상과 애플 칩(M1 이후)이 필요하며 인텔 맥은 로컬 합성을 지원하지 않습니다. 윈도우는 10 또는 11(64비트)에서 실행할 수 있지만 NVIDIA 그래픽카드가 없으면 수익용 AI 생성 속도가 느릴 수 있습니다.</p>
+<p>저장 공간은 수익용 모델까지 합쳐 약 13GB를 사용하므로 15GB 이상 비워 두는 것이 좋습니다. 별도의 클로드나 챗GPT 구독은 필요 없고, 본인의 목소리나 허락받은 목소리만 사용해야 합니다.</p></section>
+<section class="body"><h2>앱 설치 및 초기 모델 팩 설정</h2>
+<p>공식 GitHub Releases 페이지에서 맥은 mac-arm64.dmg(약 196MB), 윈도우는 win-x64.exe(약 177MB)를 내려받아 설치합니다. 첫 실행 후 언어를 한국어로 바꾸고 로컬 실행 환경 설치를 진행합니다.</p>
+<p>시스템 점검이 완료되면 모델 팩에서 빠르게(약 3.2GB)를 선택해 설치해야 스튜디오 메뉴(음성 복제, 더빙, 받아쓰기)로 입장할 수 있습니다.</p></section>
+<section class="body"><h2>10초 음성 복제와 오디오 합성</h2>
+<p>소음이 없는 방에서 평소 말투로 짧은 대본을 녹음합니다. 한국어와 영어 음성을 모두 만들려면 각 언어로 따로 녹음하는 것이 발음 품질에 유리합니다.</p>
+<p>음성 복제 메뉴에서 녹음 파일과 읽은 대본의 전사본을 함께 입력해 프로필로 저장한 뒤, 원하는 대본을 붙여 넣고 오디오 합성을 누르면 WAV 또는 MP3로 저장할 수 있습니다. 참고로 M5 Pro 맥 기준 첫 문장은 약 1분, 다음 문장은 약 15초가 소요됐습니다.</p></section>
+<section class="body"><h2>수익용 설정 (VoxCPM2 전환)</h2>
+<p>초기 기본 모델(OmniVoice)은 비상업용이므로 광고나 수익용 콘텐츠에 쓸 수 없습니다. 설정의 모델, TTS 항목에서 상업 이용이 가능한 VoxCPM2(Apache-2.0, 30개 언어 지원)를 설치하고 선택됨 상태로 바꾼 뒤 새로 음성을 만들어야 합니다.</p>
+<p>최초 실행 시 약 4.6GB 추가 다운로드가 필요하며 AI 음성 사용 사실을 영상 설명에 밝히는 것이 권장됩니다.</p></section>
+<section class="body"><h2>부가 기능 및 삭제 방법</h2>
+<p>외국어 더빙 기능을 쓸 때는 번역 모델 중 NLLB가 비상업용이므로 라이선스를 확인해야 합니다. 오디오북 메뉴에서는 텍스트 선택이 가능한 PDF를 MP3로 변환할 수 있고, Whisper Tiny 모델과 단축키를 설정하면 로컬 받아쓰기로 활용할 수 있습니다.</p>
+<p>완전 삭제 시에는 앱 제거 전에 설정의 저장소 메뉴에서 모든 데이터 제거(DELETE 입력)를 먼저 실행합니다. 공유 Hugging Face 캐시 삭제 시 다른 AI 앱 파일도 지워질 수 있으므로 주의해야 합니다.</p></section>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://github.com/debpalash/VoiceStudio/releases/latest" rel="noopener noreferrer" target="_blank">VoiceStudio 공식 다운로드 (GitHub)</a><span>https://github.com/debpalash/VoiceStudio/releases/latest</span></li>
+<li><a href="https://huggingface.co/openbmb/VoxCPM2" rel="noopener noreferrer" target="_blank">VoxCPM2 모델 페이지</a><span>https://huggingface.co/openbmb/VoxCPM2</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://aitrend-library.pages.dev/g/voicestudio/" rel="noopener noreferrer" target="_blank">원문 보기 (AI TREND)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
