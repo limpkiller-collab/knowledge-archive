@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261228-obscura-headless-browser",
+    "title": "Obscura, Chromium 없이 도는 AI 에이전트용 헤드리스 브라우저",
+    "file": "cards/scrap-20261228-obscura-headless-browser.html",
+    "date": "2026-12-28",
+    "source": "GitHub h4ckf0r0day/obscura",
+    "sourceUrl": "https://github.com/h4ckf0r0day/obscura",
+    "sourceType": "article",
+    "tags": [
+      "헤드리스브라우저",
+      "AI에이전트",
+      "웹스크래핑",
+      "MCP",
+      "Rust"
+    ],
+    "summary": "Rust로 만든 헤드리스 브라우저 엔진으로, V8 실행과 자체 렌더링, CDP·MCP 연결을 갖춰 공개 페이지 대량 수집 속도를 높이는 보조 도구로 검토할 만하다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261228-obscura-headless-browser.jpg",
+    "coverWord": "Obscura",
+    "ai": true
+  },
+  {
     "id": "scrap-20261228-voicestudio-local-voice-ai",
     "title": "내 목소리 AI 세팅법: VoiceStudio 설치부터 수익용 설정까지",
     "file": "cards/scrap-20261228-voicestudio-local-voice-ai.html",
