@@ -1,5 +1,36 @@
 [
   {
+    "id": "scrap-20261228-2027-world-travel-seasons",
+    "title": "2027 해외여행 국가별·월별 여행 적기 총정리",
+    "file": "cards/scrap-20261228-2027-world-travel-seasons.html",
+    "date": "2026-12-28",
+    "source": "트립고잉 매거진 (@_tripgoing)",
+    "sourceUrl": "https://www.instagram.com/p/DheqxImE-pe/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "해외여행",
+      "여행적기",
+      "2027여행",
+      "여행달력",
+      "계절별여행"
+    ],
+    "summary": "아시아부터 유럽, 미주, 중남미, 아프리카까지 주요 74개 여행지의 최적 방문 시기와 주의할 계절(우기, 폭염, 태풍, 휴무 등)을 한눈에 정리한 2027년 해외여행 달력입니다.",
+    "category": "문화∙여가",
+    "cover": "covers/scrap-20261228-2027-world-travel-seasons.jpg",
+    "coverWord": "2027 TRAVEL",
+    "images": [
+      "covers/scrap-20261228-2027-world-travel-seasons/01.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/02.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/03.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/04.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/05.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/06.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/07.jpg",
+      "covers/scrap-20261228-2027-world-travel-seasons/08.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261227-claude-ui-design-prompt-tips",
     "title": "Claude로 세련된 앱 UI를 디자인하는 6가지 프롬프트 팁",
     "file": "cards/scrap-20261227-claude-ui-design-prompt-tips.html",
