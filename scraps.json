@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261228-hammerspoon-m1ddc-monitor-switch",
+    "title": "모니터 1대로 맥·데스크탑 쓰기: Hammerspoon 단축키 화면 전환",
+    "file": "cards/scrap-20261228-hammerspoon-m1ddc-monitor-switch.html",
+    "date": "2026-12-28",
+    "source": "홍종현 (@jongdorino)",
+    "sourceUrl": "https://www.instagram.com/reel/DhfPU5WMADN/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "Hammerspoon",
+      "m1ddc",
+      "모니터전환",
+      "맥셋팅",
+      "데스크셋업"
+    ],
+    "summary": "모니터 1대에 데스크탑과 맥을 함께 연결해 쓸 때 물리 버튼을 누르는 대신 맥의 Hammerspoon과 m1ddc 조합으로 단축키 한 번에 모니터 입력 화면을 바꾸는 핵심 세팅을 정리했습니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261228-hammerspoon-m1ddc-monitor-switch.jpg",
+    "coverWord": "SWITCH",
+    "ai": true
+  },
+  {
     "id": "scrap-20261228-obscura-headless-browser",
     "title": "Obscura, Chromium 없이 도는 AI 에이전트용 헤드리스 브라우저",
     "file": "cards/scrap-20261228-obscura-headless-browser.html",
