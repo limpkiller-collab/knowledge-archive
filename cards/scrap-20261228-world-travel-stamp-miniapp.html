@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>세계여행 도장깨기 미니앱 구성 및 지도 색상 설계 사례</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 스레드 · 2026-12-28</div>
+<h1>세계여행 도장깨기 미니앱 구성 및 지도 색상 설계 사례</h1>
+<p class="summary">피클 미니앱으로 237개국 정밀 세계지도와 393개 국내외 도시를 도장 찍듯 기록하고, 여행경보·바다 색 혼동을 피한 상태별 컬러 체계를 적용한 제작 사례입니다.</p>
+<p class="tags">#미니앱 #세계여행 #여행지도 #UI설계 #도장깨기</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261228-world-travel-stamp-miniapp.jpg" alt=""></div>
+<ol>
+<li>237개국 정밀 세계지도에서 확대할수록 한글 나라 이름이 표시되는 인터랙티브 구조를 갖췄습니다.</li>
+<li>해외 97개국과 국내 105도시를 포함해 총 393개 도시를 도장깨기 방식으로 기록합니다.</li>
+<li>해외(민트 그린)와 국내(노란색)는 따로 집계하고, 예정(살구 오렌지)과 가고 싶음(연보라)을 색상으로 구분했습니다.</li>
+<li>빨강은 여행경보 같고 하늘색은 바다와 헷갈려 색상을 세 차례 바꾼 끝에 민트 그린·노란색 조합으로 정착했습니다.</li>
+<li>다녀온 곳과 빈칸을 한눈에 보여 주어 다음 여행지 탐색 동기를 자연스럽게 만들어 줍니다.</li>
+</ol>
+<section class="body"><h2>주요 기능 구성</h2>
+<p>해외와 국내 여행지를 한 화면에 묶으면서도 집계는 완전히 분리했습니다. 237개국 정밀 세계지도 위에 확대 단계별 한글 지명을 띄우고, 해외 97개국과 국내 105도시(총 393도시)를 도장처럼 채워 나가는 방식입니다.</p>
+<p>방문 상태는 다녀온 해외(민트 그린), 다녀온 국내(노란색), 예정(살구 오렌지), 가고 싶음(연보라)으로 나뉘어 한눈에 구분됩니다.</p></section>
+<section class="body"><h2>지도 색상 시행착오와 정착 기준</h2>
+<p>작성자는 가독성 때문에 색상을 세 번 수정했습니다. 빨간색은 여행경보 지도처럼 부담스럽게 보이고, 하늘색은 바다 영역과 구분이 어려워 결국 밝은 민트 그린과 노란색 대한민국 조합으로 확정했습니다.</p></section>
+
+<p class="note"></p>
+<a class="source" href="https://www.threads.com/@wangsiprigaeko/post/Dhc-vS1n-7n" rel="noopener noreferrer" target="_blank">원문 보기 (Threads (@wangsiprigaeko))</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

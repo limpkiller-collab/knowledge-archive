@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261228-world-travel-stamp-miniapp",
+    "title": "세계여행 도장깨기 미니앱 구성 및 지도 색상 설계 사례",
+    "file": "cards/scrap-20261228-world-travel-stamp-miniapp.html",
+    "date": "2026-12-28",
+    "source": "Threads (@wangsiprigaeko)",
+    "sourceUrl": "https://www.threads.com/@wangsiprigaeko/post/Dhc-vS1n-7n",
+    "sourceType": "threads",
+    "tags": [
+      "미니앱",
+      "세계여행",
+      "여행지도",
+      "UI설계",
+      "도장깨기"
+    ],
+    "summary": "피클 미니앱으로 237개국 정밀 세계지도와 393개 국내외 도시를 도장 찍듯 기록하고, 여행경보·바다 색 혼동을 피한 상태별 컬러 체계를 적용한 제작 사례입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261228-world-travel-stamp-miniapp.jpg",
+    "coverWord": "TRAVEL MAP",
+    "ai": true
+  },
+  {
     "id": "scrap-20261228-hammerspoon-m1ddc-monitor-switch",
     "title": "모니터 1대로 맥·데스크탑 쓰기: Hammerspoon 단축키 화면 전환",
     "file": "cards/scrap-20261228-hammerspoon-m1ddc-monitor-switch.html",
