@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261228-orca-bots-guide",
+    "title": "Orca(오르카) 봇 사용법: 자동 실행·전용 메모리·추천 템플릿",
+    "file": "cards/scrap-20261228-orca-bots-guide.html",
+    "date": "2026-12-28",
+    "source": "오픈소스마케팅 (이연정)",
+    "sourceUrl": "https://osoma.kr/blog/orca-bots-guide/",
+    "sourceType": "article",
+    "tags": [
+      "Orca",
+      "AI에이전트",
+      "자동화",
+      "클로드코드",
+      "봇템플릿"
+    ],
+    "summary": "에이전트 IDE Orca(v1.4.265)에 추가된 봇 기능의 구조(기존 클로드 코드·코덱스 요금제 연동, 예약·이벤트 자동 실행, 마크다운 전용 메모리), 추천 템플릿 24종 중 핵심 6선, 초기 설정·보안 주의사항을 정리한 가이드입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261228-orca-bots-guide.jpg",
+    "coverWord": "ORCA BOTS",
+    "ai": true
+  },
+  {
     "id": "scrap-20261228-world-travel-stamp-miniapp",
     "title": "세계여행 도장깨기 미니앱 구성 및 지도 색상 설계 사례",
     "file": "cards/scrap-20261228-world-travel-stamp-miniapp.html",
