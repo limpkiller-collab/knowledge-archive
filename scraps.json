@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261229-ui-premium-color-palettes",
+    "title": "UI·대시보드용 프리미엄 컬러 팔레트 4종 HEX 코드 모음",
+    "file": "cards/scrap-20261229-ui-premium-color-palettes.html",
+    "date": "2026-12-29",
+    "source": "uiuxaadi (Instagram)",
+    "sourceUrl": "https://www.instagram.com/p/DhIpSEAmDcI/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "컬러팔레트",
+      "UI디자인",
+      "대시보드디자인",
+      "HEX코드",
+      "디자인레퍼런스"
+    ],
+    "summary": "웹·앱·대시보드·브랜딩에 바로 쓰기 좋은 6단계 그라데이션 UI 컬러 팔레트 4종(Midnight Blue·Rosewood·Sage &amp; Sand·Mocha Earth)과 HEX 코드 정리.",
+    "category": "테크",
+    "cover": "covers/scrap-20261229-ui-premium-color-palettes.jpg",
+    "coverWord": "PALETTE",
+    "ai": true
+  },
+  {
     "id": "scrap-20261229-monid-ai-agent-data-gateway",
     "title": "모니드(Monid) — AI 에이전트가 가격·상태를 보고 고르는 SNS 데이터 창구",
     "file": "cards/scrap-20261229-monid-ai-agent-data-gateway.html",
