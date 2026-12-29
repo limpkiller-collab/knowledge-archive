@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261229-monid-ai-agent-data-gateway",
+    "title": "모니드(Monid) — AI 에이전트가 가격·상태를 보고 고르는 SNS 데이터 창구",
+    "file": "cards/scrap-20261229-monid-ai-agent-data-gateway.html",
+    "date": "2026-12-29",
+    "source": "ai_tusol (Instagram)",
+    "sourceUrl": "https://www.instagram.com/p/Dhhm117EUxc/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "AI에이전트",
+      "데이터수집",
+      "SNS분석",
+      "자동화",
+      "모니드"
+    ],
+    "summary": "118개 이상 공급사의 데이터 도구 5,600개 이상을 계정·잔액 하나로 통합해, AI 에이전트가 검색·가격 비교(무료) 후 가장 싸고 안정적인 도구만 호출(실행 시 과금)하는 서비스.",
+    "category": "테크",
+    "cover": "covers/scrap-20261229-monid-ai-agent-data-gateway.jpg",
+    "coverWord": "DATA HUB",
+    "ai": true
+  },
+  {
     "id": "scrap-20261229-lull-liquid-soft-ui-widgets",
     "title": "Lull — 리퀴드 뉴모피즘·소프트 UI 집중 위젯 레퍼런스",
     "file": "cards/scrap-20261229-lull-liquid-soft-ui-widgets.html",
