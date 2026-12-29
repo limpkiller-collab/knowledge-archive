@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261229-lull-liquid-soft-ui-widgets",
+    "title": "Lull — 리퀴드 뉴모피즘·소프트 UI 집중 위젯 레퍼런스",
+    "file": "cards/scrap-20261229-lull-liquid-soft-ui-widgets.html",
+    "date": "2026-12-29",
+    "source": "uxmurad (Instagram)",
+    "sourceUrl": "https://www.instagram.com/reel/Dg_zn6wgHAV/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "UI디자인",
+      "뉴모피즘",
+      "소프트UI",
+      "위젯디자인",
+      "모션디자인"
+    ],
+    "summary": "세이지 톤 표면에 탠저린 단일 포인트 컬러를 쓰고, 모든 위젯이 녹고 갈라졌다가 탄성 있게 복원되는 딥워크 집중 컴패니언 UI 레퍼런스.",
+    "category": "테크",
+    "cover": "covers/scrap-20261229-lull-liquid-soft-ui-widgets.jpg",
+    "coverWord": "SOFT UI",
+    "ai": true
+  },
+  {
     "id": "scrap-20261229-gothic-fonts-by-use",
     "title": "프리텐다드 대신 쓰임별 고딕 폰트 5가지 고르기",
     "file": "cards/scrap-20261229-gothic-fonts-by-use.html",
