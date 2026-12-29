@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261229-felvra-dark-glass-dashboard-ui",
+    "title": "다크 글래스모피즘 대시보드 UI 릴스 레퍼런스 (Felvra)",
+    "file": "cards/scrap-20261229-felvra-dark-glass-dashboard-ui.html",
+    "date": "2026-12-29",
+    "source": "felvrabr (Instagram)",
+    "sourceUrl": "https://www.instagram.com/reel/DgXQoyDhG_O/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "글래스모피즘",
+      "다크UI",
+      "대시보드UI",
+      "UI디자인",
+      "디자인레퍼런스"
+    ],
+    "summary": "겨울 소나무 배경 위에 반투명 다크 글래스 패널과 아이스 블루 강조 막대 그래프를 얹은 UI/UX 대시보드 쇼케이스 릴스 (좋아요 1.5만).",
+    "category": "테크",
+    "cover": "covers/scrap-20261229-felvra-dark-glass-dashboard-ui.jpg",
+    "coverWord": "GLASS UI",
+    "ai": true
+  },
+  {
     "id": "scrap-20261229-luxury-ui-color-palettes-6",
     "title": "UI 프로젝트용 럭셔리 컬러 팔레트 6종 HEX 코드 모음",
     "file": "cards/scrap-20261229-luxury-ui-color-palettes-6.html",
