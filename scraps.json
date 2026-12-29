@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261229-healthcare-dashboard-ui-harbor",
+    "title": "헬스케어 대시보드 UI 레퍼런스 (Harbor · Md Foysal)",
+    "file": "cards/scrap-20261229-healthcare-dashboard-ui-harbor.html",
+    "date": "2026-12-29",
+    "source": "uiuxcenter · @uixfoysal (Instagram)",
+    "sourceUrl": "https://www.instagram.com/p/DhDdByEo37i/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "대시보드UI",
+      "헬스케어UI",
+      "UI디자인",
+      "정보위계",
+      "디자인레퍼런스"
+    ],
+    "summary": "중앙의 세이지 그린 95% 건강 요약 링을 시선 중심으로 두고, 심박수·혈압·복약 일정·상단 핵심 지표를 차분한 위계로 배치한 헬스케어 대시보드 UI.",
+    "category": "테크",
+    "cover": "covers/scrap-20261229-healthcare-dashboard-ui-harbor.jpg",
+    "coverWord": "HEALTH UI",
+    "ai": true
+  },
+  {
     "id": "scrap-20261229-ui-premium-color-palettes",
     "title": "UI·대시보드용 프리미엄 컬러 팔레트 4종 HEX 코드 모음",
     "file": "cards/scrap-20261229-ui-premium-color-palettes.html",
