@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261229-claude-code-home-wifi-fix",
+    "title": "클로드 Code로 집 와이파이 속도 진단·보안 점검하는 5단계",
+    "file": "cards/scrap-20261229-claude-code-home-wifi-fix.html",
+    "date": "2026-12-29",
+    "source": "게으른 빌더",
+    "sourceUrl": "https://lazyowen.nioh.studio/guides/claude-code-home-wifi-speed-fix",
+    "sourceType": "article",
+    "tags": [
+      "ClaudeCode",
+      "와이파이",
+      "공유기설정",
+      "네트워크보안",
+      "자동화"
+    ],
+    "summary": "클로드 데스크톱 앱의 Local Code 탭에서 공유기 설정을 먼저 백업한 뒤, 속도 저하 원인을 찾고 승인한 설정만 고치며 모르는 기기 차단과 복구까지 진행하는 가이드.",
+    "category": "테크",
+    "cover": "covers/scrap-20261229-claude-code-home-wifi-fix.jpg",
+    "coverWord": "WIFI FIX",
+    "ai": true
+  },
+  {
     "id": "scrap-20261228-orca-bots-guide",
     "title": "Orca(오르카) 봇 사용법: 자동 실행·전용 메모리·추천 템플릿",
     "file": "cards/scrap-20261228-orca-bots-guide.html",

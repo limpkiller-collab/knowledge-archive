@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>클로드 Code로 집 와이파이 속도 진단·보안 점검하는 5단계</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 기사 · 2026-12-29</div>
+<h1>클로드 Code로 집 와이파이 속도 진단·보안 점검하는 5단계</h1>
+<p class="summary">클로드 데스크톱 앱의 Local Code 탭에서 공유기 설정을 먼저 백업한 뒤, 속도 저하 원인을 찾고 승인한 설정만 고치며 모르는 기기 차단과 복구까지 진행하는 가이드.</p>
+<p class="tags">#ClaudeCode #와이파이 #공유기설정 #네트워크보안 #자동화</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261229-claude-code-home-wifi-fix.jpg" alt=""></div>
+<ol>
+<li>휴대폰 앱(클라우드)이 아닌 맥·윈도우 데스크톱 앱의 Local Code 탭과 Manual 권한 모드를 써야 집 공유기에 접근할 수 있다.</li>
+<li>Code 탭은 Claude Pro(월 20달러, 연 결제 시 월 17달러) 이상에서 이용하며, 가입 요금제 이상의 속도로는 높일 수 없다.</li>
+<li>변경 전 빈 WiFi 폴더에 공유기 설정 백업 파일(앱 전용 공유기는 전 화면 캡처)을 반드시 저장하고, 비밀번호는 로그인 화면에 직접 입력한다.</li>
+<li>속도 측정(맥 networkQuality·윈도우 브라우저 테스트), 백그라운드 동기화, 2.4GHz·5GHz 대역, 이웃 채널 간섭, 펌웨어를 점검해 전후 수치를 비교한다.</li>
+<li>사설 와이파이 주소 때문에 내 폰도 낯설게 보일 수 있으므로 직접 확인한 비인가 기기만 차단하고, WPS 끄기·WPA3/WPA2·원격 관리 끄기를 함께 챙긴다.</li>
+</ol>
+<section class="body"><h2>준비 환경과 연결 (STEP 1, 약 5분)</h2>
+<p>유선 랜·VPN·핫스팟을 끄고 집 와이파이에 연결한 맥 또는 윈도우 PC에 클로드 데스크톱 앱을 설치한다. 바탕화면에 빈 WiFi 폴더를 만든 뒤 Code 탭에서 실행 환경을 Local로, 작업 폴더를 WiFi로, 권한 모드를 Manual로 지정해 매 실행 전 직접 확인한다.</p>
+<p>시작 전 공유기 뒷면 스티커의 관리자 비밀번호(와이파이 비밀번호와 다를 수 있음)와 통신사 요금제 속도(예: 500Mbps)를 미리 챙긴다. 맥에서 로컬 네트워크 권한 창이 뜨면 허용하고, 거부했다면 시스템 설정의 개인정보 보호 및 보안에서 다시 켠 뒤 앱을 완전히 재시작한다.</p></section>
+<section class="body"><h2>느린 원인 진단과 속도 기준 확인 (STEP 2, 약 10분)</h2>
+<p>바로 고쳐 달라고 하지 말고, 설정 백업과 로그인 화면 안내를 먼저 요청한 뒤 원인 목록만 받는다. 점검 항목은 현재 속도와 요금제 속도 비교, 백그라운드 사진 백업·파일 동기화, 신호 세기와 2.4GHz·5GHz 대역, 같은 채널을 쓰는 이웃 와이파이, 공유기 소프트웨어 상태다.</p>
+<p>맥에서는 내장 명령어 networkQuality로 Downlink/Uplink capacity(Mbps)와 응답 지연을 측정할 수 있으며, 윈도우는 브라우저 속도 테스트 사이트로 내려받기 속도를 확인한다.</p></section>
+<section class="body"><h2>승인 항목 수정과 전후 비교 (STEP 3, 약 10분)</h2>
+<p>WiFi 폴더에 백업 파일(또는 앱 전용 공유기의 변경 전 캡처)이 있는지 확인한 뒤, 이해된 해결책만 골라 적용을 승인한다. 흔한 개선 후보는 5GHz 대역 전환, 덜 붐비는 채널 이동, 백그라운드 업로드 조절이다.</p>
+<p>적용 후 속도 테스트를 다시 돌려 변경 전후를 나란히 비교한다. 수치가 거의 바뀌지 않으면 가입 요금제 자체가 상한인지 별도로 확인한다.</p></section>
+<section class="body"><h2>연결 기기 확인·차단과 보안 5종 (STEP 4, 약 10분)</h2>
+<p>연결된 기기 목록에서 각 기기의 정체를 확인하되, 아이폰·안드로이드는 추적 방지를 위해 와이파이마다 사설 주소를 써서 내 기기도 모르는 이름으로 뜰 수 있다. 헷갈리면 기기 하나의 와이파이를 끄고 1분 뒤 사라진 항목을 대조해 본인 기기를 제외한 뒤 차단한다.</p>
+<p>함께 챙길 보안 설정 다섯 가지는 WPS 끄기, WPA3(구형 기기 혼용 시 WPA2) 암호화, 기본 관리자 비밀번호 변경, 공유기 소프트웨어 업데이트, 원격 관리 끄기다. 차단된 기기는 새 주소로 다시 붙을 수 있어 확실한 차단은 와이파이 비밀번호 변경(집 기기 재연결 필요)이 필요하다.</p></section>
+<section class="body"><h2>문제 발생 시 되돌리기와 공유기별 차이 (STEP 5, 약 3분)</h2>
+<p>변경 뒤 인터넷이나 기기가 이상하면 같은 WiFi 폴더에서 백업 복원을 요청한다. 인터넷 자체가 끊긴 경우에는 브라우저로 공유기 관리 화면에 직접 들어가 백업 파일을 올리거나, 앱 전용 공유기는 저장해 둔 캡처를 보며 원복한다. 완전히 잠겼을 때는 모델별 초기화 절차(보통 뒷면 버튼 약 10초)로 공장 초기화한다.</p>
+<p>웹 관리 화면 공유기(ipTIME, Netgear, TP-Link, Asus 등)와 웹 화면이 있는 통신사 임대 공유기(KT, SK브로드밴드, LG유플러스)는 브라우저에서 기기 확인·변경이 가능하다. 앱 전용 공유기(eero, Google Nest Wifi, TP-Link Deco, Starlink)는 PC 측 점검과 최근 통신 기기 위주로 보이며, 실제 설정 변경은 안내에 따라 앱에서 직접 수행한다.</p></section>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://lazyowen.nioh.studio/guide-pdf/claude-code-home-wifi-speed-fix.pdf" rel="noopener noreferrer" target="_blank">PDF (A4·7쪽)</a><span>https://lazyowen.nioh.studio/guide-pdf/claude-code-home-wifi-speed-fix.pdf</span></li>
+<li><a href="https://claude.com/download" rel="noopener noreferrer" target="_blank">Claude 다운로드</a><span>https://claude.com/download</span></li>
+<li><a href="https://code.claude.com/docs/en/desktop-quickstart" rel="noopener noreferrer" target="_blank">Claude Code 데스크톱 시작하기</a><span>https://code.claude.com/docs/en/desktop-quickstart</span></li>
+<li><a href="https://support.apple.com/en-us/102509" rel="noopener noreferrer" target="_blank">Apple 사설 Wi-Fi 주소 안내</a><span>https://support.apple.com/en-us/102509</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://lazyowen.nioh.studio/guides/claude-code-home-wifi-speed-fix" rel="noopener noreferrer" target="_blank">원문 보기 (게으른 빌더)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
