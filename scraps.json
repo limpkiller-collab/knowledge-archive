@@ -1,5 +1,30 @@
 [
   {
+    "id": "scrap-20261230-mo-crm-glass-dashboard-ui",
+    "title": "Mo CRM — 라이트·다크 글래스 세일즈 대시보드 UI 킷 (디자인 레퍼런스)",
+    "file": "cards/scrap-20261230-mo-crm-glass-dashboard-ui.html",
+    "date": "2026-12-30",
+    "source": "Mamdism (@mamdism / mouikit.xyz)",
+    "sourceUrl": "https://www.instagram.com/reel/DhVjeSHIkyw/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "디자인레퍼런스",
+      "UI킷",
+      "대시보드UI",
+      "글래스모피즘",
+      "CRM"
+    ],
+    "summary": "분기 매출과 파이프라인·상위 영업자·오늘 미팅을 한 화면에 담고, 목표 대비 실적 한 줄 표기와 단일 강조 막대·MTD 점선 처리로 가독성을 높인 라이트·다크 글래스 CRM 대시보드 레퍼런스입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-mo-crm-glass-dashboard-ui.jpg",
+    "coverWord": "MO CRM UI",
+    "images": [
+      "covers/scrap-20261230-mo-crm-glass-dashboard-ui/01.jpg",
+      "covers/scrap-20261230-mo-crm-glass-dashboard-ui/02.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-mo-voice-liquid-glass-ui-kit",
     "title": "Mo Voice — 라이트·다크 글래스 AI 음성 에이전트 UI 킷 디자인 레퍼런스",
     "file": "cards/scrap-20261230-mo-voice-liquid-glass-ui-kit.html",

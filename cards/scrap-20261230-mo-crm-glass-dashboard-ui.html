@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mo CRM — 라이트·다크 글래스 세일즈 대시보드 UI 킷 (디자인 레퍼런스)</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 릴스 · 2026-12-30</div>
+<h1>Mo CRM — 라이트·다크 글래스 세일즈 대시보드 UI 킷 (디자인 레퍼런스)</h1>
+<p class="summary">분기 매출과 파이프라인·상위 영업자·오늘 미팅을 한 화면에 담고, 목표 대비 실적 한 줄 표기와 단일 강조 막대·MTD 점선 처리로 가독성을 높인 라이트·다크 글래스 CRM 대시보드 레퍼런스입니다.</p>
+<p class="tags">#디자인레퍼런스 #UI킷 #대시보드UI #글래스모피즘 #CRM</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261230-mo-crm-glass-dashboard-ui.jpg" alt=""></div>
+<ol>
+<li>메인 매출 카드에 현재 실적과 분기 목표, 남은 금액·일수를 한 줄에 같이 배치해 화면 전환 없이 달성률을 파악합니다.</li>
+<li>최근 12개월 매출 막대그래프에서 나머지 달은 회색으로 물리고 집중할 달 하나만 검정(다크는 흰색)으로 강조합니다.</li>
+<li>진행 중인 당월 막대는 점선 테두리와 MTD 표기를 써서 미완성 수치가 실적 부진처럼 보이지 않게 설계했습니다.</li>
+<li>상단 글로벌 검색창(Cmd+K 커맨드 팔레트)과 미니멀한 좌측 아이콘 레일, 우측 오늘 미팅 카드로 정보 밀도를 정리했습니다.</li>
+<li>데스크톱 48화면·iOS 36화면·컴포넌트 23종(총 84화면)으로 라이트·다크 테마와 Figma·React·Tailwind·2x PNG를 지원합니다.</li>
+</ol>
+<section class="body"><h2>핵심 데이터 시각화 설계 원칙</h2>
+<p>첫째, 목표와 실적 동시 표기입니다. 상단 대표 매출 카드는 실적 숫자 옆에 목표 금액을 함께 적고 바로 아래에 달성률, 잔여 금액, 남은 일수를 배치해 다른 화면으로 이동하지 않아도 맥락을 읽을 수 있게 했습니다.</p>
+<p>둘째, 단일 강조 막대입니다. 월별 목표 대비 실적 막대그래프에서 비교 대상 월들은 낮은 채도의 회색으로 물러나고, 현재 논의할 핵심 월 하나만 강한 대비 색상과 값 라벨로 강조해 시선을 고정합니다.</p>
+<p>셋째, 진행 중인 달의 미완성 표현입니다. 아직 끝나지 않은 당월은 일반 막대 대신 점선 테두리와 MTD 표기를 사용해 실적 하락으로 오해하는 일을 막습니다.</p></section>
+<section class="body"><h2>대시보드 화면 레이아웃 구성 (1440×900)</h2>
+<p>좌측에는 얇은 아이콘 전용 내비게이션 레일을 두고, 상단에는 인사말·기간 필터·전체 검색(Cmd+K)·새 딜 생성 버튼을 배치했습니다.</p>
+<p>본문 상단 영역은 좌측 대표 매출 추이(롤리팝 차트), 중앙 2×2 핵심 지표 카드(파이프라인 규모·승률·영업 주기·활성 계정), 우측 오늘 미팅 목록과 바로 참여 버튼으로 구성했습니다.</p>
+<p>본문 하단 영역은 12개월 매출 대비 목표 막대 차트, 단계별 전환율을 포함한 파이프라인 바, 상위 영업자 랭킹과 팀 할당량 요약으로 마무리합니다.</p></section>
+<section class="body"><h2>라이트·다크 테마 및 킷 사양</h2>
+<p>라이트 테마는 은은한 파스텔 그라데이션 위에 반투명 화이트 유리 카드를 얹고, 다크 테마는 어두운 앰비언트 배경 위에 차콜 유리 카드와 흰색 강조 막대를 조합해 동일한 정보 위계를 유지합니다.</p>
+<p>전체 Mo CRM 킷은 데스크톱 48화면, iOS 36화면, 컴포넌트 23종(총 84화면)으로 구성되며 Figma 레이어, React·Tailwind 코드, 2x PNG 다운로드 형식을 제공합니다. 아이콘은 Solar by 480 Design(CC BY 4.0)을 사용했습니다.</p></section>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://mouikit.xyz/kits/mo-crm/screens/dashboard" rel="noopener noreferrer" target="_blank">Mo CRM 대시보드 상세</a><span>https://mouikit.xyz/kits/mo-crm/screens/dashboard</span></li>
+<li><a href="https://mouikit.xyz/kits/mo-crm/screens" rel="noopener noreferrer" target="_blank">Mo CRM 전체 84화면</a><span>https://mouikit.xyz/kits/mo-crm/screens</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/reel/DhVjeSHIkyw/" rel="noopener noreferrer" target="_blank">원문 보기 (Mamdism (@mamdism / mouikit.xyz))</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>
