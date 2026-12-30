@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synthex UI — 슬레이트 블루 애널리틱스 SaaS 대시보드 (디자인 레퍼런스)</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 인스타그램 · 2026-12-30</div>
+<h1>Synthex UI — 슬레이트 블루 애널리틱스 SaaS 대시보드 (디자인 레퍼런스)</h1>
+<p class="summary">차분한 슬레이트 블루 그라데이션 위에 반투명 폴더형 미리보기 위젯과 사선 해칭 범위 차트, 필(Pill) 필터 바를 조합한 Ron Design Lab의 애널리틱스 SaaS 대시보드 레퍼런스입니다.</p>
+<p class="tags">#디자인레퍼런스 #대시보드UI #데이터시각화 #글래스모피즘 #SaaS</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261230-synthex-ui-analytics-dashboard.jpg" alt=""></div>
+<ol>
+<li>상단 반투명 유리 폴더 위젯(Traffic Overview, Conversion Rate) 뒤로 미니 데이터 카드가 살짝 겹쳐 보이는 깊이감 연출이 돋보입니다.</li>
+<li>기간 추이 그래프는 굵은 선 대신 상·하단 점(Dot)과 45도 사선 해칭(Hatching) 면으로 범위와 변동을 미니멀하게 표현합니다.</li>
+<li>드롭다운 필터(Device Type, Traffic Source, Geolocation, Status)를 둥근 반투명 필 버튼으로 나열해 시선을 덜어냈습니다.</li>
+<li>좌측 트리형 사이드바(Home·Dashboard·Pages·Metrics)와 하단 피드백 버튼, 하단 중앙 플로팅 툴바가 여백을 살려 줍니다.</li>
+</ol>
+<section class="body"><h2>핵심 컴포넌트 &amp; 시각 디테일</h2>
+<p>6번 슬라이드의 폴더형 인사이트 카드는 반투명 프로스트 글래스 앞면 아래로 작은 요약 카드 2장이 비스듬히 겹쳐 올라오도록 배치해 정적인 KPI 박스와 차별화했습니다. 카드 우측 하단에는 원형 더보기 버튼만 두고 좌측에 + 버튼으로 위젯 추가를 유도합니다.</p>
+<p>7번 슬라이드의 유저 인게이지먼트 차트는 채워진 영역 그래프 대신 얇은 사선 빗금 밴드와 상단 짙은 점·하단 연한 점으로 범위를 구분합니다. 우측 상단에 +24% 같은 변동 배지를 반투명 카드로 띄워 가독성을 챙겼습니다.</p></section>
+<section class="body"><h2>레이아웃 및 컬러 시스템</h2>
+<p>전체 톤은 저채도 슬레이트 블루와 화이트 그라데이션 조합이며, 다크 네이비 컬러는 현재 선택된 포인트(점·주요 수치·알림 배지·주요 액션 버튼)에만 절제해 사용합니다.</p>
+<p>1번 슬라이드 전체 구성을 보면 상단 툴바(Project·Pages·Components·Share·Help), 좌측 접이식 트리 사이드바(검색·Home/Dashboard 탭·Pages·Metrics 목록·하단 피드백 버튼), 본문 우측 드롭 존(세그먼트 드래그 영역), 하단 중앙 플로팅 뷰 전환 툴바로 깔끔하게 위계를 나눴습니다.</p></section>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://www.instagram.com/p/Dg3io2ZCCOR/?img_index=6" rel="noopener noreferrer" target="_blank">인스타그램 원본 (6번 슬라이드)</a><span>https://www.instagram.com/p/Dg3io2ZCCOR/?img_index=6</span></li>
+<li><a href="https://www.instagram.com/p/Dg3io2ZCCOR/?img_index=1" rel="noopener noreferrer" target="_blank">인스타그램 원본 (1번 슬라이드)</a><span>https://www.instagram.com/p/Dg3io2ZCCOR/?img_index=1</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://www.instagram.com/p/Dg3io2ZCCOR/" rel="noopener noreferrer" target="_blank">원문 보기 (Ron Design Lab (@rondesignlab) / @uiuxcenter)</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

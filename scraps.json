@@ -1,5 +1,31 @@
 [
   {
+    "id": "scrap-20261230-synthex-ui-analytics-dashboard",
+    "title": "Synthex UI — 슬레이트 블루 애널리틱스 SaaS 대시보드 (디자인 레퍼런스)",
+    "file": "cards/scrap-20261230-synthex-ui-analytics-dashboard.html",
+    "date": "2026-12-30",
+    "source": "Ron Design Lab (@rondesignlab) / @uiuxcenter",
+    "sourceUrl": "https://www.instagram.com/p/Dg3io2ZCCOR/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "디자인레퍼런스",
+      "대시보드UI",
+      "데이터시각화",
+      "글래스모피즘",
+      "SaaS"
+    ],
+    "summary": "차분한 슬레이트 블루 그라데이션 위에 반투명 폴더형 미리보기 위젯과 사선 해칭 범위 차트, 필(Pill) 필터 바를 조합한 Ron Design Lab의 애널리틱스 SaaS 대시보드 레퍼런스입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-synthex-ui-analytics-dashboard.jpg",
+    "coverWord": "SYNTHEX UI",
+    "images": [
+      "covers/scrap-20261230-synthex-ui-analytics-dashboard/01.jpg",
+      "covers/scrap-20261230-synthex-ui-analytics-dashboard/02.jpg",
+      "covers/scrap-20261230-synthex-ui-analytics-dashboard/03.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-mo-crm-glass-dashboard-ui",
     "title": "Mo CRM — 라이트·다크 글래스 세일즈 대시보드 UI 킷 (디자인 레퍼런스)",
     "file": "cards/scrap-20261230-mo-crm-glass-dashboard-ui.html",
