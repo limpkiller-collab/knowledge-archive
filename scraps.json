@@ -1,5 +1,31 @@
 [
   {
+    "id": "scrap-20261230-loadstar-workdesk-dashboard-ui",
+    "title": "Loadstar — 프로젝트 플래닝·워크데스크 대시보드 UI (디자인 시안)",
+    "file": "cards/scrap-20261230-loadstar-workdesk-dashboard-ui.html",
+    "date": "2026-12-30",
+    "source": "RenderLoop (@renderloop.ui / renderloop.store)",
+    "sourceUrl": "https://www.instagram.com/reel/DhiWcuVR-5v/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "디자인레퍼런스",
+      "워크데스크",
+      "대시보드UI",
+      "프로젝트관리",
+      "타임라인"
+    ],
+    "summary": "드래그 앤 드롭 2주·6주 프로젝트 타임라인, 리스트·칸반 태스크 뷰, 팀원별 업무 과부하 히트맵을 한 워크스페이스에 담은 React·Tailwind 4 기반 프로젝트 플래닝 대시보드 시안입니다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-loadstar-workdesk-dashboard-ui.jpg",
+    "coverWord": "LOADSTAR UI",
+    "images": [
+      "covers/scrap-20261230-loadstar-workdesk-dashboard-ui/01.jpg",
+      "covers/scrap-20261230-loadstar-workdesk-dashboard-ui/02.jpg",
+      "covers/scrap-20261230-loadstar-workdesk-dashboard-ui/03.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-synthex-ui-analytics-dashboard",
     "title": "Synthex UI — 슬레이트 블루 애널리틱스 SaaS 대시보드 (디자인 레퍼런스)",
     "file": "cards/scrap-20261230-synthex-ui-analytics-dashboard.html",
