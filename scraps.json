@@ -1,5 +1,30 @@
 [
   {
+    "id": "scrap-20261230-maydin-3view-workspace-ui",
+    "title": "maydin.co Projects — 보드·리스트·타임라인 3뷰 전환 워크데스크 UI",
+    "file": "cards/scrap-20261230-maydin-3view-workspace-ui.html",
+    "date": "2026-12-30",
+    "source": "Divan Raj (@divan_raj)",
+    "sourceUrl": "https://www.instagram.com/reel/DgkqX1LhM6m/",
+    "sourceType": "instagram_reel",
+    "tags": [
+      "디자인레퍼런스",
+      "워크데스크",
+      "대시보드UI",
+      "뷰전환",
+      "프로젝트관리"
+    ],
+    "summary": "디자이너 Divan Raj(@divan_raj)가 공개한 워크스페이스 대시보드 시안으로, 동일한 프로젝트 데이터를 Board·List·Timeline 3가지 뷰로 매끄러운 레이아웃 전환 애니메이션으로 오가는 인터페이스를 보여준다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-maydin-3view-workspace-ui.jpg",
+    "coverWord": "MAYDIN UI",
+    "images": [
+      "covers/scrap-20261230-maydin-3view-workspace-ui/01.jpg",
+      "covers/scrap-20261230-maydin-3view-workspace-ui/02.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-loadstar-workdesk-dashboard-ui",
     "title": "Loadstar — 프로젝트 플래닝·워크데스크 대시보드 UI (디자인 시안)",
     "file": "cards/scrap-20261230-loadstar-workdesk-dashboard-ui.html",
