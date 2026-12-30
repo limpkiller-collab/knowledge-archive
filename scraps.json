@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261230-wireflow-review",
+    "title": "Wireflow Review, 디자인 전에 화면 흐름을 눌러 보며 검토하는 스킬",
+    "file": "cards/scrap-20261230-wireflow-review.html",
+    "date": "2026-12-30",
+    "source": "GitHub JeongK7998/wireflow-review",
+    "sourceUrl": "https://github.com/JeongK7998/wireflow-review",
+    "sourceType": "article",
+    "tags": [
+      "와이어프레임",
+      "UX검토",
+      "AI스킬",
+      "화면흐름",
+      "기획"
+    ],
+    "summary": "기획 메모나 기존 화면을 화살표로 연결된 클릭 가능한 와이어프레임 흐름으로 바꿔, 시각 디자인을 정하기 전에 구조와 사용자 흐름, 빠진 단계와 복구 경로를 검토하게 해 주는 AI 스킬이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-wireflow-review.jpg",
+    "coverWord": "Wireflow",
+    "ai": true
+  },
+  {
     "id": "scrap-20261229-web-design-styles-2026",
     "title": "2026 홈페이지 디자인 스타일 13가지 정리",
     "file": "cards/scrap-20261229-web-design-styles-2026.html",
