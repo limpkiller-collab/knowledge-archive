@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>보리스 체르니의 클로드 코드 활용법 12가지 — AI에 일 맡기는 4단계</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #ffffff; --text: #111111; --sec: #555555; --rule: #111111; --border: #dddddd; --accent: #b3261e; }
+html.theme-dark { --bg: #111111; --text: #f5f5f5; --sec: #b8b8b8; --rule: #f5f5f5; --border: #3a3a3a; --accent: #ff8a80; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; letter-spacing: -0.02em; }
+main { position: relative; max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+a { color: var(--text); } a:hover { color: var(--accent); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; }
+.kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); border-top: 4px solid var(--rule); padding-top: 14px; }
+h1 { font-size: 36px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; margin: 12px 0 16px; }
+.summary { font-size: 17px; line-height: 1.75; color: var(--sec); margin: 0 0 24px; }
+.cover { width: 100%; display: block; margin-bottom: 24px; }
+ol { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); counter-reset: p; }
+ol li { counter-increment: p; display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.65; }
+ol li::before { content: counter(p, decimal-leading-zero); font-weight: 900; color: var(--accent); }
+.tags { font-size: 14px; font-weight: 700; color: var(--accent); margin: -12px 0 24px; line-height: 1.7; }
+.tags:empty { display: none; }
+.body { margin: 0 0 32px; }
+.body h2 { font-size: 20px; font-weight: 700; line-height: 1.4; margin: 0 0 10px; }
+.body p { font-size: 16px; line-height: 1.8; margin: 0 0 14px; white-space: pre-line; overflow-wrap: anywhere; }
+.links-title { font-size: 14px; font-weight: 900; margin: 0 0 4px; }
+.links { list-style: none; margin: 0 0 24px; padding: 0; border-top: 1px solid var(--rule); }
+.links li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.links a { display: block; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.links span { display: block; font-size: 13px; color: var(--sec); overflow-wrap: anywhere; line-height: 1.5; }
+.note { font-size: 13px; color: var(--sec); line-height: 1.6; }
+.source { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+</style>
+<script>if (localStorage.getItem('viz-theme') === 'dark') document.documentElement.classList.add('theme-dark');</script>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">지식 Archive로 돌아가기</a>
+<div class="kicker">테크 · 유튜브 · 2026-12-30</div>
+<h1>보리스 체르니의 클로드 코드 활용법 12가지 — AI에 일 맡기는 4단계</h1>
+<p class="summary">클로드 코드 최초 개발자 보리스 체르니의 X 게시물(12가지 실전 원칙)을 맡기기·안 지켜보기·결과 믿기·잘 알아듣게 하기 4단계로 정리한 영상이다.</p>
+<p class="tags">#클로드코드 #보리스체르니 #AI에이전트 #업무자동화 #위임전략</p>
+<div id="ka-gallery"><img class="cover" src="../covers/scrap-20261230-boris-cherny-claude-code-tips.jpg" alt=""></div>
+<ol>
+<li>1단계(맡기기): 세부 절차를 지시하지 말고 원하는 결과만 크게 제시하며, 업무 95퍼센트를 새 Projects에서 총괄 매니저처럼 맡긴다.</li>
+<li>2단계(안 지켜보기): 모든 작업을 클라우드에서 실행하고 auto-mode로 승인을 위임하며, 반복 업무는 scheduling(루틴)으로 자동화한다.</li>
+<li>3단계(결과 믿기): 직접 앱·웹을 열어 자가 검증하게 하고, 자동 리뷰·승인과 수치 기반 합격 기준을 함께 둔다.</li>
+<li>4단계(잘 알아듣게 하기): 메일·캘린더·드라이브·GitHub 같은 도구를 연결하고, 원칙 문서(제품·디자인·보안)를 지침에 넣으며, 복잡한 결과는 시각·영상 자료로 설명받는다.</li>
+<li>Projects는 여러 작업(threads)을 병렬 실행해 사용량 한도를 빨리 소진할 수 있으므로, 필요할 때 동시 작업 수를 줄여 조절한다.</li>
+</ol>
+<section class="body"><h2>1단계 — 클로드에게 맡기는 법 (1·6·12번)</h2>
+<p>창 여러 개를 오가면 집중력이 흩어지므로 업무의 95퍼센트를 클로드 Projects 안에서 진행한다. 새 Projects는 단순 폴더가 아니라 총괄 매니저처럼 일을 쪼개 여러 에이전트에 병렬로 맡기고 막힐 때만 사람을 부른다.</p>
+<p>지시할 때는 폴더 스캔·5회 실행 같은 세부 절차 대신 원하는 결과(예: 근본 원인 해결, 자료 빠짐없이 반영, 매주 반복)만 말하고, 지금 생각보다 한 단계 큰 단위로 맡겨 본다. 당장 안 되는 일은 1~2개월 뒤 모델이 좋아졌을 때 다시 시도하면 된다.</p></section>
+<section class="body"><h2>2단계 — 안 지켜보는 법 (2·3·5번)</h2>
+<p>로봇청소기처럼 사람이 없어도 돌아가게 만든다. 노트북을 꺼도 계속 작업이 돌도록 클라우드에서 실행하고, 매번 승인 버튼을 누르지 않도록 안전한 동작을 대신 판단하는 auto-mode를 사용한다.</p>
+<p>주간 정리나 월간 마감 보고 같은 반복 행정 업무는 scheduling(루틴) 기능으로 정해진 시간에 자동 실행하게 둔다.</p></section>
+<section class="body"><h2>3단계 — 결과를 믿는 법 (4·9·10번)</h2>
+<p>지켜보지 않고 결과를 믿으려면 검증 장치를 겹겹이 두어야 한다. 클로드가 직접 앱과 웹사이트를 열어 확인하는 자가 검증 절차를 문서화하고, 별도 리뷰·자동 승인을 돌리며, 숫자 기반의 합격 기준(예: 0.5초 이내 로딩, 분량·형식 기준)을 주고 통과할 때까지 고치게 한다.</p>
+<p>다만 비용이 걸린 견적이나 외부 발송 메일, 중요한 설계 결정은 최종적으로 사람이 직접 확인한다.</p></section>
+<section class="body"><h2>4단계 — 잘 알아듣게 하는 법 (7·8·11번)</h2>
+<p>AI가 틀린 판단을 하는 가장 큰 이유는 정보 부족이다. GitHub·Slack·문서(직장인은 이메일·캘린더·드라이브)를 연결해 같은 자료를 보게 하고, 팀의 제품·디자인·보안 원칙 문서를 프로젝트 지침에 넣어 매번 참조하게 한다.</p>
+<p>특히 보안 기준을 명확히 적어 두면 불필요하게 지나치게 조심하지 않고 더 정확한 판단을 내린다. 반대로 사람이 복잡한 결과를 이해해야 할 때는 긴 글 대신 도식·시각 자료나 설명 영상을 요청한다.</p></section>
+<section class="body"><h2>댓글 반응과 사용량 관리</h2>
+<p>가장 많은 공감을 받은 댓글은 이 목록의 절반이 목표 설정·원칙 문서화·검증 기준 정의여서 AI 코딩이 팀 리더의 일과 닮아 간다는 의견이었고, 보리스 체르니도 이에 동의했다.</p>
+<p>한편 병렬 작업으로 사용량 한도가 빠르게 줄어든다는 현실적 우려도 제기됐는데, 이 경우 프로젝트 지침에서 동시에 돌리는 작업(threads) 수를 제한하면 소모를 줄일 수 있다.</p></section>
+<h2 class="links-title">본문에 나온 링크</h2>
+<ul class="links">
+<li><a href="https://x.com/bcherny/status/2135821781680509089" rel="noopener noreferrer" target="_blank">보리스 체르니 X 원문</a><span>https://x.com/bcherny/status/2135821781680509089</span></li>
+<li><a href="https://claude.com/resources/articles/projects-redesigned" rel="noopener noreferrer" target="_blank">Anthropic 새 Projects 발표</a><span>https://claude.com/resources/articles/projects-redesigned</span></li>
+<li><a href="https://code.claude.com/docs/en/claude-projects" rel="noopener noreferrer" target="_blank">Claude Projects 문서</a><span>https://code.claude.com/docs/en/claude-projects</span></li>
+</ul>
+<p class="note"></p>
+<a class="source" href="https://www.youtube.com/watch?v=tfR-3t-z5Wc" rel="noopener noreferrer" target="_blank">원문 보기 (AI 비밀무기 | 직장인 AI 실전 공략 (YouTube))</a>
+</main>
+<script src="../js/archive-core.js"></script>
+<script src="../js/gallery.js"></script>
+<script src="../js/card-menu.js"></script>
+</body>
+</html>

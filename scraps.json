@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261230-boris-cherny-claude-code-tips",
+    "title": "보리스 체르니의 클로드 코드 활용법 12가지 — AI에 일 맡기는 4단계",
+    "file": "cards/scrap-20261230-boris-cherny-claude-code-tips.html",
+    "date": "2026-12-30",
+    "source": "AI 비밀무기 | 직장인 AI 실전 공략 (YouTube)",
+    "sourceUrl": "https://www.youtube.com/watch?v=tfR-3t-z5Wc",
+    "sourceType": "youtube",
+    "tags": [
+      "클로드코드",
+      "보리스체르니",
+      "AI에이전트",
+      "업무자동화",
+      "위임전략"
+    ],
+    "summary": "클로드 코드 최초 개발자 보리스 체르니의 X 게시물(12가지 실전 원칙)을 맡기기·안 지켜보기·결과 믿기·잘 알아듣게 하기 4단계로 정리한 영상이다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-boris-cherny-claude-code-tips.jpg",
+    "coverWord": "CLAUDE CODE",
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-claude-8-workflow-skills",
     "title": "클로드 기획서·포스터·보고서 작업용 스킬 8종 정리",
     "file": "cards/scrap-20261230-claude-8-workflow-skills.html",
