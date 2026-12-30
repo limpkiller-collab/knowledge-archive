@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261230-petel-2027-pet-travel-calendar",
+    "title": "2027 반려견 동반 여행 연간 캘린더 (PETEL)",
+    "file": "cards/scrap-20261230-petel-2027-pet-travel-calendar.html",
+    "date": "2026-12-30",
+    "source": "PETEL",
+    "sourceUrl": "https://limpkiller-collab.github.io/knowledge-archive/?ai=uo2Kta8wxLdasiqG",
+    "sourceType": "photo",
+    "tags": [
+      "반려견여행",
+      "애견동반",
+      "2027캘린더",
+      "펫페어",
+      "국내여행"
+    ],
+    "summary": "2027년 1~12월 반려견과 함께 갈 만한 꽃구경·이색체험·실내·농장·애견동반 숙소·펫페어 일정과 3일 이상 연휴를 한눈에 정리한 연간 여행 달력입니다.",
+    "category": "문화∙여가",
+    "cover": "covers/scrap-20261230-petel-2027-pet-travel-calendar.jpg",
+    "coverWord": "PET TRAVEL",
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-wireflow-review",
     "title": "Wireflow Review, 디자인 전에 화면 흐름을 눌러 보며 검토하는 스킬",
     "file": "cards/scrap-20261230-wireflow-review.html",
