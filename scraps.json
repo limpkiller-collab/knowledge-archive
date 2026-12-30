@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261230-claude-8-workflow-skills",
+    "title": "클로드 기획서·포스터·보고서 작업용 스킬 8종 정리",
+    "file": "cards/scrap-20261230-claude-8-workflow-skills.html",
+    "date": "2026-12-30",
+    "source": "unprompted.note (Instagram)",
+    "sourceUrl": "https://www.instagram.com/p/DhkSNFRD-I5/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "클로드",
+      "클로드스킬",
+      "AI활용",
+      "보고서자동화",
+      "발표자료"
+    ],
+    "summary": "클로드에 한 번 넣어 두면 반복 설명 없이 기획 점검부터 포스터, 발표 자료, 결과보고서 작성까지 품질을 높여 주는 작업 설명서(스킬) 8가지를 소개한다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-claude-8-workflow-skills.jpg",
+    "coverWord": "CLAUDE SKILLS",
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-petel-2027-pet-travel-calendar",
     "title": "2027 반려견 동반 여행 연간 캘린더 (PETEL)",
     "file": "cards/scrap-20261230-petel-2027-pet-travel-calendar.html",
