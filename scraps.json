@@ -1,5 +1,26 @@
 [
   {
+    "id": "scrap-20261230-mo-voice-liquid-glass-ui-kit",
+    "title": "Mo Voice — 라이트·다크 글래스 AI 음성 에이전트 UI 킷 디자인 레퍼런스",
+    "file": "cards/scrap-20261230-mo-voice-liquid-glass-ui-kit.html",
+    "date": "2026-12-30",
+    "source": "Instagram (@mamdism · @mouikit)",
+    "sourceUrl": "https://www.instagram.com/p/DhYRnPsiDVk/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "디자인레퍼런스",
+      "UI킷",
+      "글래스모피즘",
+      "AI에이전트",
+      "Figma"
+    ],
+    "summary": "디자이너 Mohammad(@mamdism)와 @mouikit이 공개한 AI 전화 응답 에이전트용 Liquid Glass UI 킷이다. 웹 20화면·아이폰 20화면과 Figma·React 컴포넌트로 구성돼 있다.",
+    "category": "테크",
+    "cover": "covers/scrap-20261230-mo-voice-liquid-glass-ui-kit.jpg",
+    "coverWord": "MO VOICE UI",
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-boris-cherny-claude-code-tips",
     "title": "보리스 체르니의 클로드 코드 활용법 12가지 — AI에 일 맡기는 4단계",
     "file": "cards/scrap-20261230-boris-cherny-claude-code-tips.html",
