@@ -1,5 +1,33 @@
 [
   {
+    "id": "scrap-20261231-winter-3color-outfit-combos",
+    "title": "실패 없는 겨울 3컬러 코디 색조합 20가지 정리",
+    "file": "cards/scrap-20261231-winter-3color-outfit-combos.html",
+    "date": "2026-12-31",
+    "source": "styletaesik.zip (Instagram)",
+    "sourceUrl": "https://www.instagram.com/p/Dg2E3UHEomF/",
+    "sourceType": "instagram_post",
+    "tags": [
+      "컬러조합",
+      "코디",
+      "3컬러매치",
+      "겨울코디",
+      "남성패션"
+    ],
+    "summary": "코디를 3가지 이하 색상으로 제한해 데일리 무드부터 포인트 스타일까지 안정감 있게 완성하는 겨울 3컬러 매치 20선을 모았다.",
+    "category": "패션",
+    "cover": "covers/scrap-20261231-winter-3color-outfit-combos.jpg",
+    "coverWord": "3 COLOR",
+    "images": [
+      "covers/scrap-20261231-winter-3color-outfit-combos/01.jpg",
+      "covers/scrap-20261231-winter-3color-outfit-combos/02.jpg",
+      "covers/scrap-20261231-winter-3color-outfit-combos/03.jpg",
+      "covers/scrap-20261231-winter-3color-outfit-combos/04.jpg",
+      "covers/scrap-20261231-winter-3color-outfit-combos/05.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20261230-maydin-3view-workspace-ui",
     "title": "maydin.co Projects — 보드·리스트·타임라인 3뷰 전환 워크데스크 UI",
     "file": "cards/scrap-20261230-maydin-3view-workspace-ui.html",
