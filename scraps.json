@@ -1,5 +1,34 @@
 [
   {
+    "id": "scrap-20270102-claude-code-free-desktop-gateway",
+    "title": "클로드 코드 무료로 쓰는 세팅법 — 데스크톱 앱에 무료 게이트웨이 연결하는 5단계",
+    "file": "cards/scrap-20270102-claude-code-free-desktop-gateway.html",
+    "date": "2027-01-02",
+    "source": "게으른 빌더 (lazyowen.com)",
+    "sourceUrl": "https://lazyowen.nioh.studio/guide-pdf/claude-code-free-desktop-gateway.pdf",
+    "sourceType": "article",
+    "tags": [
+      "클로드코드",
+      "Claude데스크톱",
+      "OpenRouter",
+      "무료모델",
+      "개발자모드"
+    ],
+    "summary": "클로드 데스크톱 앱의 개발자 모드를 켜고 OpenRouter나 AgentRouter 같은 무료 게이트웨이의 주소와 API 키를 타사 추론 설정에 넣어, 구독 없이 Code 탭에서 클로드 코드를 실행하는 5단계 세팅 가이드다.",
+    "category": "테크",
+    "cover": "covers/scrap-20270102-claude-code-free-desktop-gateway.jpg",
+    "coverWord": "무료 클로드 코드",
+    "images": [
+      "covers/scrap-20270102-claude-code-free-desktop-gateway/01.jpg",
+      "covers/scrap-20270102-claude-code-free-desktop-gateway/02.jpg",
+      "covers/scrap-20270102-claude-code-free-desktop-gateway/03.jpg",
+      "covers/scrap-20270102-claude-code-free-desktop-gateway/04.jpg",
+      "covers/scrap-20270102-claude-code-free-desktop-gateway/05.jpg",
+      "covers/scrap-20270102-claude-code-free-desktop-gateway/06.jpg"
+    ],
+    "ai": true
+  },
+  {
     "id": "scrap-20270102-mens-outfit-7-color-combos",
     "title": "옷 잘 입어 보이는 남성 색 조합 7가지",
     "file": "cards/scrap-20270102-mens-outfit-7-color-combos.html",
